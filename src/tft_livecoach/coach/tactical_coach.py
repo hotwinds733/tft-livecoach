@@ -20,6 +20,10 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
+from tft_livecoach.coach.comp_recommender import (
+    CompRouteRecommendation,
+    CompRouteRecommender,
+)
 from tft_livecoach.coach.item_recipes import (
     BASE_COMPONENTS,
     ItemSlamRecommendation,
@@ -38,7 +42,7 @@ class ShopHighlight(BaseModel):
     slot_index: int = Field(ge=0, le=4)
     champion_name: str
     cost: Optional[int] = None
-    tag: Literal["shop_pair", "high_cost_carry", "affordable_flex"]
+    tag: Literal["shop_pair", "comp_core", "high_cost_carry", "affordable_flex"]
     affordable: bool = True
     reason: str
 
@@ -72,6 +76,7 @@ class TacticalAdvice(BaseModel):
     gold: Optional[int] = None
     level: Optional[int] = None
     hp: Optional[int] = None
+    is_key_round: bool = False
 
     headline: str = ""
     economy_action: Literal[
@@ -88,6 +93,7 @@ class TacticalAdvice(BaseModel):
 
     shop_highlights: list[ShopHighlight] = Field(default_factory=list)
     item_slams: list[ItemSlamRecommendation] = Field(default_factory=list)
+    comp_routes: list[CompRouteRecommendation] = Field(default_factory=list)
     has_remover: bool = False
     augment_advice: Optional[AugmentModalAdvice] = None
     warnings: list[str] = Field(default_factory=list)
@@ -107,12 +113,13 @@ def _parse_stage(stage: Optional[str]) -> tuple[int, int]:
 
 
 class TacticalCoach:
-    """Fast, pure-local Phase 2 tactical advisor combining P0 + P1 observations."""
+    """Fast, pure-local Phase 2/3 tactical advisor combining P0 + P1 + P2 observations."""
 
     def __init__(self, ddragon_dir: str | Path = "data/static/ddragon") -> None:
         self.ddragon_dir = Path(ddragon_dir)
         self._aug_descriptions: dict[str, str] = {}
         self._load_augment_descriptions()
+        self.comp_recommender = CompRouteRecommender(ddragon_dir=self.ddragon_dir)
 
     def _load_augment_descriptions(self) -> None:
         fp = self.ddragon_dir / "tft-augments.json"
@@ -145,10 +152,18 @@ class TacticalCoach:
 
         # 3. Item Bench Slams & Consumables (from P1)
         active_traits: list[str] = []
+        active_trait_counts: dict[str, int] = {}
+        displayed_traits: set[str] = set()
         observed_items: list[str] = []
         has_remover = False
         if p1 is not None:
-            active_traits = [t.trait_name for t in p1.traits if t.active and t.trait_name]
+            for t in p1.traits:
+                if t.status != ObservationStatus.UNKNOWN and t.trait_name:
+                    tname = t.trait_name.strip()
+                    displayed_traits.add(tname)
+                    if t.active:
+                        active_traits.append(tname)
+                        active_trait_counts[tname] = int(t.count or 1)
             for it in p1.items:
                 if it.state == "item" and it.item_id:
                     observed_items.append(it.item_id)
@@ -167,15 +182,64 @@ class TacticalCoach:
                 update={"reason": item_slams[0].reason + "（备战区有拆卸器，可放心先合打工）"}
             )
 
-        # 3b. Board cap check from P2 (during prep phase only)
-        if p2 is not None and getattr(p2, "phase", None) == "prep":
-            b_cnt = len(getattr(p2, "board_units", []))
-            bench_cnt = len(getattr(p2, "bench_units", []))
-            if level is not None and b_cnt < level and bench_cnt > 0:
-                warnings.append(f"棋盘人口未上满（场上 {b_cnt} / 等级 {level}），备战席还有 {bench_cnt} 个棋子可补上场！")
-            for w in getattr(p2, "warnings", []):
-                if w not in warnings:
-                    warnings.append(w)
+        # 3b. Board cap check & owned champion set from P2
+        owned_champions: set[str] = set()
+        if p2 is not None:
+            for u in list(getattr(p2, "board_units", [])) + list(getattr(p2, "bench_units", [])):
+                cname = getattr(u, "champion_name", None)
+                if cname:
+                    owned_champions.add(str(cname))
+            if getattr(p2, "phase", None) == "prep":
+                b_cnt = len(getattr(p2, "board_units", []))
+                bench_cnt = len(getattr(p2, "bench_units", []))
+                if level is not None and b_cnt < level and bench_cnt > 0:
+                    warnings.append(f"棋盘人口未上满（场上 {b_cnt} / 等级 {level}），备战席还有 {bench_cnt} 个棋子可补上场！")
+                for w in getattr(p2, "warnings", []):
+                    if w not in warnings:
+                        warnings.append(w)
+
+        # 3c. Dynamic Top-3 Set 19 Comp Routes (<0.5ms CPU)
+        shop_champs = [
+            s.champion_name
+            for s in p0.shop
+            if s.state == ShopSlotState.CHAMPION and s.champion_name
+        ]
+        comp_routes = self.comp_recommender.recommend(
+            active_traits=active_trait_counts,
+            displayed_traits=displayed_traits,
+            owned_champions=owned_champions,
+            shop_champions=shop_champs,
+            owned_item_ids=observed_items,
+            item_slams=item_slams,
+            stage=stage,
+            gold=gold,
+            level=level,
+            hp=hp,
+            top_k=3,
+        )
+        # Highlight shop cards that directly fill our #1 recommended comp route
+        if comp_routes:
+            top1 = comp_routes[0]
+            already_slots = {h.slot_index for h in shop_highlights}
+            top1_targets = set(top1.shop_hits)
+            for s in p0.shop:
+                if (
+                    s.state == ShopSlotState.CHAMPION
+                    and s.champion_name
+                    and s.champion_name in top1_targets
+                    and s.slot_index not in already_slots
+                ):
+                    affordable = True if (gold is None or s.cost is None) else (gold >= s.cost)
+                    shop_highlights.append(
+                        ShopHighlight(
+                            slot_index=s.slot_index,
+                            champion_name=s.champion_name,
+                            cost=s.cost,
+                            tag="comp_core",
+                            affordable=affordable,
+                            reason=f"首选路线【{top1.comp_name.split('（')[0]}】核心拼图",
+                        )
+                    )
 
         # 4. Augment 3-Choice Modal Advice (from P1, only when open)
         augment_advice: Optional[AugmentModalAdvice] = None
@@ -192,6 +256,7 @@ class TacticalCoach:
             comp_count=comp_count,
         )
 
+        is_key_round = stage in {"2-1", "3-2", "4-2", "5-1"}
         latency_ms = round((time.perf_counter() - t0) * 1000.0, 3)
         return TacticalAdvice(
             frame_index=p0.frame_index,
@@ -200,6 +265,7 @@ class TacticalCoach:
             gold=gold,
             level=level,
             hp=hp,
+            is_key_round=is_key_round,
             headline=headline,
             economy_action=econ_action,
             economy_summary=econ_summary,
@@ -207,6 +273,7 @@ class TacticalCoach:
             gold_to_next_interest=to_next,
             shop_highlights=shop_highlights,
             item_slams=item_slams,
+            comp_routes=comp_routes,
             has_remover=has_remover,
             augment_advice=augment_advice,
             warnings=warnings,

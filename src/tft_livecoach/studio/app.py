@@ -16,6 +16,7 @@ from pydantic import BaseModel
 
 from tft_livecoach.capture.frame_source import VideoSource
 from tft_livecoach.capture.roi import ROIProfile
+from tft_livecoach.coach.strategic_advisor import StrategicTextAdvisor
 from tft_livecoach.coach.tactical_coach import TacticalCoach
 from tft_livecoach.core.schemas import ObservationStatus, ROIRect
 from tft_livecoach.state.board_tracker import CausalBoardTracker
@@ -37,6 +38,7 @@ class StudioState:
         p1_recognizer: Optional[P1Recognizer] = None,
         p2_recognizer: Optional[P2BoardRecognizer] = None,
         coach: Optional[TacticalCoach] = None,
+        strategic_advisor: Optional[StrategicTextAdvisor] = None,
     ) -> None:
         self.lock = threading.Lock()
         self.roi_profile = roi_profile
@@ -57,6 +59,8 @@ class StudioState:
         self.board_tracker = CausalBoardTracker(catalog=recognizer.catalog)
         self._last_analyzed_ts: float = -1.0
         self.coach = coach or TacticalCoach(ddragon_dir=recognizer.catalog.ddragon_dir)
+        self.strategic_advisor = strategic_advisor or StrategicTextAdvisor()
+        self._last_advice_bundle: Optional[tuple[Any, Any, Any]] = None
         self.videos_dir = videos_dir
         self.export_dir = export_dir
         self.source: Optional[VideoSource] = None
@@ -70,7 +74,9 @@ class StudioState:
             self.source = VideoSource(video_path)
             self.p0_tracker.reset()
             self.board_tracker.reset()
+            self.strategic_advisor.reset_match()
             self._last_analyzed_ts = -1.0
+            self._last_advice_bundle = None
             w, h = self.source.dimensions
             return {
                 "path": str(self.source.path),
@@ -254,6 +260,12 @@ def create_studio_app(
                 p0_snap = state.p0_tracker.update(obs)
                 p2_obs = state.board_tracker.update(raw_p2, p0_snap=p0_snap, p1_obs=p1_obs)
             advice = state.coach.advise(obs, p1_obs, p2_obs)
+            state._last_advice_bundle = (advice, p1_obs, p2_obs)
+            strategic_obs = None
+            if advice.is_key_round and state.strategic_advisor.should_auto_trigger(advice.stage):
+                strategic_obs = state.strategic_advisor.advise(advice, p1=p1_obs, p2=p2_obs, manual=False)
+            elif state.strategic_advisor._last_advice is not None:
+                strategic_obs = state.strategic_advisor._last_advice
             crops_b64: dict[str, str] = {}
             if include_crops:
                 for key in state.roi_profile.regions:
@@ -266,9 +278,28 @@ def create_studio_app(
                 "p1": p1_obs.model_dump() if p1_obs is not None else None,
                 "p2": p2_obs.model_dump() if p2_obs is not None else None,
                 "advice": advice.model_dump(),
+                "strategic": strategic_obs.model_dump() if strategic_obs is not None else None,
                 "crops": crops_b64,
             }
         )
+
+    @app.post("/api/frame/{frame_index}/strategic")
+    def trigger_strategic_advice(frame_index: int, force_local: bool = Query(default=False)) -> JSONResponse:
+        with state.lock:
+            if state._last_advice_bundle is not None:
+                advice, p1_obs, p2_obs = state._last_advice_bundle
+            else:
+                if state.source is None:
+                    raise HTTPException(status_code=400, detail="No video loaded")
+                pkt = state.source.seek(frame_index)
+                if pkt is None:
+                    raise HTTPException(status_code=404, detail=f"Frame {frame_index} unreadable")
+                obs = state.recognizer.recognize(pkt.image_bgr, frame_index=pkt.frame_index, timestamp_sec=pkt.timestamp_sec, source_id=pkt.source_id)
+                p1_obs = state.p1_recognizer.recognize(pkt.image_bgr, frame_index=pkt.frame_index, timestamp_sec=pkt.timestamp_sec, source_id=pkt.source_id)
+                p2_obs = state.p2_recognizer.recognize(pkt.image_bgr, frame_index=pkt.frame_index, timestamp_sec=pkt.timestamp_sec, source_id=pkt.source_id)
+                advice = state.coach.advise(obs, p1_obs, p2_obs)
+            strategic_obs = state.strategic_advisor.advise(advice, p1=p1_obs, p2=p2_obs, manual=True, force_local=force_local)
+        return JSONResponse(strategic_obs.model_dump())
 
     @app.post("/api/extract")
     def extract_frames(req: ExtractFramesReq) -> dict[str, Any]:
