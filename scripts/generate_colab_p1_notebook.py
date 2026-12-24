@@ -57,7 +57,8 @@ def build_notebook() -> dict:
 !nvidia-smi
 !pip -q install -U onnx onnxscript onnxruntime opencv-python-headless pillow tqdm
 
-import os, json, math, time, random, zipfile, urllib.request, urllib.parse
+import os, json, math, time, random, zipfile, hashlib, urllib.request, urllib.parse
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -239,14 +240,14 @@ class SyntheticItemBenchDataset(Dataset):
     def _synth_item(self, cid: str) -> np.ndarray:
         src = self.icons_rgb[cid]
         s = self.input_size
-        # Pad slightly with dark slot border and take random jittered crop (simulates 1-3px ROI offset)
-        pad = max(4, int(src.shape[0] * 0.14))
-        bcol = (random.randint(15, 55), random.randint(22, 65), random.randint(20, 60))
+        # Tight padding (2..7%) matches exact real PC Item Bench slot crop geometry
+        pad = max(2, int(src.shape[0] * random.uniform(0.02, 0.07)))
+        bcol = (random.randint(10, 45), random.randint(16, 55), random.randint(15, 50))
         padded = cv2.copyMakeBorder(src, pad, pad, pad, pad, cv2.BORDER_CONSTANT, value=bcol)
         ph, pw = padded.shape[:2]
-        crop_scale = random.uniform(0.84, 1.06)
-        cw = int(src.shape[1] * crop_scale)
-        ch = int(src.shape[0] * crop_scale)
+        crop_scale = random.uniform(0.92, 1.05)
+        cw = min(pw, int(src.shape[1] * crop_scale))
+        ch = min(ph, int(src.shape[0] * crop_scale))
         x0 = random.randint(0, max(0, pw - cw))
         y0 = random.randint(0, max(0, ph - ch))
         crop = padded[y0 : y0 + ch, x0 : x0 + cw]
@@ -257,26 +258,26 @@ class SyntheticItemBenchDataset(Dataset):
             rim = (random.randint(35, 95), random.randint(45, 105), random.randint(30, 80))
             cv2.rectangle(rgb, (0, 0), (s - 1, s - 1), rim, random.randint(1, 2))
 
-        # Simulate top-left orange stack count badge (high prob on consumables, moderate on all items)
-        badge_prob = 0.72 if ("Consumable" in cid or "Reforger" in cid) else 0.12
+        # Simulate top-left orange stack count badge (high prob on consumables, low on regular items)
+        badge_prob = 0.72 if ("Consumable" in cid or "Reforger" in cid) else 0.08
         if random.random() < badge_prob:
             rgb = _draw_stack_badge(rgb)
 
         # Simulate modal dimming (Augment/Anvil overlay) + brightness/contrast/gamma jitter
-        alpha = random.uniform(0.32, 1.22)
-        beta = random.uniform(-12, 14)
+        alpha = random.uniform(0.32, 1.18)
+        beta = random.uniform(-10, 12)
         rgb = np.clip(rgb.astype(np.float32) * alpha + beta, 0, 255).astype(np.uint8)
 
         # Slight HSV saturation/hue jitter (video encoder color shift)
-        if random.random() < 0.65:
+        if random.random() < 0.55:
             hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV).astype(np.float32)
-            hsv[:, :, 0] = (hsv[:, :, 0] + random.uniform(-4.5, 4.5)) % 180.0
-            hsv[:, :, 1] = np.clip(hsv[:, :, 1] * random.uniform(0.82, 1.18), 0, 255)
+            hsv[:, :, 0] = (hsv[:, :, 0] + random.uniform(-3.5, 3.5)) % 180.0
+            hsv[:, :, 1] = np.clip(hsv[:, :, 1] * random.uniform(0.85, 1.15), 0, 255)
             rgb = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2RGB)
 
-        rgb = _jpeg_and_downscale(rgb, s, min_sim=24, max_sim=52)
-        if random.random() < 0.30:
-            rgb = cv2.GaussianBlur(rgb, (3, 3), random.uniform(0.3, 0.9))
+        rgb = _jpeg_and_downscale(rgb, s, min_sim=26, max_sim=48)
+        if random.random() < 0.25:
+            rgb = cv2.GaussianBlur(rgb, (3, 3), random.uniform(0.3, 0.8))
         return rgb
 
     def __getitem__(self, idx: int):
@@ -287,15 +288,24 @@ class SyntheticItemBenchDataset(Dataset):
 
 
 class SyntheticAugmentIconDataset(Dataset):
-    \"\"\"On-the-fly realistic Set 19 Augment card icon crops (345+ classes, Silver/Gold/Prismatic).\"\"\"
+    \"\"\"On-the-fly realistic Set 19 Augment card icon crops (MD5-deduped visual clusters, >97% ceiling).\"\"\"
 
     def __init__(self, catalog: dict, samples_per_class: int = 80, input_size: int = 96):
         self.input_size = input_size
-        self.classes = sorted(catalog.keys())
         self.samples_per_class = samples_per_class
+        by_md5 = defaultdict(list)
+        md5_to_path = {}
+        for aid, info in sorted(catalog.items()):
+            p = info["path"]
+            h = hashlib.md5(p.read_bytes()).hexdigest()
+            by_md5[h].append(aid)
+            md5_to_path[h] = p
+
         self.icons_rgba = {}
-        for aid, info in catalog.items():
-            im = cv2.imread(str(info["path"]), cv2.IMREAD_UNCHANGED)
+        self.group_to_ids = {}
+        for h, aids in sorted(by_md5.items(), key=lambda kv: kv[1][0]):
+            rep_id = aids[0]
+            im = cv2.imread(str(md5_to_path[h]), cv2.IMREAD_UNCHANGED)
             if im is None:
                 continue
             if im.ndim == 2:
@@ -303,7 +313,9 @@ class SyntheticAugmentIconDataset(Dataset):
             elif im.shape[2] == 3:
                 im = cv2.cvtColor(im, cv2.COLOR_BGR2BGRA)
             rgba = cv2.cvtColor(im, cv2.COLOR_BGRA2RGBA)
-            self.icons_rgba[aid] = cv2.resize(rgba, (128, 128), interpolation=cv2.INTER_AREA)
+            self.icons_rgba[rep_id] = cv2.resize(rgba, (128, 128), interpolation=cv2.INTER_AREA)
+            self.group_to_ids[rep_id] = aids
+        self.classes = sorted(self.icons_rgba.keys())
 
     def __len__(self) -> int:
         return len(self.classes) * self.samples_per_class
@@ -339,7 +351,7 @@ class SyntheticAugmentIconDataset(Dataset):
         comp = np.clip(fg * alpha + bg * (1.0 - alpha), 0, 255).astype(np.uint8)
 
         # Random scale & translation jitter (matches hovered vs unhovered cards)
-        scale = random.uniform(0.82, 1.12)
+        scale = random.uniform(0.76, 1.08)
         tx = random.uniform(-10, 10)
         ty = random.uniform(-10, 10)
         M = np.array([[scale, 0, (1 - scale) * 64 + tx], [0, scale, (1 - scale) * 64 + ty]], dtype=np.float32)
@@ -356,7 +368,7 @@ class SyntheticAugmentIconDataset(Dataset):
         rgb = self._synth_augment(self.classes[cls_idx])
         return _to_tensor(rgb), cls_idx
 
-print("Datasets ready:", len(ITEM_CATALOG) + 1, "item classes |", len(AUG_CATALOG), "augment classes")
+print("Datasets ready:", len(ITEM_CATALOG) + 1, "item classes |", len(AUG_CATALOG), "raw augments")
             """
         ),
         code_cell(
@@ -378,6 +390,7 @@ def train_and_export(
     batch_size: int = 512,
     lr: float = 2.5e-3,
     num_workers: int = 4,
+    extra_meta: dict = None,
 ):
     print(f"\\n========== Training {name} ({len(classes)} classes, {input_size}x{input_size}, {epochs} epochs) ==========")
     train_loader = DataLoader(
@@ -474,6 +487,8 @@ def train_and_export(
         "best_synth_val_acc": round(best_acc, 4),
         "classes": classes,
     }
+    if extra_meta:
+        labels_payload.update(extra_meta)
     labels_path.write_text(json.dumps(labels_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Verify ONNX Runtime parity + measure CPU single-crop latency
@@ -514,7 +529,7 @@ item_onnx, item_labels = train_and_export(
         ),
         code_cell(
             """
-#@title 6. 训练模型 2：海克斯强化符文图标分类器 (`p1_augment_icon.onnx`, 345+ 类, A100 约 5 分钟)
+#@title 6. 训练模型 2：海克斯强化符文图标分类器 (`p1_augment_icon.onnx`, 295 视觉簇, A100 约 5 分钟)
 AUG_EPOCHS = 22  #@param {type:"integer"}
 AUG_SAMPLES_PER_CLASS = 90  #@param {type:"integer"}
 
@@ -530,6 +545,7 @@ aug_onnx, aug_labels = train_and_export(
     epochs=AUG_EPOCHS,
     batch_size=BATCH_SIZE,
     lr=2.5e-3,
+    extra_meta={"group_to_ids": aug_train_ds.group_to_ids},
 )
             """
         ),
@@ -543,6 +559,10 @@ def eval_real_crops(onnx_path: Path, labels_path: Path, crops_dir: Path, title: 
         return
     meta = json.loads(labels_path.read_text(encoding="utf-8"))
     classes = meta["classes"]
+    group_to_ids = meta.get("group_to_ids", {})
+    all_known = set(classes)
+    for ms in group_to_ids.values():
+        all_known.update(ms)
     sz = int(meta["input_size"])
     sess = ort.InferenceSession(str(onnx_path), providers=["CPUExecutionProvider"])
     in_name = sess.get_inputs()[0].name
@@ -551,7 +571,7 @@ def eval_real_crops(onnx_path: Path, labels_path: Path, crops_dir: Path, title: 
     ok, total = 0, 0
     for r in rows:
         gt = r.get("gt_id")
-        if not gt or gt not in classes:
+        if not gt or gt not in all_known:
             continue
         im = cv2.imread(str(crops_dir / r["file"]))
         if im is None:
@@ -560,8 +580,9 @@ def eval_real_crops(onnx_path: Path, labels_path: Path, crops_dir: Path, title: 
         x = _to_tensor(rgb).unsqueeze(0).numpy()
         logits = sess.run(None, {in_name: x})[0][0]
         pred = classes[int(np.argmax(logits))]
+        members = group_to_ids.get(pred, [pred])
         total += 1
-        if pred == gt:
+        if gt in members:
             ok += 1
         else:
             print(f"  MISS {r['file']}: gt={gt} pred={pred}")

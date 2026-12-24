@@ -303,6 +303,7 @@ class _ONNXIconModel:
         self.session = None
         self.input_name = ""
         self.labels: list[str] = []
+        self.group_to_ids: dict[str, list[str]] = {}
         if self.onnx_path.exists() and self.labels_path.exists():
             import onnxruntime as ort
 
@@ -315,8 +316,11 @@ class _ONNXIconModel:
             self.input_name = self.session.get_inputs()[0].name
             meta = json.loads(self.labels_path.read_text(encoding="utf-8"))
             self.labels = meta["classes"] if isinstance(meta, dict) else list(meta)
-            if isinstance(meta, dict) and "input_size" in meta:
-                self.input_size = int(meta["input_size"])
+            if isinstance(meta, dict):
+                if "input_size" in meta:
+                    self.input_size = int(meta["input_size"])
+                if "group_to_ids" in meta and isinstance(meta["group_to_ids"], dict):
+                    self.group_to_ids = meta["group_to_ids"]
 
     @property
     def available(self) -> bool:
@@ -340,7 +344,7 @@ class _ONNXIconModel:
 
 
 class _ItemIconClassifier:
-    """Classifies 2D Item Bench slots using ONNX MobileNetV3 (if available) or badge-aware LAB templates."""
+    """Classifies 2D Item Bench slots using ONNX MobileNetV3 (with LAB template fusion/fallback)."""
 
     def __init__(self, index: _P1CatalogIndex, models_dir: Path, threads: int = 2) -> None:
         self.index = index
@@ -401,13 +405,9 @@ class _ItemIconClassifier:
         warm = (hsv[:, :, 0] >= 8) & (hsv[:, :, 0] <= 34) & (hsv[:, :, 1] > 110) & (hsv[:, :, 2] > 140)
         return float(warm.mean()) > 0.14
 
-    def classify(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float, Literal["onnx", "template", "none"]]:
-        if self.onnx.available:
-            pred, conf = self.onnx.predict(crop_bgr)
-            return pred, conf, "onnx"
+    def _classify_template(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float]:
         if self.feats_full is None or crop_bgr.size == 0:
-            return None, 0.0, "none"
-
+            return None, 0.0
         has_badge = self._has_top_left_stack_badge(crop_bgr)
         if has_badge and self.feats_nobadge is not None:
             q = self._extract_lab(crop_bgr, mask_top_left=True)
@@ -415,20 +415,36 @@ class _ItemIconClassifier:
         else:
             q = self._extract_lab(crop_bgr, mask_top_left=False)
             sims = self.feats_full @ q
-            # Also check badge-masked score in case badge is white/dim
             if self.feats_nobadge is not None:
                 q_nb = self._extract_lab(crop_bgr, mask_top_left=True)
                 sims_nb = self.feats_nobadge @ q_nb
                 sims = np.maximum(sims, 0.96 * sims_nb)
-
         idx = int(np.argmax(sims))
         raw_sim = float(sims[idx])
         conf = float(np.clip((raw_sim + 0.15) / 1.0, 0.0, 1.0))
-        return self.item_ids[idx], round(conf, 4), "template"
+        return self.item_ids[idx], round(conf, 4)
+
+    def classify(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float, Literal["onnx", "template", "none"]]:
+        if self.onnx.available:
+            pred, conf = self.onnx.predict(crop_bgr)
+            if pred == "EMPTY" or conf >= 0.50:
+                return pred, conf, "onnx"
+            # Low-confidence ONNX: cross-check with <0.2ms Data Dragon LAB template
+            t_id, t_conf = self._classify_template(crop_bgr)
+            if t_id == pred and t_id is not None:
+                return pred, round(min(1.0, max(conf, t_conf) + 0.08), 4), "onnx"
+            if t_id is not None and t_conf >= 0.62 and conf < 0.42:
+                return t_id, t_conf, "template"
+            return pred, conf, "onnx"
+
+        t_id, t_conf = self._classify_template(crop_bgr)
+        if t_id is None:
+            return None, 0.0, "none"
+        return t_id, t_conf, "template"
 
 
 class _AugmentIconClassifier:
-    """Classifies Augment card icons via ONNX MobileNetV3 (if available) or luminance-silhouette cosine."""
+    """Classifies Augment card icons via ONNX MobileNetV3 (with MD5 group resolution) or silhouette cosine."""
 
     def __init__(self, index: _P1CatalogIndex, models_dir: Path, threads: int = 2) -> None:
         self.index = index
@@ -473,17 +489,42 @@ class _AugmentIconClassifier:
         if vecs:
             self.feats = np.stack(vecs, axis=0)
 
-    def classify(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float, Literal["onnx", "template", "none"]]:
+    def resolve_group(self, rep_id: Optional[str], tier_hint: str = "unknown") -> tuple[Optional[str], list[str]]:
+        if rep_id is None:
+            return None, []
+        members = self.onnx.group_to_ids.get(rep_id, [rep_id])
+        if len(members) <= 1:
+            return rep_id, members
+        # Tier-aware disambiguation for pixel-identical icon pairs (e.g. Gold Circlet vs Prismatic Crown)
+        if tier_hint == "prismatic":
+            for m in members:
+                if "Crown" in m or m.endswith("III") or "Prismatic" in m:
+                    return m, members
+        elif tier_hint == "gold":
+            for m in members:
+                if "Circlet" in m or "Crest" in m or m.endswith("II"):
+                    return m, members
+        elif tier_hint == "silver":
+            for m in members:
+                if m.endswith("I") and not m.endswith("II"):
+                    return m, members
+        return members[0], members
+
+    def classify(
+        self, crop_bgr: np.ndarray, tier_hint: str = "unknown"
+    ) -> tuple[Optional[str], float, Literal["onnx", "template", "none"], list[str]]:
         if self.onnx.available:
-            pred, conf = self.onnx.predict(crop_bgr)
-            return pred, conf, "onnx"
+            rep_id, conf = self.onnx.predict(crop_bgr)
+            resolved, members = self.resolve_group(rep_id, tier_hint=tier_hint)
+            return resolved, conf, "onnx", members
         if self.feats is None or crop_bgr.size == 0:
-            return None, 0.0, "none"
+            return None, 0.0, "none", []
         q = self._extract_silhouette(crop_bgr, is_rgba=False)
         sims = self.feats @ q
         idx = int(np.argmax(sims))
         conf = float(np.clip((float(sims[idx]) + 1.0) * 0.5, 0.0, 1.0))
-        return self.aug_ids[idx], round(conf, 4), "template"
+        aid = self.aug_ids[idx]
+        return aid, round(conf, 4), "template", [aid]
 
 
 # ---------------------------------------------------------------------------
@@ -984,13 +1025,13 @@ class P1Recognizer:
             ocr_id, ocr_name, ocr_score = self.index.match_augment(ocr_txt, tier_hint=tier, min_score=0.56)
 
             # 2. Visual Icon Classifier (ONNX MobileNetV3 when trained, else silhouette cosine)
-            vis_id, vis_score, vis_backend = self.aug_clf.classify(icon_crop)
+            vis_id, vis_score, vis_backend, vis_members = self.aug_clf.classify(icon_crop, tier_hint=tier)
 
             # 3. Dual-Modal Fusion
             chosen_id: Optional[str] = None
             chosen_conf = 0.0
             reason = ""
-            if ocr_id is not None and vis_id == ocr_id:
+            if ocr_id is not None and (vis_id == ocr_id or ocr_id in vis_members):
                 chosen_id = ocr_id
                 chosen_conf = round(min(1.0, max(ocr_score, vis_score) + 0.05), 4)
                 reason = f"ocr+{vis_backend}_agree"
@@ -998,7 +1039,7 @@ class P1Recognizer:
                 chosen_id = ocr_id
                 chosen_conf = round(min(1.0, 0.7 * ocr_score + 0.3 * ocr_raw_conf), 4)
                 reason = "ocr_primary"
-            elif vis_backend == "onnx" and vis_id is not None and vis_score >= 0.75:
+            elif vis_backend == "onnx" and vis_id is not None and vis_score >= 0.65:
                 chosen_id = vis_id
                 chosen_conf = vis_score
                 reason = "onnx_visual_primary"
@@ -1006,7 +1047,7 @@ class P1Recognizer:
                 chosen_id = ocr_id
                 chosen_conf = round(ocr_score * 0.9, 4)
                 reason = "ocr_fallback"
-            elif vis_backend == "onnx" and vis_id is not None and vis_score >= 0.65:
+            elif vis_backend == "onnx" and vis_id is not None and vis_score >= 0.45:
                 chosen_id = vis_id
                 chosen_conf = vis_score
                 reason = "onnx_fallback"

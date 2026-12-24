@@ -104,9 +104,12 @@ def test_p1_real_augment_modal_prismatic_3choice(p1_recognizer: P1Recognizer) ->
 
 
 def test_p1_onnx_hook_graceful_fallback_and_dynamic_gold(p1_recognizer: P1Recognizer) -> None:
-    # Without models/p1/*.onnx present, classifiers stay in template mode cleanly
-    assert p1_recognizer.item_clf.onnx.available is False
-    assert p1_recognizer.aug_clf.onnx.available is False
+    # Verify graceful fallback when models_dir has no ONNX weights
+    roi = ROIProfile.from_json(ROOT / "configs/roi_profiles/cn_pc_16x9_s19.json")
+    cat = TFTCatalog(ROOT / "data/static/ddragon")
+    fallback_p1 = P1Recognizer(roi, cat, ocr=p1_recognizer.ocr, models_dir=ROOT / "models/_nonexistent_")
+    assert fallback_p1.item_clf.onnx.available is False
+    assert fallback_p1.aug_clf.onnx.available is False
     # Blank frame must never false-trigger augment modal
     blank = np.zeros((720, 1280, 3), dtype=np.uint8)
     obs = p1_recognizer.recognize(blank, frame_index=1, timestamp_sec=1.0, source_id="blank")
