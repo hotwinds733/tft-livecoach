@@ -21,6 +21,7 @@ from tft_livecoach.core.schemas import ROIRect
 from tft_livecoach.state.causal_tracker import CausalGameStateTracker
 from tft_livecoach.vision.p0_recognizer import P0Recognizer
 from tft_livecoach.vision.p1_recognizer import P1Recognizer
+from tft_livecoach.vision.p2_recognizer import P2BoardRecognizer
 
 
 class StudioState:
@@ -33,6 +34,7 @@ class StudioState:
         videos_dir: Path,
         export_dir: Path,
         p1_recognizer: Optional[P1Recognizer] = None,
+        p2_recognizer: Optional[P2BoardRecognizer] = None,
         coach: Optional[TacticalCoach] = None,
     ) -> None:
         self.lock = threading.Lock()
@@ -44,6 +46,11 @@ class StudioState:
             catalog=recognizer.catalog,
             ocr=recognizer.ocr,
             enable_dirty_roi_cache=False,
+        )
+        self.p2_recognizer = p2_recognizer or P2BoardRecognizer(
+            roi_profile=roi_profile,
+            catalog=recognizer.catalog,
+            p1_recognizer=self.p1_recognizer,
         )
         self.coach = coach or TacticalCoach(ddragon_dir=recognizer.catalog.ddragon_dir)
         self.videos_dir = videos_dir
@@ -187,6 +194,7 @@ def create_studio_app(
         frame_index: int,
         include_crops: bool = Query(default=True),
         include_p1: bool = Query(default=True),
+        include_p2: bool = Query(default=True),
     ) -> JSONResponse:
         with state.lock:
             if state.source is None:
@@ -210,7 +218,19 @@ def create_studio_app(
                 if include_p1
                 else None
             )
-            advice = state.coach.advise(obs, p1_obs)
+            p2_obs = (
+                state.p2_recognizer.recognize(
+                    pkt.image_bgr,
+                    frame_index=pkt.frame_index,
+                    timestamp_sec=pkt.timestamp_sec,
+                    source_id=pkt.source_id,
+                    augment_modal_open=bool(p1_obs and p1_obs.augment_modal_open),
+                    extract_appearance=False,
+                )
+                if include_p2
+                else None
+            )
+            advice = state.coach.advise(obs, p1_obs, p2_obs)
             crops_b64: dict[str, str] = {}
             if include_crops:
                 for key in state.roi_profile.regions:
@@ -221,6 +241,7 @@ def create_studio_app(
             {
                 "observation": obs.model_dump(),
                 "p1": p1_obs.model_dump() if p1_obs is not None else None,
+                "p2": p2_obs.model_dump() if p2_obs is not None else None,
                 "advice": advice.model_dump(),
                 "crops": crops_b64,
             }

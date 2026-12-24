@@ -126,6 +126,7 @@ class TacticalCoach:
         self,
         p0: P0Observation | CausalStateSnapshot,
         p1: Optional[P1Observation] = None,
+        p2: Optional[object] = None,
     ) -> TacticalAdvice:
         t0 = time.perf_counter()
 
@@ -165,6 +166,16 @@ class TacticalCoach:
             item_slams[0] = item_slams[0].model_copy(
                 update={"reason": item_slams[0].reason + "（备战区有拆卸器，可放心先合打工）"}
             )
+
+        # 3b. Board cap check from P2 (during prep phase only)
+        if p2 is not None and getattr(p2, "phase", None) == "prep":
+            b_cnt = len(getattr(p2, "board_units", []))
+            bench_cnt = len(getattr(p2, "bench_units", []))
+            if level is not None and b_cnt < level and bench_cnt > 0:
+                warnings.append(f"棋盘人口未上满（场上 {b_cnt} / 等级 {level}），备战席还有 {bench_cnt} 个棋子可补上场！")
+            for w in getattr(p2, "warnings", []):
+                if w not in warnings:
+                    warnings.append(w)
 
         # 4. Augment 3-Choice Modal Advice (from P1, only when open)
         augment_advice: Optional[AugmentModalAdvice] = None
