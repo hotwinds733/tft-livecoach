@@ -1,0 +1,763 @@
+{
+  "source": "Tencent CN Official TFT CDN (game.gtimg.cn) cross-verified with Riot Data Dragon 16.24.1",
+  "version": "16.24",
+  "season": "2026.S19",
+  "champions": {
+    "DA_19_Ahri": {
+      "name": "阿狸",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "编舞师"
+      ]
+    },
+    "DA_AkaliKDA19": {
+      "name": "阿卡丽",
+      "cost": 5,
+      "traits": [
+        "K/DA"
+      ]
+    },
+    "DA_Akali_TrueDamage19": {
+      "name": "阿卡丽",
+      "cost": 5,
+      "traits": [
+        "真实伤害",
+        "说唱女王"
+      ]
+    },
+    "DA_Alistar19": {
+      "name": "阿利斯塔",
+      "cost": 4,
+      "traits": [
+        "乡村音乐"
+      ]
+    },
+    "DA_Alune19": {
+      "name": "拉露恩",
+      "cost": 4,
+      "traits": [
+        "天才",
+        "心之钢",
+        "经纪人"
+      ]
+    },
+    "DA_Amumu19": {
+      "name": "阿木木",
+      "cost": 3,
+      "traits": [
+        "EMO"
+      ]
+    },
+    "DA_Annie19": {
+      "name": "安妮",
+      "cost": 2,
+      "traits": [
+        "主宰",
+        "法师",
+        "离子火花"
+      ]
+    },
+    "DA_Aphelios19": {
+      "name": "厄斐琉斯",
+      "cost": 5,
+      "traits": [
+        "心之钢"
+      ]
+    },
+    "DA_Ashe19": {
+      "name": "艾希",
+      "cost": 2,
+      "traits": [
+        "海之歌",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Aurora19": {
+      "name": "阿萝拉",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "非主流"
+      ]
+    },
+    "DA_Bard19": {
+      "name": "巴德",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "迅击鼓手"
+      ]
+    },
+    "DA_BaronNashor19": {
+      "name": "纳什男爵",
+      "cost": 7,
+      "traits": [
+        "一只怪乐团"
+      ]
+    },
+    "DA_Braum19": {
+      "name": "布隆",
+      "cost": 3,
+      "traits": [
+        "主宰",
+        "大触打击乐"
+      ]
+    },
+    "DA_Briar19": {
+      "name": "贝蕾亚",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "舞者"
+      ]
+    },
+    "DA_Camille19": {
+      "name": "卡蜜尔",
+      "cost": 2,
+      "traits": [
+        "摇滚恶魔",
+        "舞者"
+      ]
+    },
+    "DA_Draven19": {
+      "name": "德莱文",
+      "cost": 3,
+      "traits": [
+        "大触打击乐",
+        "花式射手"
+      ]
+    },
+    "DA_DrMundo19": {
+      "name": "蒙多医生",
+      "cost": 5,
+      "traits": [
+        "唱片大亨",
+        "经纪人"
+      ]
+    },
+    "DA_Ekko19": {
+      "name": "艾克",
+      "cost": 3,
+      "traits": [
+        "主宰",
+        "天才",
+        "真实伤害"
+      ]
+    },
+    "DA_Elise19": {
+      "name": "伊莉丝",
+      "cost": 1,
+      "traits": [
+        "主唱",
+        "离子火花"
+      ]
+    },
+    "DA_Evelynn19": {
+      "name": "伊芙琳",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "非主流"
+      ]
+    },
+    "DA_Ezreal19": {
+      "name": "伊泽瑞尔",
+      "cost": 2,
+      "traits": [
+        "安可",
+        "心之钢"
+      ]
+    },
+    "DA_Galio19": {
+      "name": "加里奥",
+      "cost": 3,
+      "traits": [
+        "主唱",
+        "爵士乐"
+      ]
+    },
+    "DA_Garen19": {
+      "name": "盖伦",
+      "cost": 4,
+      "traits": [
+        "合成器浪潮",
+        "编舞师"
+      ]
+    },
+    "DA_Gnar19": {
+      "name": "纳尔",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "花式射手"
+      ]
+    },
+    "DA_Gragas19": {
+      "name": "古拉加斯",
+      "cost": 2,
+      "traits": [
+        "K/DA",
+        "主宰"
+      ]
+    },
+    "DA_Graves19": {
+      "name": "格雷福斯",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "非主流"
+      ]
+    },
+    "DA_Gwen19": {
+      "name": "格温",
+      "cost": 5,
+      "traits": [
+        "灵罗吉他",
+        "离子火花"
+      ]
+    },
+    "DA_Illaoi19": {
+      "name": "俄洛伊",
+      "cost": 2,
+      "traits": [
+        "主唱",
+        "大触打击乐"
+      ]
+    },
+    "DA_Janna19": {
+      "name": "迦娜",
+      "cost": 5,
+      "traits": [
+        "乐风仙子",
+        "国风",
+        "天才"
+      ]
+    },
+    "DA_Jax19": {
+      "name": "贾克斯",
+      "cost": 2,
+      "traits": [
+        "护卫",
+        "电子舞曲",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Jhin19": {
+      "name": "烬",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "安可"
+      ]
+    },
+    "DA_Jinx19": {
+      "name": "金克丝",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "音乐制作人"
+      ]
+    },
+    "DA_Kaisa19": {
+      "name": "卡莎",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "花式射手"
+      ]
+    },
+    "DA_Karthus19": {
+      "name": "卡尔萨斯",
+      "cost": 2,
+      "traits": [
+        "五杀乐队",
+        "法师"
+      ]
+    },
+    "DA_Katarina19": {
+      "name": "卡特琳娜",
+      "cost": 1,
+      "traits": [
+        "古典乐",
+        "舞者"
+      ]
+    },
+    "DA_Kayle19": {
+      "name": "凯尔",
+      "cost": 4,
+      "traits": [
+        "五杀乐队",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Kayn19": {
+      "name": "凯隐",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ]
+    },
+    "DA_Kennen19": {
+      "name": "凯南",
+      "cost": 1,
+      "traits": [
+        "护卫",
+        "真实伤害"
+      ]
+    },
+    "DA_Kobuko19": {
+      "name": "可酷伯",
+      "cost": 1,
+      "traits": [
+        "主唱",
+        "高能流行"
+      ]
+    },
+    "DA_KSante19": {
+      "name": "奎桑提",
+      "cost": 3,
+      "traits": [
+        "心之钢",
+        "护卫"
+      ]
+    },
+    "DA_LeeSin19": {
+      "name": "李青",
+      "cost": 5,
+      "traits": [
+        "国风"
+      ]
+    },
+    "DA_Leona19": {
+      "name": "蕾欧娜",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "护卫",
+        "经纪人"
+      ]
+    },
+    "DA_Lillia19": {
+      "name": "莉莉娅",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "护卫"
+      ]
+    },
+    "DA_Locke19": {
+      "name": "洛克",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Lucian19": {
+      "name": "卢锡安",
+      "cost": 2,
+      "traits": [
+        "安可",
+        "爵士乐",
+        "音乐制作人"
+      ]
+    },
+    "DA_Lulu19": {
+      "name": "璐璐",
+      "cost": 2,
+      "traits": [
+        "编舞师",
+        "高能流行"
+      ]
+    },
+    "DA_Lux19": {
+      "name": "拉克丝",
+      "cost": 2,
+      "traits": [
+        "天才",
+        "离子火花"
+      ]
+    },
+    "DA_Malzahar19": {
+      "name": "玛尔扎哈",
+      "cost": 3,
+      "traits": [
+        "作曲家",
+        "天才"
+      ]
+    },
+    "DA_Mel19": {
+      "name": "梅尔",
+      "cost": 4,
+      "traits": [
+        "R&B",
+        "法师"
+      ]
+    },
+    "DA_MissFortune19": {
+      "name": "厄运小姐",
+      "cost": 5,
+      "traits": [
+        "8比特音乐",
+        "音乐制作人"
+      ]
+    },
+    "DA_Mordekaiser19": {
+      "name": "莫德凯撒",
+      "cost": 5,
+      "traits": [
+        "五杀乐队"
+      ]
+    },
+    "DA_Nasus19": {
+      "name": "内瑟斯",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "护卫"
+      ]
+    },
+    "DA_Neeko19": {
+      "name": "妮蔻",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "天才",
+        "安可"
+      ]
+    },
+    "DA_Nidalee19": {
+      "name": "奈德丽",
+      "cost": 5,
+      "traits": [
+        "编舞师",
+        "马里亚奇"
+      ]
+    },
+    "DA_Nunu19": {
+      "name": "努努和威朗普",
+      "cost": 5,
+      "traits": [
+        "主唱",
+        "迪斯科"
+      ]
+    },
+    "DA_Olaf19": {
+      "name": "奥拉夫",
+      "cost": 1,
+      "traits": [
+        "主宰",
+        "五杀乐队",
+        "摇滚恶魔"
+      ]
+    },
+    "DA_Pyke19": {
+      "name": "派克",
+      "cost": 5,
+      "traits": [
+        "摇滚恶魔",
+        "非主流"
+      ]
+    },
+    "DA_Qiyana19": {
+      "name": "奇亚娜",
+      "cost": 2,
+      "traits": [
+        "真实伤害",
+        "非主流"
+      ]
+    },
+    "DA_Rakan19": {
+      "name": "洛",
+      "cost": 7,
+      "traits": [
+        "幻翎BOYS",
+        "编舞师"
+      ]
+    },
+    "DA_Rell19": {
+      "name": "芮尔",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "节奏大师"
+      ]
+    },
+    "DA_RenataGlasc19": {
+      "name": "烈娜塔·戈拉斯克",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "编舞师"
+      ]
+    },
+    "DA_Renekton19": {
+      "name": "雷克顿",
+      "cost": 2,
+      "traits": [
+        "主唱",
+        "海之歌"
+      ]
+    },
+    "DA_Samira19": {
+      "name": "莎弥拉",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "花式射手",
+        "非主流"
+      ]
+    },
+    "DA_Senna19": {
+      "name": "赛娜",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "音乐制作人"
+      ]
+    },
+    "DA_Seraphine19_Indie": {
+      "name": "萨勒芬妮",
+      "cost": 2,
+      "traits": [
+        "独立音乐人"
+      ]
+    },
+    "DA_Sett19": {
+      "name": "瑟提",
+      "cost": 1,
+      "traits": [
+        "主唱",
+        "心之钢"
+      ]
+    },
+    "DA_Shyvana19": {
+      "name": "希瓦娜",
+      "cost": 4,
+      "traits": [
+        "主唱",
+        "离子火花"
+      ]
+    },
+    "DA_Smeech19": {
+      "name": "史密奇",
+      "cost": 7,
+      "traits": [
+        "爵士乐",
+        "舞者"
+      ]
+    },
+    "DA_Sona19": {
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "合奏",
+        "音乐总监"
+      ]
+    },
+    "DA_Swain19": {
+      "name": "斯维因",
+      "cost": 3,
+      "traits": [
+        "主唱",
+        "摇滚恶魔",
+        "法师"
+      ]
+    },
+    "DA_Syndra19": {
+      "name": "辛德拉",
+      "cost": 3,
+      "traits": [
+        "海之歌",
+        "编舞师"
+      ]
+    },
+    "DA_Taliyah19": {
+      "name": "塔莉垭",
+      "cost": 5,
+      "traits": [
+        "安可",
+        "海之歌"
+      ]
+    },
+    "DA_Taric19": {
+      "name": "塔里克",
+      "cost": 1,
+      "traits": [
+        "主宰",
+        "海之歌"
+      ]
+    },
+    "DA_Teemo19": {
+      "name": "提莫",
+      "cost": 5,
+      "traits": [
+        "气氛大王",
+        "高能流行"
+      ]
+    },
+    "DA_Thresh19": {
+      "name": "锤石",
+      "cost": 4,
+      "traits": [
+        "主唱",
+        "古典乐"
+      ]
+    },
+    "DA_Tibbers19": {
+      "name": "提伯斯",
+      "cost": 3,
+      "traits": [
+        "护卫",
+        "离子火花"
+      ]
+    },
+    "DA_Tristana19": {
+      "name": "崔丝塔娜",
+      "cost": 2,
+      "traits": [
+        "音乐制作人",
+        "高能流行"
+      ]
+    },
+    "DA_TwistedFate19": {
+      "name": "崔斯特",
+      "cost": 5,
+      "traits": [
+        "探戈",
+        "花式射手"
+      ]
+    },
+    "DA_Varus19": {
+      "name": "韦鲁斯",
+      "cost": 1,
+      "traits": [
+        "安可",
+        "摇滚恶魔"
+      ]
+    },
+    "DA_Vayne19": {
+      "name": "薇恩",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "花式射手"
+      ]
+    },
+    "DA_Vi19": {
+      "name": "蔚",
+      "cost": 5,
+      "traits": [
+        "主宰",
+        "电子舞曲"
+      ]
+    },
+    "DA_Viego19": {
+      "name": "佛耶戈",
+      "cost": 3,
+      "traits": [
+        "五杀乐队",
+        "编舞师",
+        "舞者"
+      ]
+    },
+    "DA_Vladimir19": {
+      "name": "弗拉基米尔",
+      "cost": 5,
+      "traits": [
+        "古典乐",
+        "法师"
+      ]
+    },
+    "DA_Wukong19": {
+      "name": "孙悟空",
+      "cost": 4,
+      "traits": [
+        "国风"
+      ]
+    },
+    "DA_Xayah19": {
+      "name": "霞",
+      "cost": 4,
+      "traits": [
+        "国风",
+        "音乐制作人"
+      ]
+    },
+    "DA_Yasuo19": {
+      "name": "亚索",
+      "cost": 4,
+      "traits": [
+        "真实伤害",
+        "舞者"
+      ]
+    },
+    "DA_Yone19": {
+      "name": "永恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ]
+    },
+    "DA_Yorick19": {
+      "name": "约里克",
+      "cost": 4,
+      "traits": [
+        "主宰",
+        "五杀乐队"
+      ]
+    },
+    "DA_Yunara19": {
+      "name": "芸阿娜",
+      "cost": 1,
+      "traits": [
+        "离子火花",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Yuumi19": {
+      "name": "悠米",
+      "cost": 4,
+      "traits": [
+        "大触打击乐",
+        "安可"
+      ]
+    },
+    "DA_Zac19": {
+      "name": "扎克",
+      "cost": 4,
+      "traits": [
+        "主宰",
+        "海之歌"
+      ]
+    },
+    "DA_Zeri19": {
+      "name": "泽丽",
+      "cost": 5,
+      "traits": [
+        "哥特",
+        "迅击鼓手"
+      ]
+    },
+    "DA_Ziggs19": {
+      "name": "吉格斯",
+      "cost": 1,
+      "traits": [
+        "法师",
+        "迅击鼓手",
+        "高能流行"
+      ]
+    },
+    "DA_Zoe19": {
+      "name": "佐伊",
+      "cost": 1,
+      "traits": [
+        "法师",
+        "海之歌"
+      ]
+    }
+  }
+}

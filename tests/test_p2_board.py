@@ -173,3 +173,80 @@ def test_p2_crop_3d_sprite_and_missing_onnx_graceful() -> None:
     assert patch.shape[0] >= 75 and patch.shape[1] >= 80
     assert P2BoardRecognizer.crop_3d_sprite(dummy_frame, 0.999, 0.999, 1280, 720, 0, 0) is None
 
+
+def test_p2_trait_prior_promotes_matching_board_champion(p2_recognizer: P2BoardRecognizer) -> None:
+    # Visual Top-2 is ambiguous: DrMundo (0.36, 0 matching traits) vs Ahri (0.28, matches K/DA + 编舞师!)
+    raw = [("DA_DrMundo19", 0.36), ("DA_19_Ahri", 0.28), ("DA_Leona19", 0.12)]
+    reranked, used = p2_recognizer.apply_trait_prior(raw, {"K/DA", "编舞师"})
+    assert used is True
+    assert reranked[0][0] == "DA_19_Ahri"
+    assert reranked[0][1] > 0.60
+
+
+def test_causal_board_tracker_multiframe_voting_and_priority_guard() -> None:
+    from tft_livecoach.vision.p1_recognizer import P1Observation, TraitObservation
+
+    cat = TFTCatalog(ROOT / "data/static/ddragon")
+    tracker = CausalBoardTracker(catalog=cat)
+    p1_kda = P1Observation(
+        frame_index=1,
+        timestamp_sec=10.0,
+        traits=[
+            TraitObservation(row_index=0, status=ObservationStatus.OBSERVED, trait_name="K/DA", count=3, active=True),
+            TraitObservation(row_index=1, status=ObservationStatus.OBSERVED, trait_name="编舞师", count=2, active=True),
+        ],
+    )
+    # Frame 1: board hex (3,3) is visually uncertain (top1=0.35), below single-frame lock without prior
+    u_f1 = UnitObservation(
+        zone="board",
+        hex_row=3,
+        hex_col=3,
+        cx_norm=0.50,
+        cy_norm=0.54,
+        star_level=2,
+        appearance_feat=[0.6, 0.6, 0.4, 0.2],
+        top_candidates=[("DA_DrMundo19", 0.33), ("DA_19_Ahri", 0.29), ("DA_Garen19", 0.12)],
+    )
+    res1 = tracker.update(
+        P2BoardObservation(frame_index=1, timestamp_sec=10.0, phase="prep", board_units=[u_f1]),
+        p1_obs=p1_kda,
+    )
+    # Frame 2: consistent observation -> multi-frame EMA voting + trait prior locks 阿狸!
+    res2 = tracker.update(
+        P2BoardObservation(frame_index=2, timestamp_sec=11.0, phase="prep", board_units=[u_f1.model_copy()]),
+        p1_obs=p1_kda,
+    )
+    assert res2.board_units[0].champion_id == "DA_19_Ahri"
+    assert res2.board_units[0].champion_name == "阿狸"
+    assert "trait_prior+vote" in res2.board_units[0].identity_source
+    assert res2.board_units[0].identity_confidence >= 0.60
+
+    # Priority guard: a unit already locked by causal_shop_buy_binding MUST NOT be overwritten by noisy 3D visual
+    u_shop = UnitObservation(
+        zone="bench",
+        bench_slot=1,
+        cx_norm=0.27,
+        cy_norm=0.66,
+        star_level=1,
+        champion_id="DA_Ezreal19",
+        champion_name="伊泽瑞尔",
+        identity_status=ObservationStatus.INFERRED,
+        identity_source="causal_shop_buy_binding",
+        identity_confidence=0.85,
+        appearance_feat=[0.1, 0.9, 0.1, 0.1],
+        top_candidates=[("DA_Leona19", 0.92), ("DA_Ezreal19", 0.05)],
+    )
+    res3 = tracker.update(
+        P2BoardObservation(
+            frame_index=3,
+            timestamp_sec=12.0,
+            phase="prep",
+            board_units=[u_f1.model_copy()],
+            bench_units=[u_shop],
+        ),
+        p1_obs=p1_kda,
+    )
+    assert res3.bench_units[0].champion_name == "伊泽瑞尔"
+    assert res3.bench_units[0].identity_source == "causal_shop_buy_binding"
+
+

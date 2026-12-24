@@ -1,16 +1,22 @@
-"""Strictly causal multi-frame P2 Board & Bench Tracker with Shop-Buy Binding & Combat Freeze.
+"""Strictly causal multi-frame P2 Board & Bench Tracker with Trait-Prior + Multi-Frame Voting & Combat Freeze.
 
 Key invariants (Codex Decisions #1 & #4):
 1. Strictly causal: frame t depends ONLY on observations <= t.
 2. Combat Freeze: during `phase == "combat"`, NEVER overwrites the confirmed preparation board
    roster; carries forward the last confirmed prep board with explicit `status=INFERRED`,
    `confirmed_at_ts`, and `roster_source="prep_board_carry_forward"`.
-3. Causal Shop-Buy -> Bench Binding: consumes `buy` actions from `CausalGameStateTracker`;
-   when a previously empty bench slot becomes occupied (`1*`) within 3.0s of a shop buy, binds
-   that unit's `champion_name` (`status=INFERRED, source="causal_shop_buy_binding"`).
-4. Multi-Frame Drag/Reposition Tracking: propagates bound champion identities when a player
-   moves a unit from bench -> board or hex -> hex using appearance similarity + star/item match.
-5. Cross-validation against P0 `level` (under-cap / summon alerts) and P1 `traits`.
+3. Identity Priority Hierarchy (never lets weaker noisy vision overwrite stronger evidence!):
+   - Priority 4: `unit_inspect` (explicit right-panel OCR)
+   - Priority 3: `causal_shop_buy_binding` / `tracked_move(...)` from shop buy (~98% accurate)
+   - Priority 2: `p2_3d_trait_prior+vote` / `p2_3d_multiframe_vote` / `p2_3d_trait_prior` / `p2_unit_3d_onnx`
+   - Priority 0: `unidentified_3d_sprite` (`UNKNOWN`)
+4. Causal Multi-Frame EMA Voting + Soft Bayesian Trait-Prior:
+   - Accumulates decaying Top-5 3D ONNX probabilities across consecutive prep frames per `unit_uid`
+     (`score[cid] = 0.72 * score[cid] + p_fused(cid)`).
+   - For `board` units when P1 observes active/displayed traits on the left panel, multiplies candidate
+     likelihoods by `3.2x` (>=2 matching traits), `2.2x` (1 matching trait), or `0.70x` (0 match).
+   - Locks consensus once `frames >= 2` and `share >= 0.46` and `top1/top2 >= 2.2`, preserving identity
+     across combat freezes and board repositions.
 """
 
 from __future__ import annotations
@@ -21,6 +27,7 @@ from typing import Optional
 
 import numpy as np
 
+from tft_livecoach.core.catalog import TFTCatalog
 from tft_livecoach.core.schemas import (
     CausalStateSnapshot,
     InferredAction,
@@ -46,11 +53,30 @@ def _cosine_sim(a: list[float], b: list[float]) -> float:
     return float(np.dot(va, vb) / ((np.linalg.norm(va) * np.linalg.norm(vb)) + 1e-6))
 
 
-class CausalBoardTracker:
-    """Tracks board & bench units causally across frames with combat-phase freeze & shop-buy binding."""
+def _source_priority(source: str) -> int:
+    if not source or source == "unidentified_3d_sprite":
+        return 0
+    if "unit_inspect" in source:
+        return 4
+    if "causal_shop_buy_binding" in source or source.startswith("tracked_move"):
+        return 3
+    if "p2_3d" in source or "p2_unit_3d" in source:
+        return 2
+    return 1
 
-    def __init__(self, buy_bind_window_sec: float = 3.0) -> None:
+
+class CausalBoardTracker:
+    """Tracks board & bench units causally with combat freeze, shop-buy binding, trait prior & multi-frame voting."""
+
+    def __init__(
+        self,
+        buy_bind_window_sec: float = 3.0,
+        catalog: Optional[TFTCatalog] = None,
+        vote_decay: float = 0.72,
+    ) -> None:
         self.buy_bind_window_sec = buy_bind_window_sec
+        self.catalog = catalog
+        self.vote_decay = vote_decay
         self._last_ts: float = -1.0
         self._pending_buys: deque[_PendingBuy] = deque(maxlen=16)
 
@@ -60,8 +86,17 @@ class CausalBoardTracker:
         self._confirmed_ts: Optional[float] = None
         self._next_track_id: int = 1
 
+        # Causal per-track multi-frame 3D probability accumulator
+        self._vote_scores: dict[str, dict[str, float]] = {}
+        self._vote_frames: dict[str, int] = {}
+        self._vote_used_prior: dict[str, bool] = {}
+
     def reset(self) -> None:
-        self.__init__(buy_bind_window_sec=self.buy_bind_window_sec)
+        self.__init__(
+            buy_bind_window_sec=self.buy_bind_window_sec,
+            catalog=self.catalog,
+            vote_decay=self.vote_decay,
+        )
 
     def _enqueue_buys(self, actions: list[InferredAction], now_ts: float) -> None:
         for act in actions:
@@ -76,7 +111,6 @@ class CausalBoardTracker:
                             cost=act.details.get("cost"),
                         )
                     )
-        # Expire stale pending buys strictly causally
         while self._pending_buys and (now_ts - self._pending_buys[0].timestamp_sec) > self.buy_bind_window_sec:
             self._pending_buys.popleft()
 
@@ -84,6 +118,91 @@ class CausalBoardTracker:
         uid = f"trk_{self._next_track_id:04d}"
         self._next_track_id += 1
         return uid
+
+    def _rerank_with_traits(
+        self,
+        candidates: list[tuple[str, float]],
+        active_traits: set[str],
+    ) -> tuple[list[tuple[str, float]], bool]:
+        if not candidates or not active_traits or self.catalog is None or not self.catalog.champion_traits:
+            return candidates, False
+        boosted: list[tuple[str, float]] = []
+        any_hit = False
+        for cid, prob in candidates:
+            tr = self.catalog.get_champion_traits(cid)
+            overlap = sum(1 for t in tr if t in active_traits)
+            if overlap >= 2:
+                mult = 3.2
+                any_hit = True
+            elif overlap == 1:
+                mult = 2.2
+                any_hit = True
+            else:
+                mult = 0.70
+            boosted.append((cid, prob * mult))
+        if not any_hit:
+            return candidates, False
+        tot = sum(w for _, w in boosted) + 1e-8
+        return sorted([(cid, w / tot) for cid, w in boosted], key=lambda x: -x[1]), True
+
+    def _accumulate_visual_vote(self, unit: UnitObservation, active_traits: set[str]) -> None:
+        """Strictly causal multi-frame EMA probability accumulation + optional board trait prior."""
+        if not unit.top_candidates:
+            return
+        # Never overwrite higher-priority shop-buy or unit-inspect ground truth
+        if _source_priority(unit.identity_source) >= 3:
+            return
+
+        cands = unit.top_candidates
+        used_prior = False
+        if unit.zone == "board" and active_traits:
+            cands, used_prior = self._rerank_with_traits(cands, active_traits)
+
+        uid = unit.unit_uid
+        scores = self._vote_scores.setdefault(uid, {})
+        for k in list(scores.keys()):
+            scores[k] *= self.vote_decay
+        for cid, prob in cands:
+            scores[cid] = scores.get(cid, 0.0) + float(prob)
+        self._vote_frames[uid] = self._vote_frames.get(uid, 0) + 1
+        if used_prior:
+            self._vote_used_prior[uid] = True
+
+        n_frames = self._vote_frames[uid]
+        ranked = sorted(scores.items(), key=lambda kv: -kv[1])
+        if not ranked:
+            return
+        total = sum(v for _, v in ranked) + 1e-8
+        best_cid, best_val = ranked[0]
+        second_val = ranked[1][1] if len(ranked) > 1 else 0.0
+        share = best_val / total
+        ratio = best_val / max(second_val, 1e-6)
+
+        # Resolve Chinese name via catalog (or keep unit's existing single-frame name if matching)
+        resolved_name: Optional[str] = None
+        if self.catalog is not None and best_cid in self.catalog.champions:
+            resolved_name = self.catalog.champions[best_cid].name
+        elif unit.champion_id == best_cid and unit.champion_name:
+            resolved_name = unit.champion_name
+        if not resolved_name:
+            return
+
+        # Lock on multi-frame consensus (>=2 frames) OR strong single-frame observation
+        prior_used = self._vote_used_prior.get(uid, False)
+        if (n_frames >= 2 and share >= 0.46 and ratio >= 2.2) or (
+            n_frames == 1 and share >= (0.48 if prior_used else 0.45) and ratio >= 3.0
+        ):
+            unit.champion_id = best_cid
+            unit.champion_name = resolved_name
+            unit.identity_confidence = round(min(0.98, share), 4)
+            if n_frames >= 2:
+                unit.identity_status = (
+                    ObservationStatus.OBSERVED if (n_frames >= 3 and share >= 0.55) else ObservationStatus.INFERRED
+                )
+                unit.identity_source = "p2_3d_trait_prior+vote" if prior_used else "p2_3d_multiframe_vote"
+            else:
+                unit.identity_status = ObservationStatus.OBSERVED if share >= 0.60 else ObservationStatus.INFERRED
+                unit.identity_source = "p2_3d_trait_prior" if prior_used else "p2_unit_3d_onnx"
 
     def update(
         self,
@@ -122,6 +241,13 @@ class CausalBoardTracker:
                 }
             )
 
+        # Extract observed displayed board traits from P1 for Bayesian board-unit reranking
+        active_traits: set[str] = set()
+        if p1_obs is not None and p1_obs.traits:
+            for t in p1_obs.traits:
+                if t.status != ObservationStatus.UNKNOWN and t.trait_name:
+                    active_traits.add(t.trait_name.strip())
+
         # Prep frame: associate current units with previous confirmed roster
         prev_all = list(self._confirmed_board) + list(self._confirmed_bench)
         curr_all = list(p2_obs.board_units) + list(p2_obs.bench_units)
@@ -144,11 +270,10 @@ class CausalBoardTracker:
                     )
                 )
                 if same_pos and cu.star_level >= pu.star_level:
-                    # Only propagate identity if appearance hasn't radically swapped to another unit
                     sim = _cosine_sim(cu.appearance_feat, pu.appearance_feat)
                     if not cu.appearance_feat or not pu.appearance_feat or sim >= 0.45:
                         cu.unit_uid = pu.unit_uid
-                        if pu.champion_name:
+                        if pu.champion_name and _source_priority(pu.identity_source) >= _source_priority(cu.identity_source):
                             cu.champion_id = pu.champion_id
                             cu.champion_name = pu.champion_name
                             cu.identity_status = pu.identity_status
@@ -180,7 +305,7 @@ class CausalBoardTracker:
             cu = bound_curr[ci]
             pu = prev_all[pi]
             cu.unit_uid = pu.unit_uid
-            if pu.champion_name:
+            if pu.champion_name and _source_priority(pu.identity_source) >= _source_priority(cu.identity_source):
                 cu.champion_id = pu.champion_id
                 cu.champion_name = pu.champion_name
                 cu.identity_status = ObservationStatus.INFERRED
@@ -202,6 +327,18 @@ class CausalBoardTracker:
                 cu.identity_status = ObservationStatus.INFERRED
                 cu.identity_source = "causal_shop_buy_binding"
                 cu.identity_confidence = 0.85
+
+        # Pass 4: Causal Multi-Frame EMA Voting + Soft Bayesian Trait-Prior Fusion!
+        for cu in bound_curr:
+            self._accumulate_visual_vote(cu, active_traits)
+
+        # Garbage-collect stale track vote histories no longer on board/bench
+        live_uids = {u.unit_uid for u in bound_curr}
+        for stale in list(self._vote_scores.keys()):
+            if stale not in live_uids:
+                self._vote_scores.pop(stale, None)
+                self._vote_frames.pop(stale, None)
+                self._vote_used_prior.pop(stale, None)
 
         new_board = [u for u in bound_curr if u.zone == "board"]
         new_bench = [u for u in bound_curr if u.zone == "bench"]

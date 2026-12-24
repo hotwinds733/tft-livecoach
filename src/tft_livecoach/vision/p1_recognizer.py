@@ -326,9 +326,9 @@ class _ONNXIconModel:
     def available(self) -> bool:
         return self.session is not None and len(self.labels) > 0
 
-    def predict_with_margin(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float, float]:
+    def predict_topk(self, crop_bgr: np.ndarray, k: int = 5) -> list[tuple[str, float]]:
         if not self.available or crop_bgr.size == 0:
-            return None, 0.0, 0.0
+            return []
         rgb = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2RGB)
         resized = cv2.resize(rgb, (self.input_size, self.input_size), interpolation=cv2.INTER_AREA)
         x = resized.astype(np.float32) / 255.0
@@ -339,11 +339,17 @@ class _ONNXIconModel:
         logits = self.session.run(None, {self.input_name: tensor})[0][0]
         logits = logits - float(np.max(logits))
         probs = np.exp(logits) / float(np.sum(np.exp(logits)) + 1e-8)
-        top2 = np.argsort(-probs)[:2]
-        p1 = float(probs[int(top2[0])])
-        p2 = float(probs[int(top2[1])]) if len(top2) > 1 else 0.0
+        top_idx = np.argsort(-probs)[: max(1, min(k, len(self.labels)))]
+        return [(self.labels[int(i)], round(float(probs[int(i)]), 4)) for i in top_idx]
+
+    def predict_with_margin(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float, float]:
+        topk = self.predict_topk(crop_bgr, k=2)
+        if not topk:
+            return None, 0.0, 0.0
+        p1 = topk[0][1]
+        p2 = topk[1][1] if len(topk) > 1 else 0.0
         ratio = p1 / max(p2, 1e-6)
-        return self.labels[int(top2[0])], round(p1, 4), round(ratio, 2)
+        return topk[0][0], round(p1, 4), round(ratio, 2)
 
     def predict(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float]:
         pred, p1, _ = self.predict_with_margin(crop_bgr)

@@ -59,6 +59,7 @@ class TFTCatalog:
         self.traits: dict[str, str] = {}
         self.items: dict[str, str] = {}
         self.augments: dict[str, str] = {}
+        self.champion_traits: dict[str, list[str]] = {}
         self.provenance: dict[str, object] = {
             "source": "Riot Data Dragon zh_CN",
             "ddragon_bundle_version": patch_version,
@@ -70,6 +71,7 @@ class TFTCatalog:
                 "trait_names_ids": "ddragon:tft-trait.json (verified)",
                 "item_names_ids": "ddragon:tft-item.json (verified)",
                 "augment_names_ids": "ddragon:tft-augments.json (verified)",
+                "champion_traits": "unknown",
                 "item_recipes": "unknown (absent from Data Dragon 16.24.1; requires official patch verification)",
                 "champion_ability_numbers": "unknown (absent from Data Dragon 16.24.1; requires official patch verification)",
             },
@@ -118,6 +120,24 @@ class TFTCatalog:
                 self.provenance["json_internal_versions"][fn] = raw_obj.get("version", "unknown")
                 d = raw_obj.get("data", {})
                 setattr(self, attr, {k: v.get("name", "") for k, v in d.items()})
+
+        ct_file = self.ddragon_dir / "s19_champion_traits.json"
+        if ct_file.exists():
+            with ct_file.open("r", encoding="utf-8") as f:
+                ct_obj = json.load(f)
+            for cid, cinfo in ct_obj.get("champions", {}).items():
+                tr_list = [str(t).strip() for t in cinfo.get("traits", []) if str(t).strip()]
+                if tr_list:
+                    self.champion_traits[cid] = tr_list
+            fp_prov = self.provenance.get("field_provenance")
+            if isinstance(fp_prov, dict):
+                fp_prov["champion_traits"] = (
+                    f"cn_official_gtimg:{ct_obj.get('version', '?')}:{ct_obj.get('season', '?')} (verified)"
+                )
+
+    def get_champion_traits(self, champion_id: str) -> list[str]:
+        """Return official Chinese trait names for a champion_id (empty list if unavailable)."""
+        return self.champion_traits.get(champion_id, [])
 
     @classmethod
     def sync_from_ddragon(cls, ddragon_dir: Path, download_icons: bool = False) -> "TFTCatalog":

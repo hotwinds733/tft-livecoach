@@ -17,7 +17,8 @@ from pydantic import BaseModel
 from tft_livecoach.capture.frame_source import VideoSource
 from tft_livecoach.capture.roi import ROIProfile
 from tft_livecoach.coach.tactical_coach import TacticalCoach
-from tft_livecoach.core.schemas import ROIRect
+from tft_livecoach.core.schemas import ObservationStatus, ROIRect
+from tft_livecoach.state.board_tracker import CausalBoardTracker
 from tft_livecoach.state.causal_tracker import CausalGameStateTracker
 from tft_livecoach.vision.p0_recognizer import P0Recognizer
 from tft_livecoach.vision.p1_recognizer import P1Recognizer
@@ -52,6 +53,9 @@ class StudioState:
             catalog=recognizer.catalog,
             p1_recognizer=self.p1_recognizer,
         )
+        self.p0_tracker = CausalGameStateTracker()
+        self.board_tracker = CausalBoardTracker(catalog=recognizer.catalog)
+        self._last_analyzed_ts: float = -1.0
         self.coach = coach or TacticalCoach(ddragon_dir=recognizer.catalog.ddragon_dir)
         self.videos_dir = videos_dir
         self.export_dir = export_dir
@@ -64,6 +68,9 @@ class StudioState:
             if self.source is not None:
                 self.source.close()
             self.source = VideoSource(video_path)
+            self.p0_tracker.reset()
+            self.board_tracker.reset()
+            self._last_analyzed_ts = -1.0
             w, h = self.source.dimensions
             return {
                 "path": str(self.source.path),
@@ -218,18 +225,34 @@ def create_studio_app(
                 if include_p1
                 else None
             )
-            p2_obs = (
-                state.p2_recognizer.recognize(
+            p2_obs = None
+            if include_p2:
+                active_traits = (
+                    {
+                        t.trait_name.strip()
+                        for t in p1_obs.traits
+                        if t.status != ObservationStatus.UNKNOWN and t.trait_name
+                    }
+                    if p1_obs is not None
+                    else set()
+                )
+                raw_p2 = state.p2_recognizer.recognize(
                     pkt.image_bgr,
                     frame_index=pkt.frame_index,
                     timestamp_sec=pkt.timestamp_sec,
                     source_id=pkt.source_id,
                     augment_modal_open=bool(p1_obs and p1_obs.augment_modal_open),
-                    extract_appearance=False,
+                    extract_appearance=True,
+                    active_traits=active_traits,
                 )
-                if include_p2
-                else None
-            )
+                if pkt.timestamp_sec < state._last_analyzed_ts - 1e-6 or (
+                    state._last_analyzed_ts >= 0 and (pkt.timestamp_sec - state._last_analyzed_ts) > 15.0
+                ):
+                    state.p0_tracker.reset()
+                    state.board_tracker.reset()
+                state._last_analyzed_ts = pkt.timestamp_sec
+                p0_snap = state.p0_tracker.update(obs)
+                p2_obs = state.board_tracker.update(raw_p2, p0_snap=p0_snap, p1_obs=p1_obs)
             advice = state.coach.advise(obs, p1_obs, p2_obs)
             crops_b64: dict[str, str] = {}
             if include_crops:

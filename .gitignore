@@ -19,6 +19,7 @@ data/debug_frames/
 
 # Large static assets auto-downloaded on demand (Data Dragon icons / CDragon)
 data/static/cdragon/
+data/static/cn_tft_s19/
 data/static/ddragon/icons*/
 data/exports/*.zip
 data/exports/p1_real_val_crops_tmp/

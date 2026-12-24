@@ -61,6 +61,7 @@ class UnitObservation(BaseModel):
 
     equipped_items: list[EquippedItemObservation] = Field(default_factory=list)
     appearance_feat: list[float] = Field(default_factory=list, exclude=True)
+    top_candidates: list[tuple[str, float]] = Field(default_factory=list, exclude=True)
 
 
 class UnitInspectObservation(BaseModel):
@@ -150,6 +151,34 @@ class P2BoardRecognizer:
             return None
         return frame_bgr[y1:y2, x1:x2]
 
+    def apply_trait_prior(
+        self,
+        candidates: list[tuple[str, float]],
+        active_traits: Optional[set[str]],
+    ) -> tuple[list[tuple[str, float]], bool]:
+        """Soft Bayesian reranking of Top-K 3D visual candidates against P1 observed board traits."""
+        if not candidates or not active_traits or not self.catalog.champion_traits:
+            return candidates, False
+        boosted: list[tuple[str, float, int]] = []
+        any_hit = False
+        for cid, prob in candidates:
+            tr = self.catalog.get_champion_traits(cid)
+            overlap = sum(1 for t in tr if t in active_traits)
+            if overlap >= 2:
+                mult = 3.2
+                any_hit = True
+            elif overlap == 1:
+                mult = 2.2
+                any_hit = True
+            else:
+                mult = 0.70
+            boosted.append((cid, prob * mult, overlap))
+        if not any_hit:
+            return candidates, False
+        total = sum(w for _, w, _ in boosted) + 1e-8
+        reranked = sorted([(cid, round(w / total, 4)) for cid, w, _ in boosted], key=lambda x: -x[1])
+        return reranked, True
+
     def recognize(
         self,
         frame_bgr: np.ndarray,
@@ -158,6 +187,7 @@ class P2BoardRecognizer:
         source_id: str = "",
         augment_modal_open: bool = False,
         extract_appearance: bool = True,
+        active_traits: Optional[set[str]] = None,
     ) -> P2BoardObservation:
         t_start = time.perf_counter()
         h, w = frame_bgr.shape[:2]
@@ -206,16 +236,26 @@ class P2BoardRecognizer:
             id_status = ObservationStatus.UNKNOWN
             id_source = "unidentified_3d_sprite"
             id_conf = 0.0
+            top_cands: list[tuple[str, float]] = []
             if self.unit_3d_onnx.available and phase == "prep":
                 sprite = self.crop_3d_sprite(frame_bgr, cx_n, cy_n, vw, vh, vx, vy)
                 if sprite is not None:
-                    pred_cid, p1_prob, ratio = self.unit_3d_onnx.predict_with_margin(sprite)
-                    if pred_cid and pred_cid in self.catalog.champions and p1_prob >= 0.45 and ratio >= 3.0:
-                        champ_id = pred_cid
-                        champ_name = self.catalog.champions[pred_cid].name
-                        id_status = ObservationStatus.OBSERVED if p1_prob >= 0.60 else ObservationStatus.INFERRED
-                        id_source = "p2_unit_3d_onnx"
-                        id_conf = p1_prob
+                    top_cands = self.unit_3d_onnx.predict_topk(sprite, k=5)
+                    used_prior = False
+                    eval_cands = top_cands
+                    if zone == "board" and active_traits:
+                        eval_cands, used_prior = self.apply_trait_prior(top_cands, active_traits)
+                    if eval_cands:
+                        pred_cid, p1_prob = eval_cands[0]
+                        p2_prob = eval_cands[1][1] if len(eval_cands) > 1 else 0.0
+                        ratio = p1_prob / max(p2_prob, 1e-6)
+                        min_p = 0.48 if used_prior else 0.45
+                        if pred_cid in self.catalog.champions and p1_prob >= min_p and ratio >= 3.0:
+                            champ_id = pred_cid
+                            champ_name = self.catalog.champions[pred_cid].name
+                            id_status = ObservationStatus.OBSERVED if p1_prob >= 0.60 else ObservationStatus.INFERRED
+                            id_source = "p2_3d_trait_prior" if used_prior else "p2_unit_3d_onnx"
+                            id_conf = p1_prob
 
             unit = UnitObservation(
                 unit_uid=f"u_{frame_index}_{idx}",
@@ -234,6 +274,7 @@ class P2BoardRecognizer:
                 identity_confidence=id_conf,
                 equipped_items=equipped,
                 appearance_feat=feat,
+                top_candidates=top_cands,
             )
             if zone == "board":
                 board_units.append(unit)

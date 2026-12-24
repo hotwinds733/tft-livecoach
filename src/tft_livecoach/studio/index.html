@@ -48,6 +48,14 @@
     .chip-warn { border-color: rgba(248,113,113,.6); color: var(--red); }
     .chip-slam { border-color: rgba(251,191,36,.55); color: var(--amber); }
     .chip-aug { border-color: rgba(52,211,153,.55); color: var(--green); }
+    .p2-board-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin-top: 6px; }
+    .p2-bench-grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; margin-top: 6px; }
+    .hex-cell { background: #101520; border: 1px solid var(--border); border-radius: 5px; min-height: 36px; padding: 3px 2px; text-align: center; font-size: 10px; display: flex; flex-direction: column; justify-content: center; align-items: center; overflow: hidden; }
+    .hex-cell.occ { border-color: rgba(56,189,248,.65); background: rgba(56,189,248,.10); }
+    .hex-cell.s2 { border-color: rgba(203,213,225,.85); }
+    .hex-cell.s3 { border-color: rgba(251,191,36,.95); background: rgba(251,191,36,.12); }
+    .hex-name { font-weight: 700; color: #f8fafc; line-height: 1.15; white-space: nowrap; }
+    .hex-meta { font-size: 9px; color: var(--muted); line-height: 1.1; }
     .roi-editor { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr) auto; gap: 4px; align-items: center; }
     pre { background: #0b0e14; border: 1px solid var(--border); border-radius: 6px; padding: 8px; margin: 0; font-size: 11px; overflow-x: auto; max-height: 180px; }
   </style>
@@ -102,6 +110,10 @@
       <div>
         <div class="section-title">P1 备战区装备 · 羁绊 · 海克斯</div>
         <div id="p1Box" class="metric-box" style="font-size:12px;">-</div>
+      </div>
+      <div>
+        <div class="section-title">P2 棋盘（4×7）与备战席（9 槽）3D 实时识别</div>
+        <div id="p2Box" class="metric-box" style="font-size:11px;">-</div>
       </div>
       <div>
         <div class="section-title">商店 5 卡槽识别与原始切片对照</div>
@@ -240,19 +252,31 @@
         view.innerHTML = `<img id="mainFrame" src="/api/frame/${currentFrame}/image?overlay=${overlay}&t=${nonce}" alt="frame" />`;
       }
 
-      const data = await (await fetch(`/api/frame/${currentFrame}/analyze?include_crops=true&include_p1=true`)).json();
+      const data = await (await fetch(`/api/frame/${currentFrame}/analyze?include_crops=true&include_p1=true&include_p2=true`)).json();
       lastObservation = data;
-      renderAnalysis(data.observation, data.p1 || null, data.advice || null, data.crops || {});
+      renderAnalysis(data.observation, data.p1 || null, data.p2 || null, data.advice || null, data.crops || {});
     }
 
     function badgeHtml(status) {
       return `<span class="badge badge-${status}">${status.toUpperCase()}</span>`;
     }
 
-    function renderAnalysis(obs, p1, advice, crops) {
+    function p2SourceTag(src) {
+      if (!src || src === 'unidentified_3d_sprite') return '';
+      if (src.includes('unit_inspect')) return '点击';
+      if (src.includes('shop_buy')) return '买牌';
+      if (src.includes('tracked_move')) return '追踪';
+      if (src.includes('trait_prior+vote')) return '3D+羁绊+投票';
+      if (src.includes('trait_prior')) return '3D+羁绊';
+      if (src.includes('multiframe_vote')) return '3D投票';
+      return '3D';
+    }
+
+    function renderAnalysis(obs, p1, p2, advice, crops) {
       const p1ms = p1 ? p1.latency_ms : 0;
+      const p2ms = p2 ? p2.latency_ms : 0;
       const cms = advice ? advice.latency_ms : 0;
-      document.getElementById('latencyLabel').textContent = `P0 ${obs.latency_ms.toFixed(1)}ms | P1 ${p1ms.toFixed(1)}ms | 决策 ${cms.toFixed(2)}ms`;
+      document.getElementById('latencyLabel').textContent = `P0 ${obs.latency_ms.toFixed(1)}ms | P1 ${p1ms.toFixed(1)}ms | P2 ${p2ms.toFixed(1)}ms | 决策 ${cms.toFixed(2)}ms`;
 
       if (advice) {
         const slamsHtml = (advice.item_slams || []).map(s => `<span class="chip chip-slam">可合: ${s.item_name} (${s.component_names.join('+')})</span>`).join('');
@@ -277,6 +301,44 @@
           <div><strong style="color:var(--muted)">装备:</strong> <div class="chip-row">${items}</div></div>
           <div style="margin-top:6px;"><strong style="color:var(--muted)">羁绊:</strong> <div class="chip-row">${traits}</div></div>
           <div style="margin-top:6px;"><strong style="color:var(--muted)">海克斯:</strong> <div class="chip-row">${augs}</div></div>
+        `;
+      }
+
+      if (p2) {
+        const bMap = {};
+        for (const u of (p2.board_units || [])) {
+          if (u.hex_row !== null && u.hex_col !== null) bMap[`${u.hex_row}_${u.hex_col}`] = u;
+        }
+        const bnMap = {};
+        for (const u of (p2.bench_units || [])) {
+          if (u.bench_slot !== null) bnMap[u.bench_slot] = u;
+        }
+        const cellHtml = (u, emptyLabel) => {
+          if (!u) return `<div class="hex-cell"><span class="hex-meta">${emptyLabel}</span></div>`;
+          const stars = '★'.repeat(u.star_level || 1);
+          const cls = `hex-cell occ ${u.star_level >= 3 ? 's3' : (u.star_level === 2 ? 's2' : '')}`;
+          const name = u.champion_name ? u.champion_name.slice(0, 4) : '?';
+          const tag = p2SourceTag(u.identity_source);
+          const eq = (u.equipped_items || []).length ? ` ⚔${u.equipped_items.length}` : '';
+          return `<div class="${cls}" title="${u.champion_name || 'UNKNOWN'} (${u.identity_source}, conf=${(u.identity_confidence*100).toFixed(0)}%)"><div class="hex-name">${name}</div><div class="hex-meta">${stars}${eq}${tag ? ' · ' + tag : ''}</div></div>`;
+        };
+        let boardHtml = '';
+        for (let r = 0; r < 4; r++) {
+          for (let c = 0; c < 7; c++) boardHtml += cellHtml(bMap[`${r}_${c}`], `${r},${c}`);
+        }
+        let benchHtml = '';
+        for (let s = 0; s < 9; s++) benchHtml += cellHtml(bnMap[s], `B${s}`);
+        const phaseTxt = p2.phase === 'prep' ? '备战期 PREP' : (p2.phase === 'combat' ? '战斗期冻结 COMBAT' : 'UNKNOWN');
+        const idBoard = (p2.board_units || []).filter(u => u.champion_name).length;
+        const idBench = (p2.bench_units || []).filter(u => u.champion_name).length;
+        document.getElementById('p2Box').innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span><strong>${phaseTxt}</strong> · 场上 ${(p2.board_units||[]).length} (已识 ${idBoard}) · 备战 ${(p2.bench_units||[]).length} (已识 ${idBench})</span>
+            ${badgeHtml(p2.roster_status || 'unknown')}
+          </div>
+          <div class="p2-board-grid">${boardHtml}</div>
+          <div style="margin-top:6px;color:var(--muted);font-size:10px;">备战席 (0~8):</div>
+          <div class="p2-bench-grid">${benchHtml}</div>
         `;
       }
 
@@ -313,7 +375,7 @@
         </div>
       `).join('');
 
-      document.getElementById('jsonPreview').textContent = JSON.stringify({ p0: obs, p1, advice }, null, 2);
+      document.getElementById('jsonPreview').textContent = JSON.stringify({ p0: obs, p1, p2, advice }, null, 2);
     }
 
     function onSliderChange(val) {
