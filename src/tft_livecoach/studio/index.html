@@ -40,13 +40,21 @@
     .crops-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
     .crop-tile { background: #10141c; border: 1px solid var(--border); border-radius: 6px; padding: 4px; text-align: center; }
     .crop-tile img { max-width: 100%; max-height: 52px; object-fit: contain; display: block; margin: 0 auto 3px; }
+    .coach-box { background: linear-gradient(135deg, rgba(14,165,233,.14), rgba(52,211,153,.09)); border: 1px solid rgba(56,189,248,.45); border-radius: 8px; padding: 10px; }
+    .coach-headline { font-size: 14px; font-weight: 700; color: #f8fafc; line-height: 1.4; }
+    .coach-sub { font-size: 11px; color: var(--muted); margin-top: 4px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+    .chip { background: #10141c; border: 1px solid var(--border); border-radius: 999px; padding: 2px 8px; font-size: 11px; }
+    .chip-warn { border-color: rgba(248,113,113,.6); color: var(--red); }
+    .chip-slam { border-color: rgba(251,191,36,.55); color: var(--amber); }
+    .chip-aug { border-color: rgba(52,211,153,.55); color: var(--green); }
     .roi-editor { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr) auto; gap: 4px; align-items: center; }
     pre { background: #0b0e14; border: 1px solid var(--border); border-radius: 6px; padding: 8px; margin: 0; font-size: 11px; overflow-x: auto; max-height: 180px; }
   </style>
 </head>
 <body>
   <header>
-    <h1>TFT-LiveCoach Phase 1 · 视频分析与 ROI 调试台</h1>
+    <h1>TFT-LiveCoach Phase 2 · 实时视觉与本地 AI 军师调试台</h1>
     <div class="toolbar">
       <select id="videoSelect"></select>
       <button onclick="loadSelectedVideo()">加载视频</button>
@@ -84,8 +92,16 @@
 
     <div class="card right-scroll">
       <div>
+        <div class="section-title">本地 AI 军师实时建议（&lt;2ms）</div>
+        <div class="coach-box" id="coachBox">等待分析帧...</div>
+      </div>
+      <div>
         <div class="section-title">P0 实时识别结果</div>
         <div class="p0-grid" id="p0Grid"></div>
+      </div>
+      <div>
+        <div class="section-title">P1 备战区装备 · 羁绊 · 海克斯</div>
+        <div id="p1Box" class="metric-box" style="font-size:12px;">-</div>
       </div>
       <div>
         <div class="section-title">商店 5 卡槽识别与原始切片对照</div>
@@ -224,17 +240,46 @@
         view.innerHTML = `<img id="mainFrame" src="/api/frame/${currentFrame}/image?overlay=${overlay}&t=${nonce}" alt="frame" />`;
       }
 
-      const data = await (await fetch(`/api/frame/${currentFrame}/analyze?include_crops=true`)).json();
-      lastObservation = data.observation;
-      renderAnalysis(data.observation, data.crops || {});
+      const data = await (await fetch(`/api/frame/${currentFrame}/analyze?include_crops=true&include_p1=true`)).json();
+      lastObservation = data;
+      renderAnalysis(data.observation, data.p1 || null, data.advice || null, data.crops || {});
     }
 
     function badgeHtml(status) {
       return `<span class="badge badge-${status}">${status.toUpperCase()}</span>`;
     }
 
-    function renderAnalysis(obs, crops) {
-      document.getElementById('latencyLabel').textContent = `推理延迟: ${obs.latency_ms.toFixed(1)} ms`;
+    function renderAnalysis(obs, p1, advice, crops) {
+      const p1ms = p1 ? p1.latency_ms : 0;
+      const cms = advice ? advice.latency_ms : 0;
+      document.getElementById('latencyLabel').textContent = `P0 ${obs.latency_ms.toFixed(1)}ms | P1 ${p1ms.toFixed(1)}ms | 决策 ${cms.toFixed(2)}ms`;
+
+      if (advice) {
+        const slamsHtml = (advice.item_slams || []).map(s => `<span class="chip chip-slam">可合: ${s.item_name} (${s.component_names.join('+')})</span>`).join('');
+        const warnHtml = (advice.warnings || []).map(w => `<span class="chip chip-warn">⚠ ${w}</span>`).join('');
+        const augHtml = (advice.augment_advice && advice.augment_advice.cards)
+          ? advice.augment_advice.cards.slice().sort((a,b) => a.rank - b.rank).map(c => `<span class="chip chip-aug">#${c.rank} ${c.augment_name} (${c.category})</span>`).join('')
+          : '';
+        document.getElementById('coachBox').innerHTML = `
+          <div class="coach-headline">${advice.headline || '-'}</div>
+          <div class="coach-sub">${advice.economy_summary || ''}</div>
+          <div class="chip-row">${warnHtml}${augHtml}${slamsHtml}</div>
+        `;
+      }
+
+      if (p1) {
+        const items = (p1.items || []).filter(x => x.state === 'item').map(x => `<span class="chip">${x.item_name}</span>`).join('') || '<span style="color:var(--muted)">无装备</span>';
+        const traits = (p1.traits || []).map(t => `<span class="chip" style="border-color:${t.active ? 'var(--accent)' : 'var(--border)'}">${t.trait_name}${t.count ? ' ' + t.count : ''}</span>`).join('') || '<span style="color:var(--muted)">无羁绊</span>';
+        const augs = p1.augment_modal_open
+          ? (p1.augments || []).map(a => `<span class="chip chip-aug">${a.augment_name || 'UNKNOWN'} [${a.tier}]</span>`).join('')
+          : '<span style="color:var(--muted)">弹窗未开启</span>';
+        document.getElementById('p1Box').innerHTML = `
+          <div><strong style="color:var(--muted)">装备:</strong> <div class="chip-row">${items}</div></div>
+          <div style="margin-top:6px;"><strong style="color:var(--muted)">羁绊:</strong> <div class="chip-row">${traits}</div></div>
+          <div style="margin-top:6px;"><strong style="color:var(--muted)">海克斯:</strong> <div class="chip-row">${augs}</div></div>
+        `;
+      }
+
       const fields = [
         ['回合 Stage', obs.stage],
         ['金币 Gold', obs.gold],
@@ -268,7 +313,7 @@
         </div>
       `).join('');
 
-      document.getElementById('jsonPreview').textContent = JSON.stringify(obs, null, 2);
+      document.getElementById('jsonPreview').textContent = JSON.stringify({ p0: obs, p1, advice }, null, 2);
     }
 
     function onSliderChange(val) {

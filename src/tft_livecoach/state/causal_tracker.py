@@ -60,8 +60,8 @@ class CausalGameStateTracker:
     def reset(self) -> None:
         self.__init__(confirm_frames=self.confirm_frames, max_stale_sec=self.max_stale_sec)
 
-    def update(self, obs: P0Observation) -> CausalStateSnapshot:
-        """Process a single observation strictly forward in time."""
+    def update(self, obs: P0Observation, p1_obs: Optional[object] = None) -> CausalStateSnapshot:
+        """Process a single observation strictly forward in time (optional P1Observation supported)."""
         if obs.timestamp_sec < self._last_ts - 1e-6:
             raise ValueError(
                 f"Causality violation: received timestamp {obs.timestamp_sec}s < last {self._last_ts}s"
@@ -119,7 +119,7 @@ class CausalGameStateTracker:
                 for prev_s, cur_s in zip(self._prev_shop, shop_out)
             ]
 
-        snap = CausalStateSnapshot(
+        snap_kwargs = dict(
             frame_index=obs.frame_index,
             timestamp_sec=obs.timestamp_sec,
             scene_valid=True,
@@ -131,6 +131,17 @@ class CausalGameStateTracker:
             inferred_actions=actions,
             raw_observation=obs,
         )
+        if p1_obs is not None:
+            from tft_livecoach.core.schemas import P1StubObservation
+
+            snap_kwargs["p1"] = P1StubObservation(
+                traits=[t.model_dump() for t in getattr(p1_obs, "traits", [])],
+                items=[it.model_dump() for it in getattr(p1_obs, "items", []) if it.state != "empty"],
+                augments=[a.model_dump() for a in getattr(p1_obs, "augments", [])],
+                status=ObservationStatus.OBSERVED,
+            )
+
+        snap = CausalStateSnapshot(**snap_kwargs)
         self.history.append(snap)
         return snap
 
