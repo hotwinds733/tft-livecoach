@@ -1,0 +1,70 @@
+{
+  "refresh": {
+    "gt_count": 6,
+    "detected_matched": 6,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 268.4,
+    "delay_p95_ms": 384.6,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "buy": {
+    "gt_count": 6,
+    "detected_matched": 5,
+    "missed_count": 1,
+    "false_positive_count": 0,
+    "delay_p50_ms": 361.0,
+    "delay_p95_ms": 1331.0,
+    "timeout_gt_500ms_count": 2,
+    "timeouts": [
+      {
+        "onset_sec": 2000.5,
+        "detected_ts": 2001.7666,
+        "delay_ms": 1372.7
+      },
+      {
+        "onset_sec": 2001.5,
+        "detected_ts": 2002.5,
+        "delay_ms": 1164.3
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 2002.5,
+        "details": "slot0:厄运小姐"
+      }
+    ],
+    "fp_samples": []
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 280.9,
+    "delay_p95_ms": 280.9,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 0,
+    "detected_matched": 0,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": null,
+    "delay_p95_ms": null,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "recognizer_sha256": "1319ffbc4074c6fd646537ea04d6029435d3325d998ae17e5ba5dab2d1cce02d",
+  "recognizer_version": "v3.3",
+  "enable_dirty_roi_cache": true
+}

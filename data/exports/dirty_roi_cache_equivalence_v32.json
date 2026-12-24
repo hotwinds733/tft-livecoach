@@ -1,0 +1,135 @@
+{
+  "recognizer_sha256": "fb70422cdef69d8189c959d6e84ca01ade4a53c803be1e30e70002a73a0526e3",
+  "clips": {
+    "qitu_548_616": {
+      "num_frames": 273,
+      "agreement": {
+        "stage": "273/273 (100.00%)",
+        "gold": "272/273 (99.63%)",
+        "level": "273/273 (100.00%)",
+        "hp": "273/273 (100.00%)",
+        "shop_all5": "273/273 (100.00%)"
+      },
+      "infer_p50_cache_on_ms": 96.32,
+      "infer_p50_cache_off_ms": 250.74,
+      "infer_p95_cache_on_ms": 266.54,
+      "infer_p95_cache_off_ms": 351.22,
+      "num_diffs": 1,
+      "sample_diffs": [
+        {
+          "ts": 610.2666,
+          "field": "gold",
+          "cache_on": 0,
+          "cache_off": null
+        }
+      ]
+    },
+    "tmeng_1960_2020": {
+      "num_frames": 241,
+      "agreement": {
+        "stage": "226/241 (93.78%)",
+        "gold": "241/241 (100.00%)",
+        "level": "241/241 (100.00%)",
+        "hp": "241/241 (100.00%)",
+        "shop_all5": "234/241 (97.10%)"
+      },
+      "infer_p50_cache_on_ms": 55.05,
+      "infer_p50_cache_off_ms": 281.18,
+      "infer_p95_cache_on_ms": 189.21,
+      "infer_p95_cache_off_ms": 423.66,
+      "num_diffs": 22,
+      "sample_diffs": [
+        {
+          "ts": 1960.2666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1960.5,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1960.7666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1961.0,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1961.2666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1961.5,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1961.7666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1962.0,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1962.2666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1962.5,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1962.7666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1963.0,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1963.2666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1963.5,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        },
+        {
+          "ts": 1963.7666,
+          "field": "stage",
+          "cache_on": null,
+          "cache_off": "5-7"
+        }
+      ]
+    }
+  }
+}

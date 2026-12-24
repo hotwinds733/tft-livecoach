@@ -1,0 +1,1252 @@
+[
+  {
+    "sample_id": "charlie_1_s00_t0180",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 5400,
+    "timestamp_sec": 180.0,
+    "image_path": "frames_holdout_v32/charlie_1_s00_t0180.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "1-3",
+      "gold": 1,
+      "level": 2,
+      "hp": 100,
+      "shop": [
+        "塔里克",
+        "韦鲁斯",
+        "EMPTY",
+        "纳尔",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s01_t0220",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 6612,
+    "timestamp_sec": 220.41,
+    "image_path": "frames_holdout_v32/charlie_1_s01_t0220.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "1-4",
+      "gold": 3,
+      "level": 3,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "雷克顿",
+        "塔里克",
+        "塔里克",
+        "纳尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s02_t0261",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 7824,
+    "timestamp_sec": 260.82,
+    "image_path": "frames_holdout_v32/charlie_1_s02_t0261.png",
+    "true_hp_row": 0,
+    "note": "augment_select",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s03_t0301",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 9037,
+    "timestamp_sec": 301.22,
+    "image_path": "frames_holdout_v32/charlie_1_s03_t0301.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 1,
+      "level": 4,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "佐伊",
+        "莉莉娅",
+        "内瑟斯",
+        "卡特琳娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s04_t0342",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 10249,
+    "timestamp_sec": 341.63,
+    "image_path": "frames_holdout_v32/charlie_1_s04_t0342.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 4,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "布隆",
+        "EMPTY",
+        "阿木木",
+        "EMPTY",
+        "俄洛伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s05_t0382",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 11461,
+    "timestamp_sec": 382.04,
+    "image_path": "frames_holdout_v32/charlie_1_s05_t0382.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 7,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "凯隐",
+        "凯隐",
+        "凯隐",
+        "卡蜜尔",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s06_t0422",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 12673,
+    "timestamp_sec": 422.45,
+    "image_path": "frames_holdout_v32/charlie_1_s06_t0422.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 3,
+      "level": 4,
+      "hp": "UNKNOWN",
+      "shop": [
+        "玛尔扎哈",
+        "凯南",
+        "贝蕾亚",
+        "加里奥",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s07_t0463",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 13886,
+    "timestamp_sec": 462.86,
+    "image_path": "frames_holdout_v32/charlie_1_s07_t0463.png",
+    "true_hp_row": 3,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "2-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 96,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s08_t0503",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 15098,
+    "timestamp_sec": 503.27,
+    "image_path": "frames_holdout_v32/charlie_1_s08_t0503.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 5,
+      "level": 5,
+      "hp": 96,
+      "shop": [
+        "瑟提",
+        "加里奥",
+        "奇亚娜",
+        "妮蔻",
+        "吉格斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s09_t0544",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 16310,
+    "timestamp_sec": 543.67,
+    "image_path": "frames_holdout_v32/charlie_1_s09_t0544.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 5,
+      "level": 5,
+      "hp": 96,
+      "shop": [
+        "瑟提",
+        "加里奥",
+        "奇亚娜",
+        "妮蔻",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s10_t0584",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 17522,
+    "timestamp_sec": 584.08,
+    "image_path": "frames_holdout_v32/charlie_1_s10_t0584.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 10,
+      "level": 5,
+      "hp": 96,
+      "shop": [
+        "卡特琳娜",
+        "德莱文",
+        "阿木木",
+        "韦鲁斯",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s11_t0624",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 18735,
+    "timestamp_sec": 624.49,
+    "image_path": "frames_holdout_v32/charlie_1_s11_t0624.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 11,
+      "level": 5,
+      "hp": 96,
+      "shop": [
+        "卡特琳娜",
+        "德莱文",
+        "阿木木",
+        "韦鲁斯",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s12_t0665",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 19947,
+    "timestamp_sec": 664.9,
+    "image_path": "frames_holdout_v32/charlie_1_s12_t0665.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 12,
+      "level": 5,
+      "hp": 96,
+      "shop": [
+        "伊泽瑞尔",
+        "俄洛伊",
+        "德莱文",
+        "阿木木",
+        "塔里克"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s13_t0705",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 21159,
+    "timestamp_sec": 705.31,
+    "image_path": "frames_holdout_v32/charlie_1_s13_t0705.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 7,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "赛娜",
+        "EMPTY",
+        "德莱文",
+        "纳尔",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s14_t0746",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 22371,
+    "timestamp_sec": 745.71,
+    "image_path": "frames_holdout_v32/charlie_1_s14_t0746.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 8,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "赛娜",
+        "EMPTY",
+        "德莱文",
+        "纳尔",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s15_t0786",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 23584,
+    "timestamp_sec": 786.12,
+    "image_path": "frames_holdout_v32/charlie_1_s15_t0786.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 24,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "安妮",
+        "卢锡安",
+        "莉莉娅",
+        "芸阿娜",
+        "巴德"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s16_t0827",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 24796,
+    "timestamp_sec": 826.53,
+    "image_path": "frames_holdout_v32/charlie_1_s16_t0827.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 21,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "安妮",
+        "卢锡安",
+        "莉莉娅",
+        "芸阿娜",
+        "巴德"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s17_t0867",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 26008,
+    "timestamp_sec": 866.94,
+    "image_path": "frames_holdout_v32/charlie_1_s17_t0867.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 30,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "卡尔萨斯",
+        "伊泽瑞尔",
+        "卡莎",
+        "霞",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s18_t0907",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 27220,
+    "timestamp_sec": 907.35,
+    "image_path": "frames_holdout_v32/charlie_1_s18_t0907.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 31,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "卡尔萨斯",
+        "伊泽瑞尔",
+        "卡莎",
+        "霞",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s19_t0948",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 28433,
+    "timestamp_sec": 947.76,
+    "image_path": "frames_holdout_v32/charlie_1_s19_t0948.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "3-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 96,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s20_t0988",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 29645,
+    "timestamp_sec": 988.16,
+    "image_path": "frames_holdout_v32/charlie_1_s20_t0988.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 40,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "韦鲁斯",
+        "EMPTY",
+        "卢锡安",
+        "伊莉丝",
+        "伊莉丝"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s21_t1029",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 30857,
+    "timestamp_sec": 1028.57,
+    "image_path": "frames_holdout_v32/charlie_1_s21_t1029.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 41,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "韦鲁斯",
+        "EMPTY",
+        "卢锡安",
+        "伊莉丝",
+        "伊莉丝"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s22_t1069",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 32069,
+    "timestamp_sec": 1068.98,
+    "image_path": "frames_holdout_v32/charlie_1_s22_t1069.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 50,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "阿萝拉",
+        "雷克顿",
+        "雷克顿",
+        "古拉加斯",
+        "烬"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s23_t1109",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 33282,
+    "timestamp_sec": 1109.39,
+    "image_path": "frames_holdout_v32/charlie_1_s23_t1109.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 51,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "阿萝拉",
+        "雷克顿",
+        "雷克顿",
+        "古拉加斯",
+        "烬"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s24_t1150",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 34494,
+    "timestamp_sec": 1149.8,
+    "image_path": "frames_holdout_v32/charlie_1_s24_t1150.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 53,
+      "level": 6,
+      "hp": 96,
+      "shop": [
+        "佐伊",
+        "佛耶戈",
+        "古拉加斯",
+        "布隆",
+        "芸阿娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s25_t1190",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 35706,
+    "timestamp_sec": 1190.2,
+    "image_path": "frames_holdout_v32/charlie_1_s25_t1190.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 63,
+      "level": 7,
+      "hp": 96,
+      "shop": [
+        "辛德拉",
+        "安妮",
+        "内瑟斯",
+        "艾克",
+        "巴德"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s26_t1231",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 36918,
+    "timestamp_sec": 1230.61,
+    "image_path": "frames_holdout_v32/charlie_1_s26_t1231.png",
+    "true_hp_row": 0,
+    "note": "augment_select",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 96,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s27_t1271",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 38131,
+    "timestamp_sec": 1271.02,
+    "image_path": "frames_holdout_v32/charlie_1_s27_t1271.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 52,
+      "level": 8,
+      "hp": 96,
+      "shop": [
+        "奥拉夫",
+        "EMPTY",
+        "EMPTY",
+        "卡尔萨斯",
+        "内瑟斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s28_t1311",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 39343,
+    "timestamp_sec": 1311.43,
+    "image_path": "frames_holdout_v32/charlie_1_s28_t1311.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 53,
+      "level": 8,
+      "hp": 96,
+      "shop": [
+        "奥拉夫",
+        "EMPTY",
+        "EMPTY",
+        "卡尔萨斯",
+        "内瑟斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s29_t1352",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 40555,
+    "timestamp_sec": 1351.84,
+    "image_path": "frames_holdout_v32/charlie_1_s29_t1352.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 52,
+      "level": 8,
+      "hp": 96,
+      "shop": [
+        "EMPTY",
+        "雷克顿",
+        "约里克",
+        "阿狸",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s30_t1392",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 41767,
+    "timestamp_sec": 1392.24,
+    "image_path": "frames_holdout_v32/charlie_1_s30_t1392.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 96,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s31_t1433",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 42980,
+    "timestamp_sec": 1432.65,
+    "image_path": "frames_holdout_v32/charlie_1_s31_t1433.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 52,
+      "level": 8,
+      "hp": "UNKNOWN",
+      "shop": [
+        "霞",
+        "阿萝拉",
+        "玛尔扎哈",
+        "贝蕾亚",
+        "烈娜塔·戈拉斯克"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s32_t1473",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 44192,
+    "timestamp_sec": 1473.06,
+    "image_path": "frames_holdout_v32/charlie_1_s32_t1473.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 51,
+      "level": 8,
+      "hp": 96,
+      "shop": [
+        "阿狸",
+        "布隆",
+        "EMPTY",
+        "艾克",
+        "巴德"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s33_t1513",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 45404,
+    "timestamp_sec": 1513.47,
+    "image_path": "frames_holdout_v32/charlie_1_s33_t1513.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 51,
+      "level": 8,
+      "hp": 96,
+      "shop": [
+        "赛娜",
+        "EMPTY",
+        "卡莎",
+        "希瓦娜",
+        "烈娜塔·戈拉斯克"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s34_t1554",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 46616,
+    "timestamp_sec": 1553.88,
+    "image_path": "frames_holdout_v32/charlie_1_s34_t1554.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 65,
+      "level": 8,
+      "hp": 96,
+      "shop": [
+        "梅尔",
+        "阿萝拉",
+        "泽丽",
+        "拉克丝",
+        "萨勒芬妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s35_t1594",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 47829,
+    "timestamp_sec": 1594.29,
+    "image_path": "frames_holdout_v32/charlie_1_s35_t1594.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 41,
+      "level": 9,
+      "hp": 96,
+      "shop": [
+        "梅尔",
+        "阿萝拉",
+        "EMPTY",
+        "拉克丝",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s36_t1635",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 49041,
+    "timestamp_sec": 1634.69,
+    "image_path": "frames_holdout_v32/charlie_1_s36_t1635.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 46,
+      "level": 9,
+      "hp": 96,
+      "shop": [
+        "赛娜",
+        "佛耶戈",
+        "布隆",
+        "奎桑提",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s37_t1675",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 50253,
+    "timestamp_sec": 1675.1,
+    "image_path": "frames_holdout_v32/charlie_1_s37_t1675.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 49,
+      "level": 9,
+      "hp": 96,
+      "shop": [
+        "赛娜",
+        "佛耶戈",
+        "布隆",
+        "奎桑提",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s38_t1716",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 51465,
+    "timestamp_sec": 1715.51,
+    "image_path": "frames_holdout_v32/charlie_1_s38_t1716.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 51,
+      "level": 9,
+      "hp": 96,
+      "shop": [
+        "约里克",
+        "奇亚娜",
+        "阿木木",
+        "希瓦娜",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s39_t1756",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 52678,
+    "timestamp_sec": 1755.92,
+    "image_path": "frames_holdout_v32/charlie_1_s39_t1756.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 65,
+      "level": 9,
+      "hp": 96,
+      "shop": [
+        "阿木木",
+        "古拉加斯",
+        "约里克",
+        "崔丝塔娜",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s40_t1796",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 53890,
+    "timestamp_sec": 1796.33,
+    "image_path": "frames_holdout_v32/charlie_1_s40_t1796.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 51,
+      "level": 9,
+      "hp": 96,
+      "shop": [
+        "阿木木",
+        "古拉加斯",
+        "约里克",
+        "崔丝塔娜",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s41_t1837",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 55102,
+    "timestamp_sec": 1836.73,
+    "image_path": "frames_holdout_v32/charlie_1_s41_t1837.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 96,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s42_t1877",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 56314,
+    "timestamp_sec": 1877.14,
+    "image_path": "frames_holdout_v32/charlie_1_s42_t1877.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 28,
+      "level": 10,
+      "hp": 96,
+      "shop": [
+        "EMPTY",
+        "奎桑提",
+        "洛克",
+        "永恩",
+        "雷克顿"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s43_t1918",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 57527,
+    "timestamp_sec": 1917.55,
+    "image_path": "frames_holdout_v32/charlie_1_s43_t1918.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 36,
+      "level": 10,
+      "hp": 96,
+      "shop": [
+        "奈德丽",
+        "加里奥",
+        "EMPTY",
+        "悠米",
+        "阿萝拉"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s44_t1958",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 58739,
+    "timestamp_sec": 1957.96,
+    "image_path": "frames_holdout_v32/charlie_1_s44_t1958.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 29,
+      "level": 10,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "加里奥",
+        "崔斯特",
+        "悠米",
+        "崔斯特"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s45_t1998",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 59951,
+    "timestamp_sec": 1998.37,
+    "image_path": "frames_holdout_v32/charlie_1_s45_t1998.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-7",
+      "gold": 51,
+      "level": 10,
+      "hp": 85,
+      "shop": [
+        "玛尔扎哈",
+        "希瓦娜",
+        "洛克",
+        "悠米",
+        "霞"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s46_t2039",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 61163,
+    "timestamp_sec": 2038.78,
+    "image_path": "frames_holdout_v32/charlie_1_s46_t2039.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 47,
+      "level": 10,
+      "hp": 85,
+      "shop": [
+        "阿狸",
+        "EMPTY",
+        "安妮",
+        "韦鲁斯",
+        "奥拉夫"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s47_t2079",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 62376,
+    "timestamp_sec": 2079.18,
+    "image_path": "frames_holdout_v32/charlie_1_s47_t2079.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 50,
+      "level": 10,
+      "hp": 85,
+      "shop": [
+        "贝蕾亚",
+        "卡莎",
+        "斯维因",
+        "巴德",
+        "凯隐"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s48_t2120",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 63588,
+    "timestamp_sec": 2119.59,
+    "image_path": "frames_holdout_v32/charlie_1_s48_t2120.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 13,
+      "level": 10,
+      "hp": 85,
+      "shop": [
+        "卡尔萨斯",
+        "纳尔",
+        "卡莎",
+        "内瑟斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "charlie_1_s49_t2160",
+    "split": "test",
+    "video_id": "BV1qdyczfEot",
+    "match_tag": "charlie_1",
+    "author": "Charlie_Tsai",
+    "frame_index": 64800,
+    "timestamp_sec": 2160.0,
+    "image_path": "frames_holdout_v32/charlie_1_s49_t2160.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-3",
+      "gold": 20,
+      "level": 10,
+      "hp": 85,
+      "shop": [
+        "盖伦",
+        "加里奥",
+        "盖伦",
+        "布隆",
+        "EMPTY"
+      ]
+    }
+  }
+]

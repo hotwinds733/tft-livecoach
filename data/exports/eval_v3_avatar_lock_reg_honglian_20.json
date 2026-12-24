@@ -1,0 +1,1133 @@
+{
+  "split": "dev",
+  "num_frames": 20,
+  "per_video_counts": {
+    "BV1kmmdzeEiQ": 20
+  },
+  "per_author_counts": {
+    "黑黑黑黑莲": 20
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "timing_stop_point": "single_frame_state_ready (excludes UI render; read_ms reported separately)",
+    "wall_elapsed_sec": 5.02,
+    "throughput_fps": 3.98,
+    "read_mean_ms": 10.21,
+    "latency_mean_ms": 240.48,
+    "latency_p50_ms": 236.92,
+    "latency_p95_ms": 311.89,
+    "latency_p99_ms": 317.2,
+    "read_plus_infer_p95_ms": 325.59,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 1.31,
+      "stage_ms": 23.77,
+      "hp_ms": 40.37,
+      "gold_ms": 24.22,
+      "level_ms": 23.2,
+      "shop_ms": 103.16
+    },
+    "rss_memory_mean_mb": 231.0,
+    "rss_memory_peak_mb": 231.2,
+    "process_cpu_percent": 213.2
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "level": {
+      "name": "level",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "hp": {
+      "name": "hp",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 100,
+      "correct": 100,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_visible_champ": {
+      "name": "shop_visible_champ",
+      "total": 78,
+      "correct": 78,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 22,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_empty": {
+      "name": "shop_empty",
+      "total": 12,
+      "correct": 12,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 88,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_occluded": {
+      "name": "shop_occluded",
+      "total": 10,
+      "correct": 10,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 90,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_all5_strict_visible": {
+      "name": "shop_all5_strict_visible",
+      "total": 18,
+      "correct": 18,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 2,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_all5_all_nonnull": {
+      "name": "shop_all5_all_nonnull",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    }
+  },
+  "per_author_metrics": {
+    "黑黑黑黑莲": {
+      "stage": {
+        "name": "stage",
+        "total": 20,
+        "correct": 20,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "gold": {
+        "name": "gold",
+        "total": 20,
+        "correct": 20,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "level": {
+        "name": "level",
+        "total": 20,
+        "correct": 20,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "hp": {
+        "name": "hp",
+        "total": 20,
+        "correct": 20,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_slot": {
+        "name": "shop_slot",
+        "total": 100,
+        "correct": 100,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_all5": {
+        "name": "shop_all5",
+        "total": 20,
+        "correct": 20,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_visible_champ": {
+        "name": "shop_visible_champ",
+        "total": 78,
+        "correct": 78,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 22,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_empty": {
+        "name": "shop_empty",
+        "total": 12,
+        "correct": 12,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 88,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_occluded": {
+        "name": "shop_occluded",
+        "total": 10,
+        "correct": 10,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 90,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_all5_strict_visible": {
+        "name": "shop_all5_strict_visible",
+        "total": 18,
+        "correct": 18,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 2,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_all5_all_nonnull": {
+        "name": "shop_all5_all_nonnull",
+        "total": 20,
+        "correct": 20,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      }
+    }
+  },
+  "frame_predictions": [
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 20.0,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s00_t0020.jpg",
+      "read_ms": 8.03,
+      "infer_ms": 249.37,
+      "gt": {
+        "stage": "2-1",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "",
+        "level": "",
+        "hp": "r2:100"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 76.6,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s01_t0076.jpg",
+      "read_ms": 8.56,
+      "infer_ms": 236.66,
+      "gt": {
+        "stage": "2-3",
+        "gold": 12,
+        "level": 4,
+        "hp": 95,
+        "shop": [
+          "EMPTY",
+          "贝蕾亚",
+          "艾克",
+          "凯隐",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 12,
+        "level": 4,
+        "hp": 95,
+        "shop": [
+          "EMPTY",
+          "贝蕾亚",
+          "艾克",
+          "凯隐",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "12",
+        "level": "4级",
+        "hp": "r3:95"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 133.2,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s02_t0133.jpg",
+      "read_ms": 13.9,
+      "infer_ms": 311.54,
+      "gt": {
+        "stage": "2-5",
+        "gold": 31,
+        "level": 4,
+        "hp": 97,
+        "shop": [
+          "瑟提",
+          "塔里克",
+          "璐璐",
+          "凯南",
+          "崔丝塔娜"
+        ]
+      },
+      "pred": {
+        "stage": "2-5",
+        "gold": 31,
+        "level": 4,
+        "hp": 97,
+        "shop": [
+          "瑟提",
+          "塔里克",
+          "璐璐",
+          "凯南",
+          "崔丝塔娜"
+        ]
+      },
+      "raw": {
+        "stage": "2-5",
+        "gold": "31",
+        "level": "4级",
+        "hp": "r2:97"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 189.7,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s03_t0189.jpg",
+      "read_ms": 9.85,
+      "infer_ms": 191.5,
+      "gt": {
+        "stage": "3-1",
+        "gold": 55,
+        "level": 5,
+        "hp": 97,
+        "shop": [
+          "卢锡安",
+          "烈娜塔·戈拉斯克",
+          "EMPTY",
+          "EMPTY",
+          "辛德拉"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 55,
+        "level": 5,
+        "hp": 97,
+        "shop": [
+          "卢锡安",
+          "烈娜塔·戈拉斯克",
+          "EMPTY",
+          "EMPTY",
+          "辛德拉"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "55",
+        "level": "5级",
+        "hp": "r1:97"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 246.3,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s04_t0246.jpg",
+      "read_ms": 9.33,
+      "infer_ms": 216.64,
+      "gt": {
+        "stage": "3-2",
+        "gold": 61,
+        "level": 5,
+        "hp": 97,
+        "shop": [
+          "格雷福斯",
+          "佛耶戈",
+          "EMPTY",
+          "韦鲁斯",
+          "奥拉夫"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 61,
+        "level": 5,
+        "hp": 97,
+        "shop": [
+          "格雷福斯",
+          "佛耶戈",
+          "EMPTY",
+          "韦鲁斯",
+          "奥拉夫"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "61",
+        "level": "5级",
+        "hp": "r0:97"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 302.9,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s05_t0302.jpg",
+      "read_ms": 9.87,
+      "infer_ms": 230.95,
+      "gt": {
+        "stage": "3-2",
+        "gold": 30,
+        "level": 6,
+        "hp": 97,
+        "shop": [
+          "卢锡安",
+          "布隆",
+          "莉莉娅",
+          "拉克丝",
+          "纳尔"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 30,
+        "level": 6,
+        "hp": 97,
+        "shop": [
+          "卢锡安",
+          "布隆",
+          "莉莉娅",
+          "拉克丝",
+          "纳尔"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "30",
+        "level": "6级",
+        "hp": "r0:97"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 359.4,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s06_t0359.jpg",
+      "read_ms": 10.38,
+      "infer_ms": 237.18,
+      "gt": {
+        "stage": "3-5",
+        "gold": 20,
+        "level": 6,
+        "hp": 103,
+        "shop": [
+          "安妮",
+          "拉克丝",
+          "霞",
+          "瑟提",
+          "韦鲁斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 20,
+        "level": 6,
+        "hp": 103,
+        "shop": [
+          "安妮",
+          "拉克丝",
+          "霞",
+          "瑟提",
+          "韦鲁斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "20",
+        "level": "6级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 416.0,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s07_t0416.jpg",
+      "read_ms": 11.12,
+      "infer_ms": 190.17,
+      "gt": {
+        "stage": "4-1",
+        "gold": 57,
+        "level": 6,
+        "hp": 103,
+        "shop": [
+          "卡特琳娜",
+          "EMPTY",
+          "艾克",
+          "奥拉夫",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": 57,
+        "level": 6,
+        "hp": 103,
+        "shop": [
+          "卡特琳娜",
+          "EMPTY",
+          "艾克",
+          "奥拉夫",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "57",
+        "level": "6级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 472.6,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s08_t0472.jpg",
+      "read_ms": 10.61,
+      "infer_ms": 209.36,
+      "gt": {
+        "stage": "4-2",
+        "gold": 56,
+        "level": 6,
+        "hp": 103,
+        "shop": [
+          "卡尔萨斯",
+          "伊莉丝",
+          "塔里克",
+          "纳尔",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": 56,
+        "level": 6,
+        "hp": 103,
+        "shop": [
+          "卡尔萨斯",
+          "伊莉丝",
+          "塔里克",
+          "纳尔",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "56",
+        "level": "6级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 529.2,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s09_t0529.jpg",
+      "read_ms": 10.14,
+      "infer_ms": 262.72,
+      "gt": {
+        "stage": "4-3",
+        "gold": 60,
+        "level": 6,
+        "hp": 92,
+        "shop": [
+          "俄洛伊",
+          "佛耶戈",
+          "卡尔萨斯",
+          "卡蜜尔",
+          "卡尔萨斯"
+        ]
+      },
+      "pred": {
+        "stage": "4-3",
+        "gold": 60,
+        "level": 6,
+        "hp": 92,
+        "shop": [
+          "俄洛伊",
+          "佛耶戈",
+          "卡尔萨斯",
+          "卡蜜尔",
+          "卡尔萨斯"
+        ]
+      },
+      "raw": {
+        "stage": "4-3",
+        "gold": "60",
+        "level": "6级",
+        "hp": "r0:92"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 585.8,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s10_t0585.jpg",
+      "read_ms": 12.45,
+      "infer_ms": 244.26,
+      "gt": {
+        "stage": "4-5",
+        "gold": 69,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "伊泽瑞尔",
+          "悠米",
+          "阿木木",
+          "卡莎",
+          "芸阿娜"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 69,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "伊泽瑞尔",
+          "悠米",
+          "阿木木",
+          "卡莎",
+          "芸阿娜"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "69",
+        "level": "6级",
+        "hp": "r0:87"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 642.3,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s11_t0642.jpg",
+      "read_ms": 9.82,
+      "infer_ms": 318.52,
+      "gt": {
+        "stage": "4-5",
+        "gold": 22,
+        "level": 7,
+        "hp": 87,
+        "shop": [
+          "伊泽瑞尔",
+          "卡特琳娜",
+          "赛娜",
+          "德莱文",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 22,
+        "level": 7,
+        "hp": 87,
+        "shop": [
+          "伊泽瑞尔",
+          "卡特琳娜",
+          "赛娜",
+          "德莱文",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "22",
+        "level": "7级",
+        "hp": "r0:87"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 698.9,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s12_t0698.jpg",
+      "read_ms": 9.85,
+      "infer_ms": 210.49,
+      "gt": {
+        "stage": "4-6",
+        "gold": 32,
+        "level": 7,
+        "hp": 76,
+        "shop": [
+          "EMPTY",
+          "巴德",
+          "加里奥",
+          "凯隐",
+          "赛娜"
+        ]
+      },
+      "pred": {
+        "stage": "4-6",
+        "gold": 32,
+        "level": 7,
+        "hp": 76,
+        "shop": [
+          "EMPTY",
+          "巴德",
+          "加里奥",
+          "凯隐",
+          "赛娜"
+        ]
+      },
+      "raw": {
+        "stage": "4-6",
+        "gold": "32",
+        "level": "7级",
+        "hp": "r0:76"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 755.5,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s13_t0755.jpg",
+      "read_ms": 9.5,
+      "infer_ms": 183.51,
+      "gt": {
+        "stage": "5-1",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 66,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "5-1",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 66,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "5-1",
+        "gold": "1",
+        "level": "7 | 7",
+        "hp": "r0:66"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 812.0,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s14_t0812.jpg",
+      "read_ms": 8.61,
+      "infer_ms": 241.09,
+      "gt": {
+        "stage": "5-2",
+        "gold": 40,
+        "level": 8,
+        "hp": 53,
+        "shop": [
+          "贾克斯",
+          "贝蕾亚",
+          "安妮",
+          "韦鲁斯",
+          "阿利斯塔"
+        ]
+      },
+      "pred": {
+        "stage": "5-2",
+        "gold": 40,
+        "level": 8,
+        "hp": 53,
+        "shop": [
+          "贾克斯",
+          "贝蕾亚",
+          "安妮",
+          "韦鲁斯",
+          "阿利斯塔"
+        ]
+      },
+      "raw": {
+        "stage": "5-2",
+        "gold": "40",
+        "level": "8级",
+        "hp": "r1:53"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 868.6,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s15_t0868.jpg",
+      "read_ms": 10.62,
+      "infer_ms": 253.08,
+      "gt": {
+        "stage": "5-3",
+        "gold": 51,
+        "level": 8,
+        "hp": 53,
+        "shop": [
+          "俄洛伊",
+          "阿木木",
+          "贾克斯",
+          "内瑟斯",
+          "安妮"
+        ]
+      },
+      "pred": {
+        "stage": "5-3",
+        "gold": 51,
+        "level": 8,
+        "hp": 53,
+        "shop": [
+          "俄洛伊",
+          "阿木木",
+          "贾克斯",
+          "内瑟斯",
+          "安妮"
+        ]
+      },
+      "raw": {
+        "stage": "5-3",
+        "gold": "51",
+        "level": "8级",
+        "hp": "r0:53"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 925.2,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s16_t0925.jpg",
+      "read_ms": 10.1,
+      "infer_ms": 288.2,
+      "gt": {
+        "stage": "5-5",
+        "gold": 21,
+        "level": 9,
+        "hp": 48,
+        "shop": [
+          "希瓦娜",
+          "烬",
+          "格雷福斯",
+          "卢锡安",
+          "格雷福斯"
+        ]
+      },
+      "pred": {
+        "stage": "5-5",
+        "gold": 21,
+        "level": 9,
+        "hp": 48,
+        "shop": [
+          "希瓦娜",
+          "烬",
+          "格雷福斯",
+          "卢锡安",
+          "格雷福斯"
+        ]
+      },
+      "raw": {
+        "stage": "5-5",
+        "gold": "21",
+        "level": "9级",
+        "hp": "r0:48"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 981.8,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s17_t0981.jpg",
+      "read_ms": 10.29,
+      "infer_ms": 294.99,
+      "gt": {
+        "stage": "5-6",
+        "gold": 4,
+        "level": 9,
+        "hp": 33,
+        "shop": [
+          "佛耶戈",
+          "雷克顿",
+          "古拉加斯",
+          "EMPTY",
+          "芮尔"
+        ]
+      },
+      "pred": {
+        "stage": "5-6",
+        "gold": 4,
+        "level": 9,
+        "hp": 33,
+        "shop": [
+          "佛耶戈",
+          "雷克顿",
+          "古拉加斯",
+          "EMPTY",
+          "芮尔"
+        ]
+      },
+      "raw": {
+        "stage": "5-6",
+        "gold": "4",
+        "level": "9级",
+        "hp": "r1:33"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 1038.4,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s18_t1038.jpg",
+      "read_ms": 10.21,
+      "infer_ms": 224.39,
+      "gt": {
+        "stage": "6-1",
+        "gold": 4,
+        "level": 9,
+        "hp": 33,
+        "shop": [
+          "奇亚娜",
+          "EMPTY",
+          "阿萝拉",
+          "永恩",
+          "蒙多医生"
+        ]
+      },
+      "pred": {
+        "stage": "6-1",
+        "gold": 4,
+        "level": 9,
+        "hp": 33,
+        "shop": [
+          "奇亚娜",
+          "EMPTY",
+          "阿萝拉",
+          "永恩",
+          "蒙多医生"
+        ]
+      },
+      "raw": {
+        "stage": "6-1",
+        "gold": "4",
+        "level": "9级",
+        "hp": "r0:33"
+      }
+    },
+    {
+      "video_id": "BV1kmmdzeEiQ",
+      "author": "黑黑黑黑莲",
+      "timestamp_sec": 1094.9,
+      "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s19_t1094.jpg",
+      "read_ms": 10.94,
+      "infer_ms": 214.89,
+      "gt": {
+        "stage": "6-2",
+        "gold": 7,
+        "level": 9,
+        "hp": 33,
+        "shop": [
+          "金克丝",
+          "EMPTY",
+          "赛娜",
+          "卢锡安",
+          "金克丝"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 7,
+        "level": 9,
+        "hp": 33,
+        "shop": [
+          "金克丝",
+          "EMPTY",
+          "赛娜",
+          "卢锡安",
+          "金克丝"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "7",
+        "level": "9级",
+        "hp": "r0:33"
+      }
+    }
+  ]
+}

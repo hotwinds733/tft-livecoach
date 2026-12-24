@@ -1,0 +1,172 @@
+{
+  "recognizer_sha256": "b0b36abc437a692a6f517d6fcc6a92decfcbec47bdb0657e264a64c895e8c585",
+  "recognizer_version": "v3.3.1",
+  "clips": {
+    "qitu_548_616": {
+      "num_frames": 273,
+      "agreement": {
+        "stage": "273/273 (100.00%)",
+        "gold": "272/273 (99.63%)",
+        "level": "273/273 (100.00%)",
+        "hp": "273/273 (100.00%)",
+        "shop_all5": "273/273 (100.00%)"
+      },
+      "infer_p50_cache_on_ms": 74.87,
+      "infer_p50_cache_off_ms": 213.45,
+      "infer_p95_cache_on_ms": 228.18,
+      "infer_p95_cache_off_ms": 331.81,
+      "num_diffs": 1,
+      "sample_diffs": [
+        {
+          "ts": 610.2666,
+          "field": "gold",
+          "cache_on": 0,
+          "cache_off": null
+        }
+      ]
+    },
+    "tmeng_1960_2020": {
+      "num_frames": 241,
+      "agreement": {
+        "stage": "241/241 (100.00%)",
+        "gold": "241/241 (100.00%)",
+        "level": "241/241 (100.00%)",
+        "hp": "241/241 (100.00%)",
+        "shop_all5": "234/241 (97.10%)"
+      },
+      "infer_p50_cache_on_ms": 61.76,
+      "infer_p50_cache_off_ms": 233.54,
+      "infer_p95_cache_on_ms": 225.9,
+      "infer_p95_cache_off_ms": 311.96,
+      "num_diffs": 7,
+      "sample_diffs": [
+        {
+          "ts": 1970.0,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        },
+        {
+          "ts": 1970.2666,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        },
+        {
+          "ts": 1970.5,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        },
+        {
+          "ts": 1970.7666,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        },
+        {
+          "ts": 1971.0,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        },
+        {
+          "ts": 1971.2666,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        },
+        {
+          "ts": 1971.5,
+          "field": "shop",
+          "cache_on": [
+            "加里奥",
+            "奇亚娜",
+            "瑟提",
+            "格雷福斯",
+            "阿狸"
+          ],
+          "cache_off": [
+            "加里奥",
+            "奇亚娜",
+            "UNKNOWN",
+            "格雷福斯",
+            "阿狸"
+          ]
+        }
+      ]
+    }
+  }
+}

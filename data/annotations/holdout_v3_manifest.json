@@ -1,0 +1,1002 @@
+[
+  {
+    "sample_id": "qitu_1_s00_t0030",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 30.0,
+    "frame_index": 900,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s00_t0030.png"
+  },
+  {
+    "sample_id": "qitu_1_s01_t0054",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 54.49,
+    "frame_index": 1635,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s01_t0054.png"
+  },
+  {
+    "sample_id": "qitu_1_s02_t0079",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 78.98,
+    "frame_index": 2369,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s02_t0079.png"
+  },
+  {
+    "sample_id": "qitu_1_s03_t0103",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 103.47,
+    "frame_index": 3104,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s03_t0103.png"
+  },
+  {
+    "sample_id": "qitu_1_s04_t0128",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 127.96,
+    "frame_index": 3839,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s04_t0128.png"
+  },
+  {
+    "sample_id": "qitu_1_s05_t0152",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 152.45,
+    "frame_index": 4573,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s05_t0152.png"
+  },
+  {
+    "sample_id": "qitu_1_s06_t0177",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 176.94,
+    "frame_index": 5308,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s06_t0177.png"
+  },
+  {
+    "sample_id": "qitu_1_s07_t0201",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 201.43,
+    "frame_index": 6043,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s07_t0201.png"
+  },
+  {
+    "sample_id": "qitu_1_s08_t0226",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 225.92,
+    "frame_index": 6778,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s08_t0226.png"
+  },
+  {
+    "sample_id": "qitu_1_s09_t0250",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 250.41,
+    "frame_index": 7512,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s09_t0250.png"
+  },
+  {
+    "sample_id": "qitu_1_s10_t0275",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 274.9,
+    "frame_index": 8247,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s10_t0275.png"
+  },
+  {
+    "sample_id": "qitu_1_s11_t0299",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 299.39,
+    "frame_index": 8982,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s11_t0299.png"
+  },
+  {
+    "sample_id": "qitu_1_s12_t0324",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 323.88,
+    "frame_index": 9716,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s12_t0324.png"
+  },
+  {
+    "sample_id": "qitu_1_s13_t0348",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 348.37,
+    "frame_index": 10451,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s13_t0348.png"
+  },
+  {
+    "sample_id": "qitu_1_s14_t0373",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 372.86,
+    "frame_index": 11186,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s14_t0373.png"
+  },
+  {
+    "sample_id": "qitu_1_s15_t0397",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 397.35,
+    "frame_index": 11920,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s15_t0397.png"
+  },
+  {
+    "sample_id": "qitu_1_s16_t0422",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 421.84,
+    "frame_index": 12655,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s16_t0422.png"
+  },
+  {
+    "sample_id": "qitu_1_s17_t0446",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 446.33,
+    "frame_index": 13390,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s17_t0446.png"
+  },
+  {
+    "sample_id": "qitu_1_s18_t0471",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 470.82,
+    "frame_index": 14124,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s18_t0471.png"
+  },
+  {
+    "sample_id": "qitu_1_s19_t0495",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 495.31,
+    "frame_index": 14859,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s19_t0495.png"
+  },
+  {
+    "sample_id": "qitu_1_s20_t0520",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 519.8,
+    "frame_index": 15594,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s20_t0520.png"
+  },
+  {
+    "sample_id": "qitu_1_s21_t0544",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 544.29,
+    "frame_index": 16329,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s21_t0544.png"
+  },
+  {
+    "sample_id": "qitu_1_s22_t0569",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 568.78,
+    "frame_index": 17063,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s22_t0569.png"
+  },
+  {
+    "sample_id": "qitu_1_s23_t0593",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 593.27,
+    "frame_index": 17798,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s23_t0593.png"
+  },
+  {
+    "sample_id": "qitu_1_s24_t0618",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 617.76,
+    "frame_index": 18533,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s24_t0618.png"
+  },
+  {
+    "sample_id": "qitu_1_s25_t0642",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 642.24,
+    "frame_index": 19267,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s25_t0642.png"
+  },
+  {
+    "sample_id": "qitu_1_s26_t0667",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 666.73,
+    "frame_index": 20002,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s26_t0667.png"
+  },
+  {
+    "sample_id": "qitu_1_s27_t0691",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 691.22,
+    "frame_index": 20737,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s27_t0691.png"
+  },
+  {
+    "sample_id": "qitu_1_s28_t0716",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 715.71,
+    "frame_index": 21471,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s28_t0716.png"
+  },
+  {
+    "sample_id": "qitu_1_s29_t0740",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 740.2,
+    "frame_index": 22206,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s29_t0740.png"
+  },
+  {
+    "sample_id": "qitu_1_s30_t0765",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 764.69,
+    "frame_index": 22941,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s30_t0765.png"
+  },
+  {
+    "sample_id": "qitu_1_s31_t0789",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 789.18,
+    "frame_index": 23676,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s31_t0789.png"
+  },
+  {
+    "sample_id": "qitu_1_s32_t0814",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 813.67,
+    "frame_index": 24410,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s32_t0814.png"
+  },
+  {
+    "sample_id": "qitu_1_s33_t0838",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 838.16,
+    "frame_index": 25145,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s33_t0838.png"
+  },
+  {
+    "sample_id": "qitu_1_s34_t0863",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 862.65,
+    "frame_index": 25880,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s34_t0863.png"
+  },
+  {
+    "sample_id": "qitu_1_s35_t0887",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 887.14,
+    "frame_index": 26614,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s35_t0887.png"
+  },
+  {
+    "sample_id": "qitu_1_s36_t0912",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 911.63,
+    "frame_index": 27349,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s36_t0912.png"
+  },
+  {
+    "sample_id": "qitu_1_s37_t0936",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 936.12,
+    "frame_index": 28084,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s37_t0936.png"
+  },
+  {
+    "sample_id": "qitu_1_s38_t0961",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 960.61,
+    "frame_index": 28818,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s38_t0961.png"
+  },
+  {
+    "sample_id": "qitu_1_s39_t0985",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 985.1,
+    "frame_index": 29553,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s39_t0985.png"
+  },
+  {
+    "sample_id": "qitu_1_s40_t1010",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1009.59,
+    "frame_index": 30288,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s40_t1010.png"
+  },
+  {
+    "sample_id": "qitu_1_s41_t1034",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1034.08,
+    "frame_index": 31022,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s41_t1034.png"
+  },
+  {
+    "sample_id": "qitu_1_s42_t1059",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1058.57,
+    "frame_index": 31757,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s42_t1059.png"
+  },
+  {
+    "sample_id": "qitu_1_s43_t1083",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1083.06,
+    "frame_index": 32492,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s43_t1083.png"
+  },
+  {
+    "sample_id": "qitu_1_s44_t1108",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1107.55,
+    "frame_index": 33227,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s44_t1108.png"
+  },
+  {
+    "sample_id": "qitu_1_s45_t1132",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1132.04,
+    "frame_index": 33961,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s45_t1132.png"
+  },
+  {
+    "sample_id": "qitu_1_s46_t1157",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1156.53,
+    "frame_index": 34696,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s46_t1157.png"
+  },
+  {
+    "sample_id": "qitu_1_s47_t1181",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1181.02,
+    "frame_index": 35431,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s47_t1181.png"
+  },
+  {
+    "sample_id": "qitu_1_s48_t1206",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1205.51,
+    "frame_index": 36165,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s48_t1206.png"
+  },
+  {
+    "sample_id": "qitu_1_s49_t1230",
+    "video_id": "qitu_1",
+    "bvid": "BV1gyUszFE1s",
+    "author": "图图的直播日常",
+    "split": "test",
+    "timestamp_sec": 1230.0,
+    "frame_index": 36900,
+    "image_path": "data/annotations/frames_holdout_v3/qitu_1_s49_t1230.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s00_t0015",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 15.0,
+    "frame_index": 450,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s00_t0015.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s01_t0042",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 41.53,
+    "frame_index": 1246,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s01_t0042.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s02_t0068",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 68.06,
+    "frame_index": 2042,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s02_t0068.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s03_t0095",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 94.59,
+    "frame_index": 2838,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s03_t0095.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s04_t0121",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 121.12,
+    "frame_index": 3634,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s04_t0121.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s05_t0148",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 147.65,
+    "frame_index": 4430,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s05_t0148.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s06_t0174",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 174.18,
+    "frame_index": 5226,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s06_t0174.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s07_t0201",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 200.71,
+    "frame_index": 6022,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s07_t0201.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s08_t0227",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 227.24,
+    "frame_index": 6817,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s08_t0227.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s09_t0254",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 253.78,
+    "frame_index": 7613,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s09_t0254.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s10_t0280",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 280.31,
+    "frame_index": 8409,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s10_t0280.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s11_t0307",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 306.84,
+    "frame_index": 9205,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s11_t0307.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s12_t0333",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 333.37,
+    "frame_index": 10001,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s12_t0333.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s13_t0360",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 359.9,
+    "frame_index": 10797,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s13_t0360.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s14_t0386",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 386.43,
+    "frame_index": 11593,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s14_t0386.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s15_t0413",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 412.96,
+    "frame_index": 12389,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s15_t0413.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s16_t0439",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 439.49,
+    "frame_index": 13185,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s16_t0439.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s17_t0466",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 466.02,
+    "frame_index": 13981,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s17_t0466.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s18_t0493",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 492.55,
+    "frame_index": 14777,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s18_t0493.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s19_t0519",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 519.08,
+    "frame_index": 15573,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s19_t0519.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s20_t0546",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 545.61,
+    "frame_index": 16369,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s20_t0546.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s21_t0572",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 572.14,
+    "frame_index": 17164,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s21_t0572.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s22_t0599",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 598.67,
+    "frame_index": 17960,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s22_t0599.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s23_t0625",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 625.2,
+    "frame_index": 18756,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s23_t0625.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s24_t0652",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 651.73,
+    "frame_index": 19552,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s24_t0652.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s25_t0678",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 678.27,
+    "frame_index": 20348,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s25_t0678.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s26_t0705",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 704.8,
+    "frame_index": 21144,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s26_t0705.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s27_t0731",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 731.33,
+    "frame_index": 21940,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s27_t0731.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s28_t0758",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 757.86,
+    "frame_index": 22736,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s28_t0758.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s29_t0784",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 784.39,
+    "frame_index": 23532,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s29_t0784.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s30_t0811",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 810.92,
+    "frame_index": 24328,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s30_t0811.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s31_t0837",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 837.45,
+    "frame_index": 25124,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s31_t0837.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s32_t0864",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 863.98,
+    "frame_index": 25920,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s32_t0864.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s33_t0891",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 890.51,
+    "frame_index": 26716,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s33_t0891.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s34_t0917",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 917.04,
+    "frame_index": 27512,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s34_t0917.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s35_t0944",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 943.57,
+    "frame_index": 28307,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s35_t0944.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s36_t0970",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 970.1,
+    "frame_index": 29103,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s36_t0970.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s37_t0997",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 996.63,
+    "frame_index": 29899,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s37_t0997.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s38_t1023",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1023.16,
+    "frame_index": 30695,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s38_t1023.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s39_t1050",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1049.69,
+    "frame_index": 31491,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s39_t1050.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s40_t1076",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1076.22,
+    "frame_index": 32287,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s40_t1076.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s41_t1103",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1102.76,
+    "frame_index": 33083,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s41_t1103.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s42_t1129",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1129.29,
+    "frame_index": 33879,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s42_t1129.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s43_t1156",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1155.82,
+    "frame_index": 34675,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s43_t1156.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s44_t1182",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1182.35,
+    "frame_index": 35471,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s44_t1182.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s45_t1209",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1208.88,
+    "frame_index": 36267,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s45_t1209.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s46_t1235",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1235.41,
+    "frame_index": 37063,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s46_t1235.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s47_t1262",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1261.94,
+    "frame_index": 37859,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s47_t1262.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s48_t1288",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1288.47,
+    "frame_index": 38655,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s48_t1288.png"
+  },
+  {
+    "sample_id": "shoutuge_1_s49_t1315",
+    "video_id": "shoutuge_1",
+    "bvid": "BV1u6SPzKErZ",
+    "author": "乱斗收徒哥",
+    "split": "test",
+    "timestamp_sec": 1315.0,
+    "frame_index": 39450,
+    "image_path": "data/annotations/frames_holdout_v3/shoutuge_1_s49_t1315.png"
+  }
+]

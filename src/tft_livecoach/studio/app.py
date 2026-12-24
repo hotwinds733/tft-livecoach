@@ -1,0 +1,262 @@
+"""FastAPI backend for the cross-platform (Mac/Linux/Windows) Video Analysis & ROI Studio (Task 2)."""
+
+from __future__ import annotations
+
+import base64
+import json
+import threading
+from pathlib import Path
+from typing import Any, Optional
+
+import cv2
+import numpy as np
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import HTMLResponse, JSONResponse, Response
+from pydantic import BaseModel
+
+from tft_livecoach.capture.frame_source import VideoSource
+from tft_livecoach.capture.roi import ROIProfile
+from tft_livecoach.core.schemas import ROIRect
+from tft_livecoach.state.causal_tracker import CausalGameStateTracker
+from tft_livecoach.vision.p0_recognizer import P0Recognizer
+
+
+class StudioState:
+    def __init__(
+        self,
+        video_path: Optional[Path],
+        roi_profile: ROIProfile,
+        roi_save_path: Path,
+        recognizer: P0Recognizer,
+        videos_dir: Path,
+        export_dir: Path,
+    ) -> None:
+        self.lock = threading.Lock()
+        self.roi_profile = roi_profile
+        self.roi_save_path = roi_save_path
+        self.recognizer = recognizer
+        self.videos_dir = videos_dir
+        self.export_dir = export_dir
+        self.source: Optional[VideoSource] = None
+        if video_path and video_path.exists():
+            self.load_video(video_path)
+
+    def load_video(self, video_path: Path) -> dict[str, Any]:
+        with self.lock:
+            if self.source is not None:
+                self.source.close()
+            self.source = VideoSource(video_path)
+            w, h = self.source.dimensions
+            return {
+                "path": str(self.source.path),
+                "name": self.source.source_id,
+                "fps": self.source.fps,
+                "total_frames": self.source.total_frames,
+                "duration_sec": round(self.source.duration_sec, 3),
+                "width": w,
+                "height": h,
+            }
+
+
+def _encode_jpg_b64(img_bgr: np.ndarray, quality: int = 88) -> str:
+    ok, buf = cv2.imencode(".jpg", img_bgr, [int(cv2.IMWRITE_JPEG_QUALITY), quality])
+    if not ok:
+        return ""
+    return "data:image/jpeg;base64," + base64.b64encode(buf.tobytes()).decode("ascii")
+
+
+class LoadVideoReq(BaseModel):
+    path: str
+
+
+class UpdateROIReq(BaseModel):
+    key: str
+    rect: ROIRect
+
+
+class ExtractFramesReq(BaseModel):
+    start_sec: float = 0.0
+    end_sec: Optional[float] = None
+    interval_sec: float = 5.0
+    output_subdir: str = "extracted"
+
+
+class ExportCausalReq(BaseModel):
+    start_sec: float = 0.0
+    end_sec: Optional[float] = None
+    step_sec: float = 2.0
+    output_filename: str = "causal_export.json"
+
+
+def create_studio_app(
+    video_path: Optional[Path],
+    roi_profile: ROIProfile,
+    roi_save_path: Path,
+    recognizer: P0Recognizer,
+    videos_dir: Path,
+    export_dir: Path,
+) -> FastAPI:
+    app = FastAPI(title="TFT-LiveCoach Video Analysis Studio (Phase 1)")
+    state = StudioState(
+        video_path=video_path,
+        roi_profile=roi_profile,
+        roi_save_path=roi_save_path,
+        recognizer=recognizer,
+        videos_dir=videos_dir,
+        export_dir=export_dir,
+    )
+    html_path = Path(__file__).parent / "index.html"
+
+    @app.get("/", response_class=HTMLResponse)
+    def index() -> HTMLResponse:
+        return HTMLResponse(html_path.read_text(encoding="utf-8"))
+
+    @app.get("/api/videos")
+    def list_videos() -> dict[str, Any]:
+        files = []
+        if state.videos_dir.exists():
+            for p in sorted(state.videos_dir.glob("*.mp4")):
+                files.append({"name": p.name, "path": str(p), "size_mb": round(p.stat().st_size / 1e6, 1)})
+        current = None
+        if state.source is not None:
+            w, h = state.source.dimensions
+            current = {
+                "path": str(state.source.path),
+                "name": state.source.source_id,
+                "fps": state.source.fps,
+                "total_frames": state.source.total_frames,
+                "duration_sec": round(state.source.duration_sec, 3),
+                "width": w,
+                "height": h,
+            }
+        return {"videos": files, "current": current}
+
+    @app.post("/api/videos/load")
+    def load_video(req: LoadVideoReq) -> dict[str, Any]:
+        p = Path(req.path)
+        if not p.exists():
+            raise HTTPException(status_code=404, detail=f"Video not found: {req.path}")
+        return state.load_video(p)
+
+    @app.get("/api/rois")
+    def get_rois() -> dict[str, Any]:
+        return {
+            "name": state.roi_profile.name,
+            "reference_resolution": list(state.roi_profile.reference_resolution),
+            "regions": {k: v.model_dump() for k, v in state.roi_profile.regions.items()},
+        }
+
+    @app.post("/api/rois/update")
+    def update_roi(req: UpdateROIReq) -> dict[str, Any]:
+        with state.lock:
+            state.roi_profile.regions[req.key] = req.rect
+            state.roi_profile.to_json(state.roi_save_path)
+            state.recognizer.roi_profile = state.roi_profile
+        return {"ok": True, "key": req.key, "rect": req.rect.model_dump(), "saved_to": str(state.roi_save_path)}
+
+    @app.get("/api/frame/{frame_index}/image")
+    def get_frame_image(
+        frame_index: int,
+        overlay: bool = Query(default=True),
+    ) -> Response:
+        with state.lock:
+            if state.source is None:
+                raise HTTPException(status_code=400, detail="No video loaded")
+            pkt = state.source.seek(frame_index)
+        if pkt is None:
+            raise HTTPException(status_code=404, detail=f"Frame {frame_index} unreadable")
+        img = state.roi_profile.draw_overlay(pkt.image_bgr) if overlay else pkt.image_bgr
+        ok, buf = cv2.imencode(".jpg", img, [int(cv2.IMWRITE_JPEG_QUALITY), 86])
+        if not ok:
+            raise HTTPException(status_code=500, detail="JPEG encoding failed")
+        return Response(content=buf.tobytes(), media_type="image/jpeg")
+
+    @app.get("/api/frame/{frame_index}/analyze")
+    def analyze_frame(
+        frame_index: int,
+        include_crops: bool = Query(default=True),
+    ) -> JSONResponse:
+        with state.lock:
+            if state.source is None:
+                raise HTTPException(status_code=400, detail="No video loaded")
+            pkt = state.source.seek(frame_index)
+            if pkt is None:
+                raise HTTPException(status_code=404, detail=f"Frame {frame_index} unreadable")
+            obs = state.recognizer.recognize(
+                pkt.image_bgr,
+                frame_index=pkt.frame_index,
+                timestamp_sec=pkt.timestamp_sec,
+                source_id=pkt.source_id,
+            )
+            crops_b64: dict[str, str] = {}
+            if include_crops:
+                for key in state.roi_profile.regions:
+                    if key.startswith(("stage", "gold", "level", "hp", "shop_slot_")):
+                        crop_img = state.roi_profile.crop(pkt.image_bgr, key)
+                        crops_b64[key] = _encode_jpg_b64(crop_img, quality=92)
+        return JSONResponse(
+            {
+                "observation": obs.model_dump(),
+                "crops": crops_b64,
+            }
+        )
+
+    @app.post("/api/extract")
+    def extract_frames(req: ExtractFramesReq) -> dict[str, Any]:
+        with state.lock:
+            if state.source is None:
+                raise HTTPException(status_code=400, detail="No video loaded")
+            out_dir = state.export_dir / req.output_subdir / state.source.path.stem
+            out_dir.mkdir(parents=True, exist_ok=True)
+            saved = []
+            for pkt in state.source.iter_frames(
+                step_sec=max(0.2, req.interval_sec),
+                start_sec=req.start_sec,
+                end_sec=req.end_sec,
+            ):
+                fn = out_dir / f"f{pkt.frame_index:06d}_{pkt.timestamp_sec:07.2f}s.jpg"
+                cv2.imwrite(str(fn), pkt.image_bgr)
+                saved.append({"frame_index": pkt.frame_index, "timestamp_sec": pkt.timestamp_sec, "file": str(fn)})
+                if len(saved) >= 500:
+                    break
+        return {"ok": True, "count": len(saved), "output_dir": str(out_dir), "samples": saved[:10]}
+
+    @app.post("/api/export_causal")
+    def export_causal(req: ExportCausalReq) -> dict[str, Any]:
+        with state.lock:
+            if state.source is None:
+                raise HTTPException(status_code=400, detail="No video loaded")
+            tracker = CausalGameStateTracker()
+            records = []
+            for pkt in state.source.iter_frames(
+                step_sec=max(0.2, req.step_sec),
+                start_sec=req.start_sec,
+                end_sec=req.end_sec,
+            ):
+                obs = state.recognizer.recognize(
+                    pkt.image_bgr,
+                    frame_index=pkt.frame_index,
+                    timestamp_sec=pkt.timestamp_sec,
+                    source_id=pkt.source_id,
+                )
+                snap = tracker.update(obs)
+                records.append(snap.model_dump(exclude={"raw_observation"}))
+            state.export_dir.mkdir(parents=True, exist_ok=True)
+            out_path = state.export_dir / req.output_filename
+            out_path.write_text(
+                json.dumps(
+                    {
+                        "source": state.source.source_id,
+                        "roi_profile": state.roi_profile.name,
+                        "step_sec": req.step_sec,
+                        "count": len(records),
+                        "snapshots": records,
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
+        return {"ok": True, "count": len(records), "output_path": str(out_path)}
+
+    return app

@@ -1,0 +1,1002 @@
+[
+  {
+    "sample_id": "tmeng_1_s00_t0055",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 55.0,
+    "frame_index": 1650,
+    "image_path": "frames_holdout_v31/tmeng_1_s00_t0055.png"
+  },
+  {
+    "sample_id": "tmeng_1_s01_t0096",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 96.43,
+    "frame_index": 2893,
+    "image_path": "frames_holdout_v31/tmeng_1_s01_t0096.png"
+  },
+  {
+    "sample_id": "tmeng_1_s02_t0138",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 137.86,
+    "frame_index": 4136,
+    "image_path": "frames_holdout_v31/tmeng_1_s02_t0138.png"
+  },
+  {
+    "sample_id": "tmeng_1_s03_t0179",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 179.29,
+    "frame_index": 5379,
+    "image_path": "frames_holdout_v31/tmeng_1_s03_t0179.png"
+  },
+  {
+    "sample_id": "tmeng_1_s04_t0221",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 220.71,
+    "frame_index": 6621,
+    "image_path": "frames_holdout_v31/tmeng_1_s04_t0221.png"
+  },
+  {
+    "sample_id": "tmeng_1_s05_t0262",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 262.14,
+    "frame_index": 7864,
+    "image_path": "frames_holdout_v31/tmeng_1_s05_t0262.png"
+  },
+  {
+    "sample_id": "tmeng_1_s06_t0304",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 303.57,
+    "frame_index": 9107,
+    "image_path": "frames_holdout_v31/tmeng_1_s06_t0304.png"
+  },
+  {
+    "sample_id": "tmeng_1_s07_t0345",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 345.0,
+    "frame_index": 10350,
+    "image_path": "frames_holdout_v31/tmeng_1_s07_t0345.png"
+  },
+  {
+    "sample_id": "tmeng_1_s08_t0386",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 386.43,
+    "frame_index": 11593,
+    "image_path": "frames_holdout_v31/tmeng_1_s08_t0386.png"
+  },
+  {
+    "sample_id": "tmeng_1_s09_t0428",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 427.86,
+    "frame_index": 12836,
+    "image_path": "frames_holdout_v31/tmeng_1_s09_t0428.png"
+  },
+  {
+    "sample_id": "tmeng_1_s10_t0469",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 469.29,
+    "frame_index": 14079,
+    "image_path": "frames_holdout_v31/tmeng_1_s10_t0469.png"
+  },
+  {
+    "sample_id": "tmeng_1_s11_t0511",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 510.71,
+    "frame_index": 15321,
+    "image_path": "frames_holdout_v31/tmeng_1_s11_t0511.png"
+  },
+  {
+    "sample_id": "tmeng_1_s12_t0552",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 552.14,
+    "frame_index": 16564,
+    "image_path": "frames_holdout_v31/tmeng_1_s12_t0552.png"
+  },
+  {
+    "sample_id": "tmeng_1_s13_t0594",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 593.57,
+    "frame_index": 17807,
+    "image_path": "frames_holdout_v31/tmeng_1_s13_t0594.png"
+  },
+  {
+    "sample_id": "tmeng_1_s14_t0635",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 635.0,
+    "frame_index": 19050,
+    "image_path": "frames_holdout_v31/tmeng_1_s14_t0635.png"
+  },
+  {
+    "sample_id": "tmeng_1_s15_t0676",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 676.43,
+    "frame_index": 20293,
+    "image_path": "frames_holdout_v31/tmeng_1_s15_t0676.png"
+  },
+  {
+    "sample_id": "tmeng_1_s16_t0718",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 717.86,
+    "frame_index": 21536,
+    "image_path": "frames_holdout_v31/tmeng_1_s16_t0718.png"
+  },
+  {
+    "sample_id": "tmeng_1_s17_t0759",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 759.29,
+    "frame_index": 22779,
+    "image_path": "frames_holdout_v31/tmeng_1_s17_t0759.png"
+  },
+  {
+    "sample_id": "tmeng_1_s18_t0801",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 800.71,
+    "frame_index": 24021,
+    "image_path": "frames_holdout_v31/tmeng_1_s18_t0801.png"
+  },
+  {
+    "sample_id": "tmeng_1_s19_t0842",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 842.14,
+    "frame_index": 25264,
+    "image_path": "frames_holdout_v31/tmeng_1_s19_t0842.png"
+  },
+  {
+    "sample_id": "tmeng_1_s20_t0884",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 883.57,
+    "frame_index": 26507,
+    "image_path": "frames_holdout_v31/tmeng_1_s20_t0884.png"
+  },
+  {
+    "sample_id": "tmeng_1_s21_t0925",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 925.0,
+    "frame_index": 27750,
+    "image_path": "frames_holdout_v31/tmeng_1_s21_t0925.png"
+  },
+  {
+    "sample_id": "tmeng_1_s22_t0966",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 966.43,
+    "frame_index": 28993,
+    "image_path": "frames_holdout_v31/tmeng_1_s22_t0966.png"
+  },
+  {
+    "sample_id": "tmeng_1_s23_t1008",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1007.86,
+    "frame_index": 30236,
+    "image_path": "frames_holdout_v31/tmeng_1_s23_t1008.png"
+  },
+  {
+    "sample_id": "tmeng_1_s24_t1049",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1049.29,
+    "frame_index": 31479,
+    "image_path": "frames_holdout_v31/tmeng_1_s24_t1049.png"
+  },
+  {
+    "sample_id": "tmeng_1_s25_t1091",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1090.71,
+    "frame_index": 32721,
+    "image_path": "frames_holdout_v31/tmeng_1_s25_t1091.png"
+  },
+  {
+    "sample_id": "tmeng_1_s26_t1132",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1132.14,
+    "frame_index": 33964,
+    "image_path": "frames_holdout_v31/tmeng_1_s26_t1132.png"
+  },
+  {
+    "sample_id": "tmeng_1_s27_t1174",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1173.57,
+    "frame_index": 35207,
+    "image_path": "frames_holdout_v31/tmeng_1_s27_t1174.png"
+  },
+  {
+    "sample_id": "tmeng_1_s28_t1215",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1215.0,
+    "frame_index": 36450,
+    "image_path": "frames_holdout_v31/tmeng_1_s28_t1215.png"
+  },
+  {
+    "sample_id": "tmeng_1_s29_t1256",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1256.43,
+    "frame_index": 37693,
+    "image_path": "frames_holdout_v31/tmeng_1_s29_t1256.png"
+  },
+  {
+    "sample_id": "tmeng_1_s30_t1298",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1297.86,
+    "frame_index": 38936,
+    "image_path": "frames_holdout_v31/tmeng_1_s30_t1298.png"
+  },
+  {
+    "sample_id": "tmeng_1_s31_t1339",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1339.29,
+    "frame_index": 40179,
+    "image_path": "frames_holdout_v31/tmeng_1_s31_t1339.png"
+  },
+  {
+    "sample_id": "tmeng_1_s32_t1381",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1380.71,
+    "frame_index": 41421,
+    "image_path": "frames_holdout_v31/tmeng_1_s32_t1381.png"
+  },
+  {
+    "sample_id": "tmeng_1_s33_t1422",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1422.14,
+    "frame_index": 42664,
+    "image_path": "frames_holdout_v31/tmeng_1_s33_t1422.png"
+  },
+  {
+    "sample_id": "tmeng_1_s34_t1464",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1463.57,
+    "frame_index": 43907,
+    "image_path": "frames_holdout_v31/tmeng_1_s34_t1464.png"
+  },
+  {
+    "sample_id": "tmeng_1_s35_t1505",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1505.0,
+    "frame_index": 45150,
+    "image_path": "frames_holdout_v31/tmeng_1_s35_t1505.png"
+  },
+  {
+    "sample_id": "tmeng_1_s36_t1546",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1546.43,
+    "frame_index": 46393,
+    "image_path": "frames_holdout_v31/tmeng_1_s36_t1546.png"
+  },
+  {
+    "sample_id": "tmeng_1_s37_t1588",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1587.86,
+    "frame_index": 47636,
+    "image_path": "frames_holdout_v31/tmeng_1_s37_t1588.png"
+  },
+  {
+    "sample_id": "tmeng_1_s38_t1629",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1629.29,
+    "frame_index": 48879,
+    "image_path": "frames_holdout_v31/tmeng_1_s38_t1629.png"
+  },
+  {
+    "sample_id": "tmeng_1_s39_t1671",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1670.71,
+    "frame_index": 50121,
+    "image_path": "frames_holdout_v31/tmeng_1_s39_t1671.png"
+  },
+  {
+    "sample_id": "tmeng_1_s40_t1712",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1712.14,
+    "frame_index": 51364,
+    "image_path": "frames_holdout_v31/tmeng_1_s40_t1712.png"
+  },
+  {
+    "sample_id": "tmeng_1_s41_t1754",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1753.57,
+    "frame_index": 52607,
+    "image_path": "frames_holdout_v31/tmeng_1_s41_t1754.png"
+  },
+  {
+    "sample_id": "tmeng_1_s42_t1795",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1795.0,
+    "frame_index": 53850,
+    "image_path": "frames_holdout_v31/tmeng_1_s42_t1795.png"
+  },
+  {
+    "sample_id": "tmeng_1_s43_t1836",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1836.43,
+    "frame_index": 55093,
+    "image_path": "frames_holdout_v31/tmeng_1_s43_t1836.png"
+  },
+  {
+    "sample_id": "tmeng_1_s44_t1878",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1877.86,
+    "frame_index": 56336,
+    "image_path": "frames_holdout_v31/tmeng_1_s44_t1878.png"
+  },
+  {
+    "sample_id": "tmeng_1_s45_t1919",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1919.29,
+    "frame_index": 57579,
+    "image_path": "frames_holdout_v31/tmeng_1_s45_t1919.png"
+  },
+  {
+    "sample_id": "tmeng_1_s46_t1961",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 1960.71,
+    "frame_index": 58821,
+    "image_path": "frames_holdout_v31/tmeng_1_s46_t1961.png"
+  },
+  {
+    "sample_id": "tmeng_1_s47_t2002",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 2002.14,
+    "frame_index": 60064,
+    "image_path": "frames_holdout_v31/tmeng_1_s47_t2002.png"
+  },
+  {
+    "sample_id": "tmeng_1_s48_t2044",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 2043.57,
+    "frame_index": 61307,
+    "image_path": "frames_holdout_v31/tmeng_1_s48_t2044.png"
+  },
+  {
+    "sample_id": "tmeng_1_s49_t2085",
+    "video_id": "tmeng_1",
+    "bvid": "BV1GsUUzcEay",
+    "author": "T梦加油呀",
+    "split": "test",
+    "timestamp_sec": 2085.0,
+    "frame_index": 62550,
+    "image_path": "frames_holdout_v31/tmeng_1_s49_t2085.png"
+  },
+  {
+    "sample_id": "xianggu_1_s00_t0015",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 15.0,
+    "frame_index": 450,
+    "image_path": "frames_holdout_v31/xianggu_1_s00_t0015.png"
+  },
+  {
+    "sample_id": "xianggu_1_s01_t0036",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 35.61,
+    "frame_index": 1068,
+    "image_path": "frames_holdout_v31/xianggu_1_s01_t0036.png"
+  },
+  {
+    "sample_id": "xianggu_1_s02_t0056",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 56.22,
+    "frame_index": 1687,
+    "image_path": "frames_holdout_v31/xianggu_1_s02_t0056.png"
+  },
+  {
+    "sample_id": "xianggu_1_s03_t0077",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 76.84,
+    "frame_index": 2305,
+    "image_path": "frames_holdout_v31/xianggu_1_s03_t0077.png"
+  },
+  {
+    "sample_id": "xianggu_1_s04_t0097",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 97.45,
+    "frame_index": 2923,
+    "image_path": "frames_holdout_v31/xianggu_1_s04_t0097.png"
+  },
+  {
+    "sample_id": "xianggu_1_s05_t0118",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 118.06,
+    "frame_index": 3542,
+    "image_path": "frames_holdout_v31/xianggu_1_s05_t0118.png"
+  },
+  {
+    "sample_id": "xianggu_1_s06_t0139",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 138.67,
+    "frame_index": 4160,
+    "image_path": "frames_holdout_v31/xianggu_1_s06_t0139.png"
+  },
+  {
+    "sample_id": "xianggu_1_s07_t0159",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 159.29,
+    "frame_index": 4779,
+    "image_path": "frames_holdout_v31/xianggu_1_s07_t0159.png"
+  },
+  {
+    "sample_id": "xianggu_1_s08_t0180",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 179.9,
+    "frame_index": 5397,
+    "image_path": "frames_holdout_v31/xianggu_1_s08_t0180.png"
+  },
+  {
+    "sample_id": "xianggu_1_s09_t0201",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 200.51,
+    "frame_index": 6015,
+    "image_path": "frames_holdout_v31/xianggu_1_s09_t0201.png"
+  },
+  {
+    "sample_id": "xianggu_1_s10_t0221",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 221.12,
+    "frame_index": 6634,
+    "image_path": "frames_holdout_v31/xianggu_1_s10_t0221.png"
+  },
+  {
+    "sample_id": "xianggu_1_s11_t0242",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 241.73,
+    "frame_index": 7252,
+    "image_path": "frames_holdout_v31/xianggu_1_s11_t0242.png"
+  },
+  {
+    "sample_id": "xianggu_1_s12_t0262",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 262.35,
+    "frame_index": 7870,
+    "image_path": "frames_holdout_v31/xianggu_1_s12_t0262.png"
+  },
+  {
+    "sample_id": "xianggu_1_s13_t0283",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 282.96,
+    "frame_index": 8489,
+    "image_path": "frames_holdout_v31/xianggu_1_s13_t0283.png"
+  },
+  {
+    "sample_id": "xianggu_1_s14_t0304",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 303.57,
+    "frame_index": 9107,
+    "image_path": "frames_holdout_v31/xianggu_1_s14_t0304.png"
+  },
+  {
+    "sample_id": "xianggu_1_s15_t0324",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 324.18,
+    "frame_index": 9726,
+    "image_path": "frames_holdout_v31/xianggu_1_s15_t0324.png"
+  },
+  {
+    "sample_id": "xianggu_1_s16_t0345",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 344.8,
+    "frame_index": 10344,
+    "image_path": "frames_holdout_v31/xianggu_1_s16_t0345.png"
+  },
+  {
+    "sample_id": "xianggu_1_s17_t0365",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 365.41,
+    "frame_index": 10962,
+    "image_path": "frames_holdout_v31/xianggu_1_s17_t0365.png"
+  },
+  {
+    "sample_id": "xianggu_1_s18_t0386",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 386.02,
+    "frame_index": 11581,
+    "image_path": "frames_holdout_v31/xianggu_1_s18_t0386.png"
+  },
+  {
+    "sample_id": "xianggu_1_s19_t0407",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 406.63,
+    "frame_index": 12199,
+    "image_path": "frames_holdout_v31/xianggu_1_s19_t0407.png"
+  },
+  {
+    "sample_id": "xianggu_1_s20_t0427",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 427.24,
+    "frame_index": 12817,
+    "image_path": "frames_holdout_v31/xianggu_1_s20_t0427.png"
+  },
+  {
+    "sample_id": "xianggu_1_s21_t0448",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 447.86,
+    "frame_index": 13436,
+    "image_path": "frames_holdout_v31/xianggu_1_s21_t0448.png"
+  },
+  {
+    "sample_id": "xianggu_1_s22_t0468",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 468.47,
+    "frame_index": 14054,
+    "image_path": "frames_holdout_v31/xianggu_1_s22_t0468.png"
+  },
+  {
+    "sample_id": "xianggu_1_s23_t0489",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 489.08,
+    "frame_index": 14672,
+    "image_path": "frames_holdout_v31/xianggu_1_s23_t0489.png"
+  },
+  {
+    "sample_id": "xianggu_1_s24_t0510",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 509.69,
+    "frame_index": 15291,
+    "image_path": "frames_holdout_v31/xianggu_1_s24_t0510.png"
+  },
+  {
+    "sample_id": "xianggu_1_s25_t0530",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 530.31,
+    "frame_index": 15909,
+    "image_path": "frames_holdout_v31/xianggu_1_s25_t0530.png"
+  },
+  {
+    "sample_id": "xianggu_1_s26_t0551",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 550.92,
+    "frame_index": 16528,
+    "image_path": "frames_holdout_v31/xianggu_1_s26_t0551.png"
+  },
+  {
+    "sample_id": "xianggu_1_s27_t0572",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 571.53,
+    "frame_index": 17146,
+    "image_path": "frames_holdout_v31/xianggu_1_s27_t0572.png"
+  },
+  {
+    "sample_id": "xianggu_1_s28_t0592",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 592.14,
+    "frame_index": 17764,
+    "image_path": "frames_holdout_v31/xianggu_1_s28_t0592.png"
+  },
+  {
+    "sample_id": "xianggu_1_s29_t0613",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 612.76,
+    "frame_index": 18383,
+    "image_path": "frames_holdout_v31/xianggu_1_s29_t0613.png"
+  },
+  {
+    "sample_id": "xianggu_1_s30_t0633",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 633.37,
+    "frame_index": 19001,
+    "image_path": "frames_holdout_v31/xianggu_1_s30_t0633.png"
+  },
+  {
+    "sample_id": "xianggu_1_s31_t0654",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 653.98,
+    "frame_index": 19619,
+    "image_path": "frames_holdout_v31/xianggu_1_s31_t0654.png"
+  },
+  {
+    "sample_id": "xianggu_1_s32_t0675",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 674.59,
+    "frame_index": 20238,
+    "image_path": "frames_holdout_v31/xianggu_1_s32_t0675.png"
+  },
+  {
+    "sample_id": "xianggu_1_s33_t0695",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 695.2,
+    "frame_index": 20856,
+    "image_path": "frames_holdout_v31/xianggu_1_s33_t0695.png"
+  },
+  {
+    "sample_id": "xianggu_1_s34_t0716",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 715.82,
+    "frame_index": 21474,
+    "image_path": "frames_holdout_v31/xianggu_1_s34_t0716.png"
+  },
+  {
+    "sample_id": "xianggu_1_s35_t0736",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 736.43,
+    "frame_index": 22093,
+    "image_path": "frames_holdout_v31/xianggu_1_s35_t0736.png"
+  },
+  {
+    "sample_id": "xianggu_1_s36_t0757",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 757.04,
+    "frame_index": 22711,
+    "image_path": "frames_holdout_v31/xianggu_1_s36_t0757.png"
+  },
+  {
+    "sample_id": "xianggu_1_s37_t0778",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 777.65,
+    "frame_index": 23330,
+    "image_path": "frames_holdout_v31/xianggu_1_s37_t0778.png"
+  },
+  {
+    "sample_id": "xianggu_1_s38_t0798",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 798.27,
+    "frame_index": 23948,
+    "image_path": "frames_holdout_v31/xianggu_1_s38_t0798.png"
+  },
+  {
+    "sample_id": "xianggu_1_s39_t0819",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 818.88,
+    "frame_index": 24566,
+    "image_path": "frames_holdout_v31/xianggu_1_s39_t0819.png"
+  },
+  {
+    "sample_id": "xianggu_1_s40_t0839",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 839.49,
+    "frame_index": 25185,
+    "image_path": "frames_holdout_v31/xianggu_1_s40_t0839.png"
+  },
+  {
+    "sample_id": "xianggu_1_s41_t0860",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 860.1,
+    "frame_index": 25803,
+    "image_path": "frames_holdout_v31/xianggu_1_s41_t0860.png"
+  },
+  {
+    "sample_id": "xianggu_1_s42_t0881",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 880.71,
+    "frame_index": 26421,
+    "image_path": "frames_holdout_v31/xianggu_1_s42_t0881.png"
+  },
+  {
+    "sample_id": "xianggu_1_s43_t0901",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 901.33,
+    "frame_index": 27040,
+    "image_path": "frames_holdout_v31/xianggu_1_s43_t0901.png"
+  },
+  {
+    "sample_id": "xianggu_1_s44_t0922",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 921.94,
+    "frame_index": 27658,
+    "image_path": "frames_holdout_v31/xianggu_1_s44_t0922.png"
+  },
+  {
+    "sample_id": "xianggu_1_s45_t0943",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 942.55,
+    "frame_index": 28277,
+    "image_path": "frames_holdout_v31/xianggu_1_s45_t0943.png"
+  },
+  {
+    "sample_id": "xianggu_1_s46_t0963",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 963.16,
+    "frame_index": 28895,
+    "image_path": "frames_holdout_v31/xianggu_1_s46_t0963.png"
+  },
+  {
+    "sample_id": "xianggu_1_s47_t0984",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 983.78,
+    "frame_index": 29513,
+    "image_path": "frames_holdout_v31/xianggu_1_s47_t0984.png"
+  },
+  {
+    "sample_id": "xianggu_1_s48_t1004",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 1004.39,
+    "frame_index": 30132,
+    "image_path": "frames_holdout_v31/xianggu_1_s48_t1004.png"
+  },
+  {
+    "sample_id": "xianggu_1_s49_t1025",
+    "video_id": "xianggu_1",
+    "bvid": "BV1U4UZzSEUM",
+    "author": "落希loki",
+    "split": "test",
+    "timestamp_sec": 1025.0,
+    "frame_index": 30750,
+    "image_path": "frames_holdout_v31/xianggu_1_s49_t1025.png"
+  }
+]

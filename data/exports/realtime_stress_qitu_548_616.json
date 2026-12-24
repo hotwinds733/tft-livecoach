@@ -1,0 +1,7508 @@
+{
+  "video": "/home/antigravity/tft-livecoach/data/videos/qitu_1_BV1gyUszFE1s.mp4",
+  "clip_start_sec": 548.0,
+  "clip_end_sec": 616.0,
+  "clip_duration_sec": 68.0,
+  "realtime_pace": true,
+  "target_process_hz": 4.0,
+  "actual_wall_sec": 68.65,
+  "produced_frames": 256,
+  "processed_frames": 246,
+  "dropped_frames": 10,
+  "effective_process_hz": 3.58,
+  "timing_stop_point": "backend_state_ready (read + queue + infer + causal_confirm; UI paint NOT measured on headless Linux)",
+  "latency_breakdown_ms": {
+    "read": {
+      "mean": 27.5,
+      "p50": 25.37,
+      "p95": 47.43,
+      "p99": 60.17
+    },
+    "queue": {
+      "mean": 192.85,
+      "p50": 195.17,
+      "p95": 442.46,
+      "p99": 512.43
+    },
+    "infer": {
+      "mean": 268.08,
+      "p50": 260.39,
+      "p95": 389.19,
+      "p99": 464.31
+    },
+    "confirm": {
+      "mean": 0.11,
+      "p50": 0.09,
+      "p95": 0.19,
+      "p99": 0.48
+    },
+    "state_ready_e2e": {
+      "mean": 488.54,
+      "p50": 490.56,
+      "p95": 799.65,
+      "p99": 914.27
+    }
+  },
+  "frames_over_500ms": 119,
+  "frames_over_500ms_rate": 0.4837,
+  "rss_peak_mb": 265.7,
+  "process_cpu_percent": 224.9,
+  "event_count_total": 67,
+  "events": [
+    {
+      "video_ts": 548.5333,
+      "frame_index": 16456,
+      "action_type": "gold_change",
+      "details": {
+        "from": 63,
+        "to": 59,
+        "delta": -4
+      },
+      "state_ready_ms": 507.68
+    },
+    {
+      "video_ts": 548.8,
+      "frame_index": 16464,
+      "action_type": "gold_change",
+      "details": {
+        "from": 59,
+        "to": 55,
+        "delta": -4
+      },
+      "state_ready_ms": 471.94
+    },
+    {
+      "video_ts": 549.0666,
+      "frame_index": 16472,
+      "action_type": "gold_change",
+      "details": {
+        "from": 55,
+        "to": 47,
+        "delta": -8
+      },
+      "state_ready_ms": 428.17
+    },
+    {
+      "video_ts": 549.6,
+      "frame_index": 16488,
+      "action_type": "level_up",
+      "details": {
+        "from": 7,
+        "to": 8
+      },
+      "state_ready_ms": 263.66
+    },
+    {
+      "video_ts": 549.6,
+      "frame_index": 16488,
+      "action_type": "gold_change",
+      "details": {
+        "from": 47,
+        "to": 43,
+        "delta": -4
+      },
+      "state_ready_ms": 263.66
+    },
+    {
+      "video_ts": 551.2,
+      "frame_index": 16536,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 5
+      },
+      "state_ready_ms": 732.63
+    },
+    {
+      "video_ts": 552.2666,
+      "frame_index": 16568,
+      "action_type": "buy",
+      "details": {
+        "slot": 3,
+        "champion_name": "奎桑提",
+        "champion_id": "DA_KSante19",
+        "cost": 3
+      },
+      "state_ready_ms": 380.59
+    },
+    {
+      "video_ts": 553.0666,
+      "frame_index": 16592,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 318.33
+    },
+    {
+      "video_ts": 554.1333,
+      "frame_index": 16624,
+      "action_type": "gold_change",
+      "details": {
+        "from": 43,
+        "to": 41,
+        "delta": -2
+      },
+      "state_ready_ms": 239.38
+    },
+    {
+      "video_ts": 554.1333,
+      "frame_index": 16624,
+      "action_type": "buy",
+      "details": {
+        "slot": 1,
+        "champion_name": "俄洛伊",
+        "champion_id": "DA_Illaoi19",
+        "cost": 2
+      },
+      "state_ready_ms": 239.38
+    },
+    {
+      "video_ts": 554.4,
+      "frame_index": 16632,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 259.12
+    },
+    {
+      "video_ts": 555.2,
+      "frame_index": 16656,
+      "action_type": "gold_change",
+      "details": {
+        "from": 41,
+        "to": 38,
+        "delta": -3
+      },
+      "state_ready_ms": 257.82
+    },
+    {
+      "video_ts": 555.2,
+      "frame_index": 16656,
+      "action_type": "buy",
+      "details": {
+        "slot": 1,
+        "champion_name": "奎桑提",
+        "champion_id": "DA_KSante19",
+        "cost": 3
+      },
+      "state_ready_ms": 257.82
+    },
+    {
+      "video_ts": 555.4666,
+      "frame_index": 16664,
+      "action_type": "gold_change",
+      "details": {
+        "from": 38,
+        "to": 36,
+        "delta": -2
+      },
+      "state_ready_ms": 230.9
+    },
+    {
+      "video_ts": 555.4666,
+      "frame_index": 16664,
+      "action_type": "buy",
+      "details": {
+        "slot": 3,
+        "champion_name": "烈娜塔·戈拉斯克",
+        "champion_id": "DA_RenataGlasc19",
+        "cost": 2
+      },
+      "state_ready_ms": 230.9
+    },
+    {
+      "video_ts": 556.0,
+      "frame_index": 16680,
+      "action_type": "gold_change",
+      "details": {
+        "from": 36,
+        "to": 32,
+        "delta": -4
+      },
+      "state_ready_ms": 189.65
+    },
+    {
+      "video_ts": 556.0,
+      "frame_index": 16680,
+      "action_type": "buy",
+      "details": {
+        "slot": 4,
+        "champion_name": "悠米",
+        "champion_id": "DA_Yuumi19",
+        "cost": 4
+      },
+      "state_ready_ms": 189.65
+    },
+    {
+      "video_ts": 557.0666,
+      "frame_index": 16712,
+      "action_type": "buy",
+      "details": {
+        "slot": 1,
+        "champion_name": "阿狸",
+        "champion_id": "DA_19_Ahri",
+        "cost": 4
+      },
+      "state_ready_ms": 302.75
+    },
+    {
+      "video_ts": 557.3333,
+      "frame_index": 16720,
+      "action_type": "gold_change",
+      "details": {
+        "from": 32,
+        "to": 28,
+        "delta": -4
+      },
+      "state_ready_ms": 321.7
+    },
+    {
+      "video_ts": 557.6,
+      "frame_index": 16728,
+      "action_type": "gold_change",
+      "details": {
+        "from": 28,
+        "to": 25,
+        "delta": -3
+      },
+      "state_ready_ms": 304.97
+    },
+    {
+      "video_ts": 557.6,
+      "frame_index": 16728,
+      "action_type": "buy",
+      "details": {
+        "slot": 2,
+        "champion_name": "加里奥",
+        "champion_id": "DA_Galio19",
+        "cost": 3
+      },
+      "state_ready_ms": 304.97
+    },
+    {
+      "video_ts": 559.7333,
+      "frame_index": 16792,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 3
+      },
+      "state_ready_ms": 371.97
+    },
+    {
+      "video_ts": 560.5333,
+      "frame_index": 16816,
+      "action_type": "gold_change",
+      "details": {
+        "from": 25,
+        "to": 21,
+        "delta": -4
+      },
+      "state_ready_ms": 535.89
+    },
+    {
+      "video_ts": 560.8,
+      "frame_index": 16824,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 770.13
+    },
+    {
+      "video_ts": 562.4,
+      "frame_index": 16872,
+      "action_type": "gold_change",
+      "details": {
+        "from": 21,
+        "to": 15,
+        "delta": -6
+      },
+      "state_ready_ms": 676.25
+    },
+    {
+      "video_ts": 562.4,
+      "frame_index": 16872,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 5
+      },
+      "state_ready_ms": 676.25
+    },
+    {
+      "video_ts": 563.4666,
+      "frame_index": 16904,
+      "action_type": "gold_change",
+      "details": {
+        "from": 15,
+        "to": 12,
+        "delta": -3
+      },
+      "state_ready_ms": 745.87
+    },
+    {
+      "video_ts": 563.4666,
+      "frame_index": 16904,
+      "action_type": "buy",
+      "details": {
+        "slot": 2,
+        "champion_name": "奎桑提",
+        "champion_id": "DA_KSante19",
+        "cost": 3
+      },
+      "state_ready_ms": 745.87
+    },
+    {
+      "video_ts": 563.7333,
+      "frame_index": 16912,
+      "action_type": "gold_change",
+      "details": {
+        "from": 12,
+        "to": 8,
+        "delta": -4
+      },
+      "state_ready_ms": 711.83
+    },
+    {
+      "video_ts": 563.7333,
+      "frame_index": 16912,
+      "action_type": "buy",
+      "details": {
+        "slot": 1,
+        "champion_name": "蕾欧娜",
+        "champion_id": "DA_Leona19",
+        "cost": 4
+      },
+      "state_ready_ms": 711.83
+    },
+    {
+      "video_ts": 564.2666,
+      "frame_index": 16928,
+      "action_type": "gold_change",
+      "details": {
+        "from": 8,
+        "to": 6,
+        "delta": -2
+      },
+      "state_ready_ms": 680.5
+    },
+    {
+      "video_ts": 564.2666,
+      "frame_index": 16928,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 3
+      },
+      "state_ready_ms": 680.5
+    },
+    {
+      "video_ts": 565.3333,
+      "frame_index": 16960,
+      "action_type": "gold_change",
+      "details": {
+        "from": 6,
+        "to": 4,
+        "delta": -2
+      },
+      "state_ready_ms": 801.28
+    },
+    {
+      "video_ts": 565.3333,
+      "frame_index": 16960,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 5
+      },
+      "state_ready_ms": 801.28
+    },
+    {
+      "video_ts": 566.6666,
+      "frame_index": 17000,
+      "action_type": "gold_change",
+      "details": {
+        "from": 4,
+        "to": 2,
+        "delta": -2
+      },
+      "state_ready_ms": 720.4
+    },
+    {
+      "video_ts": 566.6666,
+      "frame_index": 17000,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 5
+      },
+      "state_ready_ms": 720.4
+    },
+    {
+      "video_ts": 567.2,
+      "frame_index": 17016,
+      "action_type": "gold_change",
+      "details": {
+        "from": 2,
+        "to": 10,
+        "delta": 8
+      },
+      "state_ready_ms": 552.35
+    },
+    {
+      "video_ts": 567.4666,
+      "frame_index": 17024,
+      "action_type": "gold_change",
+      "details": {
+        "from": 10,
+        "to": 6,
+        "delta": -4
+      },
+      "state_ready_ms": 566.16
+    },
+    {
+      "video_ts": 567.4666,
+      "frame_index": 17024,
+      "action_type": "buy",
+      "details": {
+        "slot": 3,
+        "champion_name": "悠米",
+        "champion_id": "DA_Yuumi19",
+        "cost": 4
+      },
+      "state_ready_ms": 566.16
+    },
+    {
+      "video_ts": 568.0,
+      "frame_index": 17040,
+      "action_type": "gold_change",
+      "details": {
+        "from": 6,
+        "to": 4,
+        "delta": -2
+      },
+      "state_ready_ms": 525.04
+    },
+    {
+      "video_ts": 568.0,
+      "frame_index": 17040,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 525.04
+    },
+    {
+      "video_ts": 568.8,
+      "frame_index": 17064,
+      "action_type": "gold_change",
+      "details": {
+        "from": 4,
+        "to": 3,
+        "delta": -1
+      },
+      "state_ready_ms": 481.47
+    },
+    {
+      "video_ts": 568.8,
+      "frame_index": 17064,
+      "action_type": "buy",
+      "details": {
+        "slot": 4,
+        "champion_name": "卢锡安",
+        "champion_id": "DA_Lucian19",
+        "cost": 2
+      },
+      "state_ready_ms": 481.47
+    },
+    {
+      "video_ts": 572.0,
+      "frame_index": 17160,
+      "action_type": "gold_change",
+      "details": {
+        "from": 3,
+        "to": 1,
+        "delta": -2
+      },
+      "state_ready_ms": 329.55
+    },
+    {
+      "video_ts": 572.0,
+      "frame_index": 17160,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 3
+      },
+      "state_ready_ms": 329.55
+    },
+    {
+      "video_ts": 573.6,
+      "frame_index": 17208,
+      "action_type": "gold_change",
+      "details": {
+        "from": 1,
+        "to": 4,
+        "delta": 3
+      },
+      "state_ready_ms": 493.09
+    },
+    {
+      "video_ts": 573.8666,
+      "frame_index": 17216,
+      "action_type": "stage_advance",
+      "details": {
+        "from": "4-2",
+        "to": "4-3"
+      },
+      "state_ready_ms": 550.81
+    },
+    {
+      "video_ts": 573.8666,
+      "frame_index": 17216,
+      "action_type": "gold_change",
+      "details": {
+        "from": 4,
+        "to": 2,
+        "delta": -2
+      },
+      "state_ready_ms": 550.81
+    },
+    {
+      "video_ts": 573.8666,
+      "frame_index": 17216,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 5
+      },
+      "state_ready_ms": 550.81
+    },
+    {
+      "video_ts": 587.2,
+      "frame_index": 17616,
+      "action_type": "buy",
+      "details": {
+        "slot": 2,
+        "champion_name": "卢锡安",
+        "champion_id": "DA_Lucian19",
+        "cost": 2
+      },
+      "state_ready_ms": 605.42
+    },
+    {
+      "video_ts": 588.5333,
+      "frame_index": 17656,
+      "action_type": "gold_change",
+      "details": {
+        "from": 2,
+        "to": 3,
+        "delta": 1
+      },
+      "state_ready_ms": 739.94
+    },
+    {
+      "video_ts": 600.0,
+      "frame_index": 18000,
+      "action_type": "hp_change",
+      "details": {
+        "from": 67,
+        "to": 66,
+        "delta": -1
+      },
+      "state_ready_ms": 384.92
+    },
+    {
+      "video_ts": 601.0666,
+      "frame_index": 18032,
+      "action_type": "hp_change",
+      "details": {
+        "from": 66,
+        "to": 61,
+        "delta": -5
+      },
+      "state_ready_ms": 235.03
+    },
+    {
+      "video_ts": 601.6,
+      "frame_index": 18048,
+      "action_type": "hp_change",
+      "details": {
+        "from": 61,
+        "to": 54,
+        "delta": -7
+      },
+      "state_ready_ms": 255.98
+    },
+    {
+      "video_ts": 602.9333,
+      "frame_index": 18088,
+      "action_type": "gold_change",
+      "details": {
+        "from": 3,
+        "to": 4,
+        "delta": 1
+      },
+      "state_ready_ms": 313.53
+    },
+    {
+      "video_ts": 605.8666,
+      "frame_index": 18176,
+      "action_type": "gold_change",
+      "details": {
+        "from": 4,
+        "to": 10,
+        "delta": 6
+      },
+      "state_ready_ms": 426.22
+    },
+    {
+      "video_ts": 605.8666,
+      "frame_index": 18176,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 426.22
+    },
+    {
+      "video_ts": 608.2666,
+      "frame_index": 18248,
+      "action_type": "gold_change",
+      "details": {
+        "from": 10,
+        "to": 6,
+        "delta": -4
+      },
+      "state_ready_ms": 614.4
+    },
+    {
+      "video_ts": 608.2666,
+      "frame_index": 18248,
+      "action_type": "buy",
+      "details": {
+        "slot": 3,
+        "champion_name": "希瓦娜",
+        "champion_id": "DA_Shyvana19",
+        "cost": 4
+      },
+      "state_ready_ms": 614.4
+    },
+    {
+      "video_ts": 608.5333,
+      "frame_index": 18256,
+      "action_type": "gold_change",
+      "details": {
+        "from": 6,
+        "to": 4,
+        "delta": -2
+      },
+      "state_ready_ms": 665.56
+    },
+    {
+      "video_ts": 608.5333,
+      "frame_index": 18256,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 665.56
+    },
+    {
+      "video_ts": 609.6,
+      "frame_index": 18288,
+      "action_type": "buy",
+      "details": {
+        "slot": 1,
+        "champion_name": "盖伦",
+        "champion_id": "DA_Garen19",
+        "cost": 4
+      },
+      "state_ready_ms": 920.58
+    },
+    {
+      "video_ts": 610.9333,
+      "frame_index": 18328,
+      "action_type": "gold_change",
+      "details": {
+        "from": 4,
+        "to": 2,
+        "delta": -2
+      },
+      "state_ready_ms": 619.99
+    },
+    {
+      "video_ts": 610.9333,
+      "frame_index": 18328,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 4
+      },
+      "state_ready_ms": 619.99
+    },
+    {
+      "video_ts": 612.0,
+      "frame_index": 18360,
+      "action_type": "refresh",
+      "details": {
+        "changed_slots": 5
+      },
+      "state_ready_ms": 672.04
+    },
+    {
+      "video_ts": 612.2666,
+      "frame_index": 18368,
+      "action_type": "buy",
+      "details": {
+        "slot": 0,
+        "champion_name": "悠米",
+        "champion_id": "DA_Yuumi19",
+        "cost": 4
+      },
+      "state_ready_ms": 638.57
+    },
+    {
+      "video_ts": 612.2666,
+      "frame_index": 18368,
+      "action_type": "buy",
+      "details": {
+        "slot": 3,
+        "champion_name": "盖伦",
+        "champion_id": "DA_Garen19",
+        "cost": 4
+      },
+      "state_ready_ms": 638.57
+    }
+  ],
+  "frames": [
+    {
+      "video_ts": 548.0,
+      "frame_index": 16440,
+      "read_ms": 0.0,
+      "queue_ms": 0.18,
+      "infer_ms": 381.26,
+      "confirm_ms": 0.4,
+      "state_ready_ms": 381.84,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 63,
+      "level": 7,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 548.2666,
+      "frame_index": 16448,
+      "read_ms": 24.87,
+      "queue_ms": 283.57,
+      "infer_ms": 226.6,
+      "confirm_ms": 0.17,
+      "state_ready_ms": 535.21,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 63,
+      "level": 7,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 548.5333,
+      "frame_index": 16456,
+      "read_ms": 18.95,
+      "queue_ms": 250.05,
+      "infer_ms": 238.53,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 507.68,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 59,
+      "level": 7,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 548.5333,
+          "frame_index": 16456,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 63,
+            "to": 59,
+            "delta": -4
+          },
+          "confidence": 0.9965
+        }
+      ]
+    },
+    {
+      "video_ts": 548.8,
+      "frame_index": 16464,
+      "read_ms": 27.94,
+      "queue_ms": 213.24,
+      "infer_ms": 230.65,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 471.94,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 55,
+      "level": 7,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 548.8,
+          "frame_index": 16464,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 59,
+            "to": 55,
+            "delta": -4
+          },
+          "confidence": 0.9759
+        }
+      ]
+    },
+    {
+      "video_ts": 549.0666,
+      "frame_index": 16472,
+      "read_ms": 17.61,
+      "queue_ms": 187.95,
+      "infer_ms": 222.49,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 428.17,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 47,
+      "level": 7,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 549.0666,
+          "frame_index": 16472,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 55,
+            "to": 47,
+            "delta": -8
+          },
+          "confidence": 0.8324
+        }
+      ]
+    },
+    {
+      "video_ts": 549.3333,
+      "frame_index": 16480,
+      "read_ms": 18.49,
+      "queue_ms": 143.18,
+      "infer_ms": 227.17,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 389.0,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 47,
+      "level": 7,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 549.6,
+      "frame_index": 16488,
+      "read_ms": 22.57,
+      "queue_ms": 100.06,
+      "infer_ms": 140.91,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 263.66,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 549.6,
+          "frame_index": 16488,
+          "action_type": "level_up",
+          "status": "inferred",
+          "details": {
+            "from": 7,
+            "to": 8
+          },
+          "confidence": 0.9972
+        },
+        {
+          "timestamp_sec": 549.6,
+          "frame_index": 16488,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 47,
+            "to": 43,
+            "delta": -4
+          },
+          "confidence": 0.9057
+        }
+      ]
+    },
+    {
+      "video_ts": 549.8666,
+      "frame_index": 16496,
+      "read_ms": 57.0,
+      "queue_ms": 0.16,
+      "infer_ms": 520.69,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 577.95,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 550.1333,
+      "frame_index": 16504,
+      "read_ms": 27.53,
+      "queue_ms": 284.14,
+      "infer_ms": 438.75,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 750.49,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 550.4,
+      "frame_index": 16512,
+      "read_ms": 25.21,
+      "queue_ms": 455.82,
+      "infer_ms": 311.34,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 792.51,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 550.6666,
+      "frame_index": 16520,
+      "read_ms": 18.06,
+      "queue_ms": 510.94,
+      "infer_ms": 320.22,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 849.31,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡蜜尔",
+        "艾克",
+        "烈娜塔·戈拉斯克",
+        "纳尔",
+        "贝蕾亚"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 551.2,
+      "frame_index": 16536,
+      "read_ms": 37.52,
+      "queue_ms": 278.65,
+      "infer_ms": 416.32,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 732.63,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "莉莉娅",
+        "霞",
+        "古拉加斯",
+        "奎桑提",
+        "永恩"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 551.2,
+          "frame_index": 16536,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 5
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 551.4666,
+      "frame_index": 16544,
+      "read_ms": 31.46,
+      "queue_ms": 434.74,
+      "infer_ms": 163.38,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 629.74,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 551.7333,
+      "frame_index": 16552,
+      "read_ms": 36.51,
+      "queue_ms": 326.66,
+      "infer_ms": 118.96,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 482.26,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 552.0,
+      "frame_index": 16560,
+      "read_ms": 60.56,
+      "queue_ms": 155.25,
+      "infer_ms": 229.9,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 445.81,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "莉莉娅",
+        "霞",
+        "古拉加斯",
+        "奎桑提",
+        "永恩"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 552.2666,
+      "frame_index": 16568,
+      "read_ms": 29.05,
+      "queue_ms": 150.39,
+      "infer_ms": 201.03,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 380.59,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "莉莉娅",
+        "霞",
+        "古拉加斯",
+        "EMPTY",
+        "永恩"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 552.2666,
+          "frame_index": 16568,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 3,
+            "champion_name": "奎桑提",
+            "champion_id": "DA_KSante19",
+            "cost": 3
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 552.5333,
+      "frame_index": 16576,
+      "read_ms": 26.72,
+      "queue_ms": 87.57,
+      "infer_ms": 113.42,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 227.8,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 552.8,
+      "frame_index": 16584,
+      "read_ms": 17.54,
+      "queue_ms": 0.16,
+      "infer_ms": 294.89,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 312.69,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "莉莉娅",
+        "霞",
+        "古拉加斯",
+        "EMPTY",
+        "永恩"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 553.0666,
+      "frame_index": 16592,
+      "read_ms": 25.52,
+      "queue_ms": 20.66,
+      "infer_ms": 272.05,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 318.33,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "辛德拉",
+        "俄洛伊",
+        "玛尔扎哈",
+        "凯南",
+        "吉格斯"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 553.0666,
+          "frame_index": 16592,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 553.3333,
+      "frame_index": 16600,
+      "read_ms": 28.31,
+      "queue_ms": 23.43,
+      "infer_ms": 249.08,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 300.96,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "辛德拉",
+        "俄洛伊",
+        "玛尔扎哈",
+        "凯南",
+        "吉格斯"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 553.6,
+      "frame_index": 16608,
+      "read_ms": 36.5,
+      "queue_ms": 0.08,
+      "infer_ms": 241.2,
+      "confirm_ms": 0.22,
+      "state_ready_ms": 278.0,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "辛德拉",
+        "俄洛伊",
+        "玛尔扎哈",
+        "凯南",
+        "吉格斯"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 553.8666,
+      "frame_index": 16616,
+      "read_ms": 35.77,
+      "queue_ms": 1.3,
+      "infer_ms": 238.77,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 275.92,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 43,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "辛德拉",
+        "俄洛伊",
+        "玛尔扎哈",
+        "凯南",
+        "吉格斯"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 554.1333,
+      "frame_index": 16624,
+      "read_ms": 26.81,
+      "queue_ms": 0.18,
+      "infer_ms": 212.28,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 239.38,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 41,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "辛德拉",
+        "EMPTY",
+        "玛尔扎哈",
+        "凯南",
+        "吉格斯"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 554.1333,
+          "frame_index": 16624,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 43,
+            "to": 41,
+            "delta": -2
+          },
+          "confidence": 0.9893
+        },
+        {
+          "timestamp_sec": 554.1333,
+          "frame_index": 16624,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 1,
+            "champion_name": "俄洛伊",
+            "champion_id": "DA_Illaoi19",
+            "cost": 2
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 554.4,
+      "frame_index": 16632,
+      "read_ms": 17.23,
+      "queue_ms": 1.52,
+      "infer_ms": 240.28,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 259.12,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 41,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "奎桑提",
+        "赛娜",
+        "烈娜塔·戈拉斯克",
+        "悠米"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 554.4,
+          "frame_index": 16632,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 554.6666,
+      "frame_index": 16640,
+      "read_ms": 21.23,
+      "queue_ms": 0.17,
+      "infer_ms": 238.6,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 260.11,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 41,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "奎桑提",
+        "赛娜",
+        "烈娜塔·戈拉斯克",
+        "悠米"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 554.9333,
+      "frame_index": 16648,
+      "read_ms": 36.14,
+      "queue_ms": 0.21,
+      "infer_ms": 249.48,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 285.93,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 41,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "奎桑提",
+        "赛娜",
+        "烈娜塔·戈拉斯克",
+        "悠米"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 555.2,
+      "frame_index": 16656,
+      "read_ms": 26.23,
+      "queue_ms": 0.22,
+      "infer_ms": 231.25,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 257.82,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 38,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "EMPTY",
+        "赛娜",
+        "烈娜塔·戈拉斯克",
+        "悠米"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 555.2,
+          "frame_index": 16656,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 41,
+            "to": 38,
+            "delta": -3
+          },
+          "confidence": 0.9827
+        },
+        {
+          "timestamp_sec": 555.2,
+          "frame_index": 16656,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 1,
+            "champion_name": "奎桑提",
+            "champion_id": "DA_KSante19",
+            "cost": 3
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 555.4666,
+      "frame_index": 16664,
+      "read_ms": 19.01,
+      "queue_ms": 0.2,
+      "infer_ms": 211.6,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 230.9,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 36,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "EMPTY",
+        "赛娜",
+        "EMPTY",
+        "悠米"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 555.4666,
+          "frame_index": 16664,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 38,
+            "to": 36,
+            "delta": -2
+          },
+          "confidence": 0.8026
+        },
+        {
+          "timestamp_sec": 555.4666,
+          "frame_index": 16664,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 3,
+            "champion_name": "烈娜塔·戈拉斯克",
+            "champion_id": "DA_RenataGlasc19",
+            "cost": 2
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 555.7333,
+      "frame_index": 16672,
+      "read_ms": 16.19,
+      "queue_ms": 0.16,
+      "infer_ms": 207.06,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 223.49,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 36,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "EMPTY",
+        "赛娜",
+        "EMPTY",
+        "悠米"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 556.0,
+      "frame_index": 16680,
+      "read_ms": 12.88,
+      "queue_ms": 0.19,
+      "infer_ms": 176.47,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 189.65,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 32,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "古拉加斯",
+        "EMPTY",
+        "赛娜",
+        "EMPTY",
+        "EMPTY"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 556.0,
+          "frame_index": 16680,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 36,
+            "to": 32,
+            "delta": -4
+          },
+          "confidence": 0.9909
+        },
+        {
+          "timestamp_sec": 556.0,
+          "frame_index": 16680,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 4,
+            "champion_name": "悠米",
+            "champion_id": "DA_Yuumi19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 556.2666,
+      "frame_index": 16688,
+      "read_ms": 18.5,
+      "queue_ms": 0.19,
+      "infer_ms": 340.49,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 359.28,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 32,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "阿狸",
+        "加里奥",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 556.5333,
+      "frame_index": 16696,
+      "read_ms": 25.26,
+      "queue_ms": 67.52,
+      "infer_ms": 172.09,
+      "confirm_ms": 0.16,
+      "state_ready_ms": 265.02,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 32,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 556.8,
+      "frame_index": 16704,
+      "read_ms": 27.91,
+      "queue_ms": 0.08,
+      "infer_ms": 295.67,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 323.75,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 32,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "阿狸",
+        "加里奥",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 557.0666,
+      "frame_index": 16712,
+      "read_ms": 26.7,
+      "queue_ms": 30.55,
+      "infer_ms": 245.28,
+      "confirm_ms": 0.21,
+      "state_ready_ms": 302.75,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 32,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "加里奥",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 557.0666,
+          "frame_index": 16712,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 1,
+            "champion_name": "阿狸",
+            "champion_id": "DA_19_Ahri",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 557.3333,
+      "frame_index": 16720,
+      "read_ms": 25.57,
+      "queue_ms": 10.41,
+      "infer_ms": 285.55,
+      "confirm_ms": 0.18,
+      "state_ready_ms": 321.7,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 28,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "加里奥",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 557.3333,
+          "frame_index": 16720,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 32,
+            "to": 28,
+            "delta": -4
+          },
+          "confidence": 0.9978
+        }
+      ]
+    },
+    {
+      "video_ts": 557.6,
+      "frame_index": 16728,
+      "read_ms": 18.21,
+      "queue_ms": 37.65,
+      "infer_ms": 249.01,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 304.97,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 557.6,
+          "frame_index": 16728,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 28,
+            "to": 25,
+            "delta": -3
+          },
+          "confidence": 0.9941
+        },
+        {
+          "timestamp_sec": 557.6,
+          "frame_index": 16728,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 2,
+            "champion_name": "加里奥",
+            "champion_id": "DA_Galio19",
+            "cost": 3
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 557.8666,
+      "frame_index": 16736,
+      "read_ms": 34.3,
+      "queue_ms": 4.17,
+      "infer_ms": 129.68,
+      "confirm_ms": 0.25,
+      "state_ready_ms": 168.4,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 558.1333,
+      "frame_index": 16744,
+      "read_ms": 15.54,
+      "queue_ms": 0.15,
+      "infer_ms": 123.1,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 138.93,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 558.4,
+      "frame_index": 16752,
+      "read_ms": 21.09,
+      "queue_ms": 0.29,
+      "infer_ms": 267.9,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 289.42,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 558.6666,
+      "frame_index": 16760,
+      "read_ms": 19.82,
+      "queue_ms": 3.16,
+      "infer_ms": 244.08,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 267.15,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 558.9333,
+      "frame_index": 16768,
+      "read_ms": 18.78,
+      "queue_ms": 0.12,
+      "infer_ms": 202.94,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 221.92,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 559.2,
+      "frame_index": 16776,
+      "read_ms": 16.22,
+      "queue_ms": 0.18,
+      "infer_ms": 133.47,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 149.95,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 559.4666,
+      "frame_index": 16784,
+      "read_ms": 11.56,
+      "queue_ms": 0.18,
+      "infer_ms": 204.61,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 216.42,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "雷克顿",
+        "安妮"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 559.7333,
+      "frame_index": 16792,
+      "read_ms": 11.96,
+      "queue_ms": 0.17,
+      "infer_ms": 359.65,
+      "confirm_ms": 0.2,
+      "state_ready_ms": 371.97,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "奥拉夫",
+        "辛德拉",
+        "巴德",
+        "蕾欧娜",
+        "佛耶戈"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 559.7333,
+          "frame_index": 16792,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 3
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 560.0,
+      "frame_index": 16800,
+      "read_ms": 39.12,
+      "queue_ms": 66.6,
+      "infer_ms": 381.48,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 487.26,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "奥拉夫",
+        "辛德拉",
+        "巴德",
+        "蕾欧娜",
+        "佛耶戈"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 560.2666,
+      "frame_index": 16808,
+      "read_ms": 23.06,
+      "queue_ms": 197.73,
+      "infer_ms": 321.94,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 542.8,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 25,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "奥拉夫",
+        "辛德拉",
+        "巴德",
+        "UNKNOWN",
+        "佛耶戈"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 560.5333,
+      "frame_index": 16816,
+      "read_ms": 23.54,
+      "queue_ms": 252.78,
+      "infer_ms": 259.48,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 535.89,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 21,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "奥拉夫",
+        "辛德拉",
+        "巴德",
+        "EMPTY",
+        "佛耶戈"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 560.5333,
+          "frame_index": 16816,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 25,
+            "to": 21,
+            "delta": -4
+          },
+          "confidence": 0.9333
+        }
+      ]
+    },
+    {
+      "video_ts": 560.8,
+      "frame_index": 16824,
+      "read_ms": 27.82,
+      "queue_ms": 241.83,
+      "infer_ms": 500.4,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 770.13,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 21,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "阿狸",
+        "安妮",
+        "德莱文",
+        "奥拉夫",
+        "巴德"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 560.8,
+          "frame_index": 16824,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 561.0666,
+      "frame_index": 16832,
+      "read_ms": 19.54,
+      "queue_ms": 484.06,
+      "infer_ms": 170.24,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 673.96,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 21,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 561.3333,
+      "frame_index": 16840,
+      "read_ms": 24.89,
+      "queue_ms": 382.58,
+      "infer_ms": 310.44,
+      "confirm_ms": 0.2,
+      "state_ready_ms": 718.11,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 21,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "阿狸",
+        "安妮",
+        "德莱文",
+        "奥拉夫",
+        "巴德"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 561.6,
+      "frame_index": 16848,
+      "read_ms": 25.79,
+      "queue_ms": 425.96,
+      "infer_ms": 329.42,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 781.25,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 21,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "阿狸",
+        "安妮",
+        "德莱文",
+        "奥拉夫",
+        "巴德"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 561.8666,
+      "frame_index": 16856,
+      "read_ms": 29.24,
+      "queue_ms": 485.7,
+      "infer_ms": 324.32,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 839.36,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 21,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "阿狸",
+        "安妮",
+        "德莱文",
+        "奥拉夫",
+        "巴德"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 562.4,
+      "frame_index": 16872,
+      "read_ms": 39.07,
+      "queue_ms": 267.18,
+      "infer_ms": 369.91,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 676.25,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 15,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "洛克",
+        "蕾欧娜",
+        "奎桑提",
+        "卡尔萨斯",
+        "约里克"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 562.4,
+          "frame_index": 16872,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 21,
+            "to": 15,
+            "delta": -6
+          },
+          "confidence": 0.6516
+        },
+        {
+          "timestamp_sec": 562.4,
+          "frame_index": 16872,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 5
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 562.6666,
+      "frame_index": 16880,
+      "read_ms": 21.97,
+      "queue_ms": 387.87,
+      "infer_ms": 373.46,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 783.38,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 15,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "洛克",
+        "蕾欧娜",
+        "奎桑提",
+        "卡尔萨斯",
+        "约里克"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 562.9333,
+      "frame_index": 16888,
+      "read_ms": 26.86,
+      "queue_ms": 490.18,
+      "infer_ms": 418.39,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 935.57,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 15,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "洛克",
+        "蕾欧娜",
+        "奎桑提",
+        "卡尔萨斯",
+        "约里克"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 563.4666,
+      "frame_index": 16904,
+      "read_ms": 23.22,
+      "queue_ms": 379.29,
+      "infer_ms": 342.94,
+      "confirm_ms": 0.43,
+      "state_ready_ms": 745.87,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 12,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "洛克",
+        "蕾欧娜",
+        "EMPTY",
+        "卡尔萨斯",
+        "约里克"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 563.4666,
+          "frame_index": 16904,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 15,
+            "to": 12,
+            "delta": -3
+          },
+          "confidence": 0.8352
+        },
+        {
+          "timestamp_sec": 563.4666,
+          "frame_index": 16904,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 2,
+            "champion_name": "奎桑提",
+            "champion_id": "DA_KSante19",
+            "cost": 3
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 563.7333,
+      "frame_index": 16912,
+      "read_ms": 22.75,
+      "queue_ms": 456.73,
+      "infer_ms": 232.25,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 711.83,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 8,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "洛克",
+        "EMPTY",
+        "EMPTY",
+        "卡尔萨斯",
+        "约里克"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 563.7333,
+          "frame_index": 16912,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 12,
+            "to": 8,
+            "delta": -4
+          },
+          "confidence": 0.6711
+        },
+        {
+          "timestamp_sec": 563.7333,
+          "frame_index": 16912,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 1,
+            "champion_name": "蕾欧娜",
+            "champion_id": "DA_Leona19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 564.0,
+      "frame_index": 16920,
+      "read_ms": 39.87,
+      "queue_ms": 405.58,
+      "infer_ms": 218.1,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 663.63,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 8,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "洛克",
+        "EMPTY",
+        "EMPTY",
+        "卡尔萨斯",
+        "约里克"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 564.2666,
+      "frame_index": 16928,
+      "read_ms": 35.8,
+      "queue_ms": 361.03,
+      "infer_ms": 283.57,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 680.5,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 6,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "佛耶戈",
+        "烬",
+        "赛娜",
+        "内瑟斯"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 564.2666,
+          "frame_index": 16928,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 8,
+            "to": 6,
+            "delta": -2
+          },
+          "confidence": 0.988
+        },
+        {
+          "timestamp_sec": 564.2666,
+          "frame_index": 16928,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 3
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 564.5333,
+      "frame_index": 16936,
+      "read_ms": 17.98,
+      "queue_ms": 396.55,
+      "infer_ms": 380.14,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 794.74,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 6,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "佛耶戈",
+        "烬",
+        "赛娜",
+        "内瑟斯"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 564.8,
+      "frame_index": 16944,
+      "read_ms": 28.89,
+      "queue_ms": 499.31,
+      "infer_ms": 396.01,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 924.3,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 6,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "佛耶戈",
+        "烬",
+        "赛娜",
+        "内瑟斯"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 565.3333,
+      "frame_index": 16960,
+      "read_ms": 35.0,
+      "queue_ms": 356.18,
+      "infer_ms": 409.98,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 801.28,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "蔚",
+        "卡莎",
+        "布隆",
+        "卡特琳娜",
+        "奇亚娜"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 565.3333,
+          "frame_index": 16960,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 6,
+            "to": 4,
+            "delta": -2
+          },
+          "confidence": 0.9601
+        },
+        {
+          "timestamp_sec": 565.3333,
+          "frame_index": 16960,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 5
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 565.6,
+      "frame_index": 16968,
+      "read_ms": 20.46,
+      "queue_ms": 514.51,
+      "infer_ms": 336.45,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 871.5,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "蔚",
+        "卡莎",
+        "布隆",
+        "卡特琳娜",
+        "奇亚娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 566.1333,
+      "frame_index": 16984,
+      "read_ms": 25.12,
+      "queue_ms": 312.94,
+      "infer_ms": 144.47,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 482.6,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 566.4,
+      "frame_index": 16992,
+      "read_ms": 31.12,
+      "queue_ms": 185.32,
+      "infer_ms": 483.58,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 700.08,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "蔚",
+        "卡莎",
+        "布隆",
+        "卡特琳娜",
+        "奇亚娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 566.6666,
+      "frame_index": 17000,
+      "read_ms": 19.54,
+      "queue_ms": 414.01,
+      "infer_ms": 286.76,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 720.4,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "格雷福斯",
+        "奥拉夫",
+        "纳尔",
+        "悠米",
+        "辛德拉"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 566.6666,
+          "frame_index": 17000,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 4,
+            "to": 2,
+            "delta": -2
+          },
+          "confidence": 0.9668
+        },
+        {
+          "timestamp_sec": 566.6666,
+          "frame_index": 17000,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 5
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 566.9333,
+      "frame_index": 17008,
+      "read_ms": 29.05,
+      "queue_ms": 424.97,
+      "infer_ms": 123.31,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 577.41,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 567.2,
+      "frame_index": 17016,
+      "read_ms": 30.7,
+      "queue_ms": 280.37,
+      "infer_ms": 241.19,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 552.35,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "格雷福斯",
+        "奥拉夫",
+        "纳尔",
+        "悠米",
+        "辛德拉"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 567.2,
+          "frame_index": 17016,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 2,
+            "to": 10,
+            "delta": 8
+          },
+          "confidence": 0.9972
+        }
+      ]
+    },
+    {
+      "video_ts": 567.4666,
+      "frame_index": 17024,
+      "read_ms": 29.42,
+      "queue_ms": 256.5,
+      "infer_ms": 280.14,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 566.16,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 6,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "格雷福斯",
+        "奥拉夫",
+        "纳尔",
+        "EMPTY",
+        "辛德拉"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 567.4666,
+          "frame_index": 17024,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 10,
+            "to": 6,
+            "delta": -4
+          },
+          "confidence": 0.933
+        },
+        {
+          "timestamp_sec": 567.4666,
+          "frame_index": 17024,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 3,
+            "champion_name": "悠米",
+            "champion_id": "DA_Yuumi19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 567.7333,
+      "frame_index": 17032,
+      "read_ms": 26.33,
+      "queue_ms": 273.58,
+      "infer_ms": 221.26,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 521.26,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 6,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "格雷福斯",
+        "奥拉夫",
+        "纳尔",
+        "EMPTY",
+        "辛德拉"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 568.0,
+      "frame_index": 17040,
+      "read_ms": 32.95,
+      "queue_ms": 221.74,
+      "infer_ms": 270.09,
+      "confirm_ms": 0.27,
+      "state_ready_ms": 525.04,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "卢锡安"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 568.0,
+          "frame_index": 17040,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 6,
+            "to": 4,
+            "delta": -2
+          },
+          "confidence": 0.9654
+        },
+        {
+          "timestamp_sec": 568.0,
+          "frame_index": 17040,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 568.2666,
+      "frame_index": 17048,
+      "read_ms": 34.22,
+      "queue_ms": 224.42,
+      "infer_ms": 291.93,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 550.68,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "卢锡安"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 568.5333,
+      "frame_index": 17056,
+      "read_ms": 30.67,
+      "queue_ms": 253.35,
+      "infer_ms": 248.18,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 532.28,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "卢锡安"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 568.8,
+      "frame_index": 17064,
+      "read_ms": 25.19,
+      "queue_ms": 240.85,
+      "infer_ms": 215.28,
+      "confirm_ms": 0.16,
+      "state_ready_ms": 481.47,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 568.8,
+          "frame_index": 17064,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 4,
+            "to": 3,
+            "delta": -1
+          },
+          "confidence": 0.9578
+        },
+        {
+          "timestamp_sec": 568.8,
+          "frame_index": 17064,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 4,
+            "champion_name": "卢锡安",
+            "champion_id": "DA_Lucian19",
+            "cost": 2
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 569.0666,
+      "frame_index": 17072,
+      "read_ms": 20.95,
+      "queue_ms": 194.02,
+      "infer_ms": 216.48,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 431.53,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 569.3333,
+      "frame_index": 17080,
+      "read_ms": 14.8,
+      "queue_ms": 150.32,
+      "infer_ms": 243.37,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 408.58,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 569.6,
+      "frame_index": 17088,
+      "read_ms": 19.52,
+      "queue_ms": 122.44,
+      "infer_ms": 241.19,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 383.23,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 569.8666,
+      "frame_index": 17096,
+      "read_ms": 35.8,
+      "queue_ms": 81.06,
+      "infer_ms": 229.77,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 346.78,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 570.1333,
+      "frame_index": 17104,
+      "read_ms": 23.61,
+      "queue_ms": 56.53,
+      "infer_ms": 235.91,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 316.13,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 570.4,
+      "frame_index": 17112,
+      "read_ms": 20.36,
+      "queue_ms": 29.6,
+      "infer_ms": 131.78,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 181.84,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 570.6666,
+      "frame_index": 17120,
+      "read_ms": 17.43,
+      "queue_ms": 0.14,
+      "infer_ms": 228.05,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 245.7,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 570.9333,
+      "frame_index": 17128,
+      "read_ms": 15.53,
+      "queue_ms": 0.09,
+      "infer_ms": 261.46,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 277.16,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 571.2,
+      "frame_index": 17136,
+      "read_ms": 17.53,
+      "queue_ms": 0.1,
+      "infer_ms": 221.66,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 239.37,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 571.4666,
+      "frame_index": 17144,
+      "read_ms": 24.77,
+      "queue_ms": 0.06,
+      "infer_ms": 246.41,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 271.32,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 571.7333,
+      "frame_index": 17152,
+      "read_ms": 14.24,
+      "queue_ms": 0.12,
+      "infer_ms": 228.26,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 242.76,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "EMPTY"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 572.0,
+      "frame_index": 17160,
+      "read_ms": 21.28,
+      "queue_ms": 0.23,
+      "infer_ms": 307.94,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 329.55,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 1,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "伊泽瑞尔",
+        "UNKNOWN",
+        "希瓦娜",
+        "玛尔扎哈"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 572.0,
+          "frame_index": 17160,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 3,
+            "to": 1,
+            "delta": -2
+          },
+          "confidence": 0.9586
+        },
+        {
+          "timestamp_sec": 572.0,
+          "frame_index": 17160,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 3
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 572.2666,
+      "frame_index": 17168,
+      "read_ms": 24.37,
+      "queue_ms": 38.71,
+      "infer_ms": 308.96,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 372.13,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 1,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "伊泽瑞尔",
+        "UNKNOWN",
+        "希瓦娜",
+        "玛尔扎哈"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 572.5333,
+      "frame_index": 17176,
+      "read_ms": 30.56,
+      "queue_ms": 75.16,
+      "infer_ms": 307.46,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 413.25,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 1,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "伊泽瑞尔",
+        "UNKNOWN",
+        "希瓦娜",
+        "玛尔扎哈"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 572.8,
+      "frame_index": 17184,
+      "read_ms": 32.74,
+      "queue_ms": 114.03,
+      "infer_ms": 316.64,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 463.49,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 1,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "伊泽瑞尔",
+        "UNKNOWN",
+        "希瓦娜",
+        "玛尔扎哈"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 573.0666,
+      "frame_index": 17192,
+      "read_ms": 28.82,
+      "queue_ms": 168.1,
+      "infer_ms": 337.61,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 534.62,
+      "timeout_gt_500ms": true,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 1,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "伊泽瑞尔",
+        "UNKNOWN",
+        "希瓦娜",
+        "玛尔扎哈"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 573.3333,
+      "frame_index": 17200,
+      "read_ms": 35.53,
+      "queue_ms": 232.8,
+      "infer_ms": 121.04,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 389.44,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "observed",
+      "gold": 1,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 573.6,
+      "frame_index": 17208,
+      "read_ms": 28.73,
+      "queue_ms": 94.29,
+      "infer_ms": 369.98,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 493.09,
+      "timeout_gt_500ms": false,
+      "stage": "4-2",
+      "stage_status": "inferred",
+      "gold": 4,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "约里克",
+        "伊泽瑞尔",
+        "烬",
+        "希瓦娜",
+        "玛尔扎哈"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 573.6,
+          "frame_index": 17208,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 1,
+            "to": 4,
+            "delta": 3
+          },
+          "confidence": 0.9703
+        }
+      ]
+    },
+    {
+      "video_ts": 573.8666,
+      "frame_index": 17216,
+      "read_ms": 33.12,
+      "queue_ms": 194.29,
+      "infer_ms": 323.24,
+      "confirm_ms": 0.16,
+      "state_ready_ms": 550.81,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 573.8666,
+          "frame_index": 17216,
+          "action_type": "stage_advance",
+          "status": "inferred",
+          "details": {
+            "from": "4-2",
+            "to": "4-3"
+          },
+          "confidence": 0.8722
+        },
+        {
+          "timestamp_sec": 573.8666,
+          "frame_index": 17216,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 4,
+            "to": 2,
+            "delta": -2
+          },
+          "confidence": 0.9895
+        },
+        {
+          "timestamp_sec": 573.8666,
+          "frame_index": 17216,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 5
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 574.1333,
+      "frame_index": 17224,
+      "read_ms": 34.75,
+      "queue_ms": 249.63,
+      "infer_ms": 416.06,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 700.53,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 574.4,
+      "frame_index": 17232,
+      "read_ms": 20.03,
+      "queue_ms": 413.82,
+      "infer_ms": 440.76,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 874.68,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 574.9333,
+      "frame_index": 17248,
+      "read_ms": 52.53,
+      "queue_ms": 289.14,
+      "infer_ms": 324.82,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 666.59,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 575.2,
+      "frame_index": 17256,
+      "read_ms": 17.18,
+      "queue_ms": 382.96,
+      "infer_ms": 268.38,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 668.62,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 575.4666,
+      "frame_index": 17264,
+      "read_ms": 15.21,
+      "queue_ms": 386.77,
+      "infer_ms": 262.41,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 664.49,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 575.7333,
+      "frame_index": 17272,
+      "read_ms": 18.36,
+      "queue_ms": 379.77,
+      "infer_ms": 260.47,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 658.7,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 576.0,
+      "frame_index": 17280,
+      "read_ms": 17.31,
+      "queue_ms": 374.95,
+      "infer_ms": 347.45,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 739.81,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 576.2666,
+      "frame_index": 17288,
+      "read_ms": 16.47,
+      "queue_ms": 456.78,
+      "infer_ms": 241.72,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 715.06,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 576.5333,
+      "frame_index": 17296,
+      "read_ms": 26.28,
+      "queue_ms": 422.23,
+      "infer_ms": 261.69,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 710.3,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 576.8,
+      "frame_index": 17304,
+      "read_ms": 15.4,
+      "queue_ms": 428.51,
+      "infer_ms": 253.2,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 697.2,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 577.0666,
+      "frame_index": 17312,
+      "read_ms": 23.91,
+      "queue_ms": 406.87,
+      "infer_ms": 244.56,
+      "confirm_ms": 0.17,
+      "state_ready_ms": 675.52,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 577.3333,
+      "frame_index": 17320,
+      "read_ms": 42.64,
+      "queue_ms": 366.33,
+      "infer_ms": 257.46,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 666.53,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 577.6,
+      "frame_index": 17328,
+      "read_ms": 24.15,
+      "queue_ms": 376.07,
+      "infer_ms": 251.85,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 652.19,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 577.8666,
+      "frame_index": 17336,
+      "read_ms": 35.35,
+      "queue_ms": 350.42,
+      "infer_ms": 260.57,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 646.42,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 578.1333,
+      "frame_index": 17344,
+      "read_ms": 27.07,
+      "queue_ms": 352.68,
+      "infer_ms": 280.6,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 660.43,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 578.4,
+      "frame_index": 17352,
+      "read_ms": 33.81,
+      "queue_ms": 360.25,
+      "infer_ms": 309.84,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 704.0,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 578.6666,
+      "frame_index": 17360,
+      "read_ms": 19.97,
+      "queue_ms": 417.49,
+      "infer_ms": 275.62,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 713.18,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 578.9333,
+      "frame_index": 17368,
+      "read_ms": 28.21,
+      "queue_ms": 418.39,
+      "infer_ms": 293.82,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 740.53,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 579.2,
+      "frame_index": 17376,
+      "read_ms": 47.92,
+      "queue_ms": 426.14,
+      "infer_ms": 377.91,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 852.04,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 579.4666,
+      "frame_index": 17384,
+      "read_ms": 41.56,
+      "queue_ms": 544.08,
+      "infer_ms": 320.83,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 906.55,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 580.0,
+      "frame_index": 17400,
+      "read_ms": 68.65,
+      "queue_ms": 304.84,
+      "infer_ms": 349.71,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 723.28,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 580.2666,
+      "frame_index": 17408,
+      "read_ms": 27.04,
+      "queue_ms": 429.65,
+      "infer_ms": 318.5,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 775.26,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 580.5333,
+      "frame_index": 17416,
+      "read_ms": 42.82,
+      "queue_ms": 466.0,
+      "infer_ms": 332.42,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 841.33,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 581.0666,
+      "frame_index": 17432,
+      "read_ms": 33.26,
+      "queue_ms": 275.03,
+      "infer_ms": 252.6,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 560.98,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 581.3333,
+      "frame_index": 17440,
+      "read_ms": 23.16,
+      "queue_ms": 271.37,
+      "infer_ms": 263.61,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 558.24,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 581.6,
+      "frame_index": 17448,
+      "read_ms": 30.77,
+      "queue_ms": 261.05,
+      "infer_ms": 245.91,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 537.85,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 581.8666,
+      "frame_index": 17456,
+      "read_ms": 22.92,
+      "queue_ms": 248.55,
+      "infer_ms": 239.11,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 510.67,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 582.1333,
+      "frame_index": 17464,
+      "read_ms": 22.24,
+      "queue_ms": 221.87,
+      "infer_ms": 240.17,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 484.38,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 582.4,
+      "frame_index": 17472,
+      "read_ms": 23.31,
+      "queue_ms": 194.67,
+      "infer_ms": 266.76,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 484.85,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 582.6666,
+      "frame_index": 17480,
+      "read_ms": 25.2,
+      "queue_ms": 195.67,
+      "infer_ms": 239.11,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 460.14,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 582.9333,
+      "frame_index": 17488,
+      "read_ms": 35.04,
+      "queue_ms": 158.58,
+      "infer_ms": 270.34,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 464.05,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 583.2,
+      "frame_index": 17496,
+      "read_ms": 21.28,
+      "queue_ms": 176.93,
+      "infer_ms": 255.49,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 453.78,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 583.4666,
+      "frame_index": 17504,
+      "read_ms": 25.41,
+      "queue_ms": 161.76,
+      "infer_ms": 268.75,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 456.0,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 583.7333,
+      "frame_index": 17512,
+      "read_ms": 23.51,
+      "queue_ms": 166.04,
+      "infer_ms": 257.97,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 447.61,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 584.0,
+      "frame_index": 17520,
+      "read_ms": 25.14,
+      "queue_ms": 156.02,
+      "infer_ms": 278.68,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 459.94,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 584.2666,
+      "frame_index": 17528,
+      "read_ms": 24.94,
+      "queue_ms": 169.09,
+      "infer_ms": 297.67,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 491.83,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 584.5333,
+      "frame_index": 17536,
+      "read_ms": 19.62,
+      "queue_ms": 205.62,
+      "infer_ms": 351.52,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 576.9,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 584.8,
+      "frame_index": 17544,
+      "read_ms": 24.24,
+      "queue_ms": 286.26,
+      "infer_ms": 283.91,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 594.49,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 585.0666,
+      "frame_index": 17552,
+      "read_ms": 57.26,
+      "queue_ms": 267.86,
+      "infer_ms": 282.05,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 607.26,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 585.3333,
+      "frame_index": 17560,
+      "read_ms": 40.32,
+      "queue_ms": 303.27,
+      "infer_ms": 257.1,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 600.78,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 585.6,
+      "frame_index": 17568,
+      "read_ms": 73.68,
+      "queue_ms": 260.74,
+      "infer_ms": 274.76,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 609.27,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 585.8666,
+      "frame_index": 17576,
+      "read_ms": 32.87,
+      "queue_ms": 309.98,
+      "infer_ms": 256.65,
+      "confirm_ms": 0.22,
+      "state_ready_ms": 599.73,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 586.1333,
+      "frame_index": 17584,
+      "read_ms": 26.51,
+      "queue_ms": 306.73,
+      "infer_ms": 254.26,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 587.59,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 586.4,
+      "frame_index": 17592,
+      "read_ms": 26.01,
+      "queue_ms": 295.07,
+      "infer_ms": 270.13,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 591.29,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 586.6666,
+      "frame_index": 17600,
+      "read_ms": 32.98,
+      "queue_ms": 291.84,
+      "infer_ms": 230.71,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 555.62,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 586.9333,
+      "frame_index": 17608,
+      "read_ms": 37.76,
+      "queue_ms": 251.43,
+      "infer_ms": 233.99,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 523.27,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "卢锡安",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 587.2,
+      "frame_index": 17616,
+      "read_ms": 45.7,
+      "queue_ms": 210.95,
+      "infer_ms": 348.68,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 605.42,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 587.2,
+          "frame_index": 17616,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 2,
+            "champion_name": "卢锡安",
+            "champion_id": "DA_Lucian19",
+            "cost": 2
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 587.4666,
+      "frame_index": 17624,
+      "read_ms": 29.58,
+      "queue_ms": 309.42,
+      "infer_ms": 375.24,
+      "confirm_ms": 0.71,
+      "state_ready_ms": 714.95,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 587.7333,
+      "frame_index": 17632,
+      "read_ms": 31.31,
+      "queue_ms": 417.33,
+      "infer_ms": 267.88,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 716.58,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 588.0,
+      "frame_index": 17640,
+      "read_ms": 22.79,
+      "queue_ms": 424.35,
+      "infer_ms": 225.39,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 672.63,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 588.2666,
+      "frame_index": 17648,
+      "read_ms": 29.17,
+      "queue_ms": 379.98,
+      "infer_ms": 304.32,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 713.54,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 2,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 588.5333,
+      "frame_index": 17656,
+      "read_ms": 49.79,
+      "queue_ms": 397.07,
+      "infer_ms": 292.94,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 739.94,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 588.5333,
+          "frame_index": 17656,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 2,
+            "to": 3,
+            "delta": 1
+          },
+          "confidence": 0.9693
+        }
+      ]
+    },
+    {
+      "video_ts": 588.8,
+      "frame_index": 17664,
+      "read_ms": 48.64,
+      "queue_ms": 422.01,
+      "infer_ms": 184.96,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 655.68,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 589.0666,
+      "frame_index": 17672,
+      "read_ms": 23.67,
+      "queue_ms": 368.44,
+      "infer_ms": 276.72,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 668.89,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 589.3333,
+      "frame_index": 17680,
+      "read_ms": 32.73,
+      "queue_ms": 369.72,
+      "infer_ms": 280.75,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 683.27,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 589.6,
+      "frame_index": 17688,
+      "read_ms": 31.86,
+      "queue_ms": 384.9,
+      "infer_ms": 214.78,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 631.61,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 589.8666,
+      "frame_index": 17696,
+      "read_ms": 59.69,
+      "queue_ms": 305.36,
+      "infer_ms": 286.98,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 652.12,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 590.1333,
+      "frame_index": 17704,
+      "read_ms": 28.52,
+      "queue_ms": 357.23,
+      "infer_ms": 121.46,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 507.3,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 590.4,
+      "frame_index": 17712,
+      "read_ms": 48.23,
+      "queue_ms": 189.66,
+      "infer_ms": 254.23,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 492.21,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 590.6666,
+      "frame_index": 17720,
+      "read_ms": 27.01,
+      "queue_ms": 201.8,
+      "infer_ms": 216.01,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 444.9,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 590.9333,
+      "frame_index": 17728,
+      "read_ms": 26.56,
+      "queue_ms": 151.83,
+      "infer_ms": 120.01,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 298.48,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 591.2,
+      "frame_index": 17736,
+      "read_ms": 26.32,
+      "queue_ms": 5.65,
+      "infer_ms": 226.85,
+      "confirm_ms": 0.17,
+      "state_ready_ms": 258.98,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 591.4666,
+      "frame_index": 17744,
+      "read_ms": 24.0,
+      "queue_ms": 0.12,
+      "infer_ms": 237.07,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 261.28,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 591.7333,
+      "frame_index": 17752,
+      "read_ms": 20.99,
+      "queue_ms": 0.29,
+      "infer_ms": 289.49,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 310.86,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 592.0,
+      "frame_index": 17760,
+      "read_ms": 35.77,
+      "queue_ms": 8.57,
+      "infer_ms": 276.28,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 320.72,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 592.2666,
+      "frame_index": 17768,
+      "read_ms": 17.27,
+      "queue_ms": 36.89,
+      "infer_ms": 289.59,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 343.84,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 592.5333,
+      "frame_index": 17776,
+      "read_ms": 25.33,
+      "queue_ms": 51.98,
+      "infer_ms": 234.56,
+      "confirm_ms": 0.19,
+      "state_ready_ms": 312.06,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 592.8,
+      "frame_index": 17784,
+      "read_ms": 25.89,
+      "queue_ms": 19.77,
+      "infer_ms": 243.57,
+      "confirm_ms": 0.19,
+      "state_ready_ms": 289.43,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 593.0666,
+      "frame_index": 17792,
+      "read_ms": 38.52,
+      "queue_ms": 0.19,
+      "infer_ms": 240.82,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 279.67,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 593.3333,
+      "frame_index": 17800,
+      "read_ms": 30.28,
+      "queue_ms": 0.16,
+      "infer_ms": 242.71,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 273.27,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 593.6,
+      "frame_index": 17808,
+      "read_ms": 25.18,
+      "queue_ms": 0.12,
+      "infer_ms": 222.03,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 247.43,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 593.8666,
+      "frame_index": 17816,
+      "read_ms": 26.14,
+      "queue_ms": 0.13,
+      "infer_ms": 223.31,
+      "confirm_ms": 0.17,
+      "state_ready_ms": 249.76,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 594.1333,
+      "frame_index": 17824,
+      "read_ms": 22.72,
+      "queue_ms": 0.15,
+      "infer_ms": 200.95,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 223.93,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 594.4,
+      "frame_index": 17832,
+      "read_ms": 13.58,
+      "queue_ms": 0.07,
+      "infer_ms": 259.52,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 273.25,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 594.6666,
+      "frame_index": 17840,
+      "read_ms": 22.53,
+      "queue_ms": 0.06,
+      "infer_ms": 219.74,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 242.42,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 594.9333,
+      "frame_index": 17848,
+      "read_ms": 45.98,
+      "queue_ms": 0.14,
+      "infer_ms": 214.9,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 261.11,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 595.2,
+      "frame_index": 17856,
+      "read_ms": 18.5,
+      "queue_ms": 0.13,
+      "infer_ms": 211.35,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 230.09,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 595.4666,
+      "frame_index": 17864,
+      "read_ms": 21.33,
+      "queue_ms": 0.18,
+      "infer_ms": 240.31,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 261.9,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 595.7333,
+      "frame_index": 17872,
+      "read_ms": 22.85,
+      "queue_ms": 0.23,
+      "infer_ms": 245.49,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 268.69,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 596.0,
+      "frame_index": 17880,
+      "read_ms": 22.74,
+      "queue_ms": 0.17,
+      "infer_ms": 249.17,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 272.17,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 596.2666,
+      "frame_index": 17888,
+      "read_ms": 26.33,
+      "queue_ms": 0.1,
+      "infer_ms": 264.87,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 291.41,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 596.5333,
+      "frame_index": 17896,
+      "read_ms": 39.86,
+      "queue_ms": 0.21,
+      "infer_ms": 247.77,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 287.92,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 596.8,
+      "frame_index": 17904,
+      "read_ms": 23.51,
+      "queue_ms": 0.47,
+      "infer_ms": 222.32,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 246.45,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 597.0666,
+      "frame_index": 17912,
+      "read_ms": 19.18,
+      "queue_ms": 0.07,
+      "infer_ms": 240.48,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 259.82,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 597.3333,
+      "frame_index": 17920,
+      "read_ms": 25.68,
+      "queue_ms": 1.09,
+      "infer_ms": 286.78,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 313.66,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 597.6,
+      "frame_index": 17928,
+      "read_ms": 19.01,
+      "queue_ms": 28.27,
+      "infer_ms": 213.73,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 261.1,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 597.8666,
+      "frame_index": 17936,
+      "read_ms": 16.63,
+      "queue_ms": 0.07,
+      "infer_ms": 395.78,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 412.57,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 598.1333,
+      "frame_index": 17944,
+      "read_ms": 33.68,
+      "queue_ms": 112.42,
+      "infer_ms": 321.87,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 468.04,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 598.4,
+      "frame_index": 17952,
+      "read_ms": 22.55,
+      "queue_ms": 179.09,
+      "infer_ms": 391.76,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 593.47,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 598.6666,
+      "frame_index": 17960,
+      "read_ms": 29.0,
+      "queue_ms": 298.01,
+      "infer_ms": 228.24,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 555.38,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 598.9333,
+      "frame_index": 17968,
+      "read_ms": 29.83,
+      "queue_ms": 258.94,
+      "infer_ms": 313.69,
+      "confirm_ms": 0.11,
+      "state_ready_ms": 602.57,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 599.2,
+      "frame_index": 17976,
+      "read_ms": 25.76,
+      "queue_ms": 310.45,
+      "infer_ms": 212.89,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 549.18,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 599.4666,
+      "frame_index": 17984,
+      "read_ms": 29.69,
+      "queue_ms": 252.94,
+      "infer_ms": 237.69,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 520.41,
+      "timeout_gt_500ms": true,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 599.7333,
+      "frame_index": 17992,
+      "read_ms": 19.85,
+      "queue_ms": 234.09,
+      "infer_ms": 190.68,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 444.75,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 600.0,
+      "frame_index": 18000,
+      "read_ms": 43.87,
+      "queue_ms": 134.3,
+      "infer_ms": 206.66,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 384.92,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 66,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 600.0,
+          "frame_index": 18000,
+          "action_type": "hp_change",
+          "status": "inferred",
+          "details": {
+            "from": 67,
+            "to": 66,
+            "delta": -1
+          },
+          "confidence": 0.8722
+        }
+      ]
+    },
+    {
+      "video_ts": 600.2666,
+      "frame_index": 18008,
+      "read_ms": 18.77,
+      "queue_ms": 99.7,
+      "infer_ms": 205.96,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 324.51,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 66,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 600.5333,
+      "frame_index": 18016,
+      "read_ms": 27.79,
+      "queue_ms": 30.14,
+      "infer_ms": 200.37,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 258.45,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 66,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 600.8,
+      "frame_index": 18024,
+      "read_ms": 12.09,
+      "queue_ms": 0.21,
+      "infer_ms": 220.87,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 233.26,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 66,
+      "hp_status": "inferred",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 601.0666,
+      "frame_index": 18032,
+      "read_ms": 20.06,
+      "queue_ms": 0.23,
+      "infer_ms": 214.63,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 235.03,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 61,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 601.0666,
+          "frame_index": 18032,
+          "action_type": "hp_change",
+          "status": "inferred",
+          "details": {
+            "from": 66,
+            "to": 61,
+            "delta": -5
+          },
+          "confidence": 0.9748
+        }
+      ]
+    },
+    {
+      "video_ts": 601.3333,
+      "frame_index": 18040,
+      "read_ms": 16.21,
+      "queue_ms": 0.13,
+      "infer_ms": 238.21,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 254.64,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 61,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 601.6,
+      "frame_index": 18048,
+      "read_ms": 19.85,
+      "queue_ms": 3.01,
+      "infer_ms": 232.97,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 255.98,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 601.6,
+          "frame_index": 18048,
+          "action_type": "hp_change",
+          "status": "inferred",
+          "details": {
+            "from": 61,
+            "to": 54,
+            "delta": -7
+          },
+          "confidence": 0.9916
+        }
+      ]
+    },
+    {
+      "video_ts": 601.8666,
+      "frame_index": 18056,
+      "read_ms": 18.59,
+      "queue_ms": 0.16,
+      "infer_ms": 235.22,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 254.07,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 602.1333,
+      "frame_index": 18064,
+      "read_ms": 22.46,
+      "queue_ms": 0.16,
+      "infer_ms": 231.03,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 253.73,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 602.4,
+      "frame_index": 18072,
+      "read_ms": 27.12,
+      "queue_ms": 0.15,
+      "infer_ms": 210.43,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 237.78,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 602.6666,
+      "frame_index": 18080,
+      "read_ms": 24.69,
+      "queue_ms": 0.06,
+      "infer_ms": 217.39,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 242.23,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 3,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 602.9333,
+      "frame_index": 18088,
+      "read_ms": 19.15,
+      "queue_ms": 1.34,
+      "infer_ms": 292.89,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 313.53,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 602.9333,
+          "frame_index": 18088,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 3,
+            "to": 4,
+            "delta": 1
+          },
+          "confidence": 0.9528
+        }
+      ]
+    },
+    {
+      "video_ts": 603.2,
+      "frame_index": 18096,
+      "read_ms": 24.68,
+      "queue_ms": 22.46,
+      "infer_ms": 276.84,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 324.04,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 603.4666,
+      "frame_index": 18104,
+      "read_ms": 18.28,
+      "queue_ms": 39.29,
+      "infer_ms": 280.8,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 338.43,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 603.7333,
+      "frame_index": 18112,
+      "read_ms": 50.74,
+      "queue_ms": 21.1,
+      "infer_ms": 207.52,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 279.45,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 604.0,
+      "frame_index": 18120,
+      "read_ms": 22.38,
+      "queue_ms": 0.06,
+      "infer_ms": 164.09,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 186.63,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "inferred",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 604.2666,
+      "frame_index": 18128,
+      "read_ms": 19.36,
+      "queue_ms": 0.14,
+      "infer_ms": 293.71,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 313.29,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 604.5333,
+      "frame_index": 18136,
+      "read_ms": 24.3,
+      "queue_ms": 22.17,
+      "infer_ms": 265.55,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 312.14,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 604.8,
+      "frame_index": 18144,
+      "read_ms": 36.94,
+      "queue_ms": 8.95,
+      "infer_ms": 296.66,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 342.67,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 605.0666,
+      "frame_index": 18152,
+      "read_ms": 38.94,
+      "queue_ms": 37.37,
+      "infer_ms": 285.8,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 362.19,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 605.3333,
+      "frame_index": 18160,
+      "read_ms": 41.04,
+      "queue_ms": 54.51,
+      "infer_ms": 288.55,
+      "confirm_ms": 0.16,
+      "state_ready_ms": 384.26,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 605.6,
+      "frame_index": 18168,
+      "read_ms": 44.15,
+      "queue_ms": 73.72,
+      "infer_ms": 323.61,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 441.59,
+      "timeout_gt_500ms": false,
+      "stage": null,
+      "stage_status": "unknown",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 605.8666,
+      "frame_index": 18176,
+      "read_ms": 21.45,
+      "queue_ms": 153.22,
+      "infer_ms": 251.38,
+      "confirm_ms": 0.18,
+      "state_ready_ms": 426.22,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 605.8666,
+          "frame_index": 18176,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 4,
+            "to": 10,
+            "delta": 6
+          },
+          "confidence": 0.9959
+        },
+        {
+          "timestamp_sec": 605.8666,
+          "frame_index": 18176,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 606.1333,
+      "frame_index": 18184,
+      "read_ms": 24.64,
+      "queue_ms": 135.59,
+      "infer_ms": 253.83,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 414.15,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 606.4,
+      "frame_index": 18192,
+      "read_ms": 24.04,
+      "queue_ms": 123.63,
+      "infer_ms": 274.48,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 422.22,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 606.6666,
+      "frame_index": 18200,
+      "read_ms": 17.57,
+      "queue_ms": 138.26,
+      "infer_ms": 304.62,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 460.52,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 606.9333,
+      "frame_index": 18208,
+      "read_ms": 31.4,
+      "queue_ms": 162.52,
+      "infer_ms": 275.78,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 469.78,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 607.2,
+      "frame_index": 18216,
+      "read_ms": 33.1,
+      "queue_ms": 170.2,
+      "infer_ms": 260.3,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 463.68,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 607.4666,
+      "frame_index": 18224,
+      "read_ms": 27.14,
+      "queue_ms": 170.04,
+      "infer_ms": 292.02,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 489.29,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 607.7333,
+      "frame_index": 18232,
+      "read_ms": 26.12,
+      "queue_ms": 196.61,
+      "infer_ms": 294.8,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 517.6,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 608.0,
+      "frame_index": 18240,
+      "read_ms": 24.01,
+      "queue_ms": 223.26,
+      "infer_ms": 322.18,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 569.59,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 10,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "希瓦娜",
+        "莉莉娅"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 608.2666,
+      "frame_index": 18248,
+      "read_ms": 21.22,
+      "queue_ms": 285.94,
+      "infer_ms": 307.16,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 614.4,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 6,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡尔萨斯",
+        "烈娜塔·戈拉斯克",
+        "梅尔",
+        "EMPTY",
+        "莉莉娅"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 608.2666,
+          "frame_index": 18248,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 10,
+            "to": 6,
+            "delta": -4
+          },
+          "confidence": 0.9536
+        },
+        {
+          "timestamp_sec": 608.2666,
+          "frame_index": 18248,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 3,
+            "champion_name": "希瓦娜",
+            "champion_id": "DA_Shyvana19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 608.5333,
+      "frame_index": 18256,
+      "read_ms": 21.98,
+      "queue_ms": 325.88,
+      "infer_ms": 317.52,
+      "confirm_ms": 0.18,
+      "state_ready_ms": 665.56,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "盖伦",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 608.5333,
+          "frame_index": 18256,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 6,
+            "to": 4,
+            "delta": -2
+          },
+          "confidence": 0.9584
+        },
+        {
+          "timestamp_sec": 608.5333,
+          "frame_index": 18256,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 608.8,
+      "frame_index": 18264,
+      "read_ms": 29.07,
+      "queue_ms": 370.01,
+      "infer_ms": 284.72,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 683.87,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "盖伦",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 609.0666,
+      "frame_index": 18272,
+      "read_ms": 32.96,
+      "queue_ms": 384.46,
+      "infer_ms": 280.84,
+      "confirm_ms": 0.52,
+      "state_ready_ms": 698.78,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "盖伦",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 609.3333,
+      "frame_index": 18280,
+      "read_ms": 23.66,
+      "queue_ms": 408.6,
+      "infer_ms": 379.16,
+      "confirm_ms": 0.06,
+      "state_ready_ms": 811.48,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": 4,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "盖伦",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 609.6,
+      "frame_index": 18288,
+      "read_ms": 31.53,
+      "queue_ms": 513.64,
+      "infer_ms": 375.33,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 920.58,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "EMPTY",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 609.6,
+          "frame_index": 18288,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 1,
+            "champion_name": "盖伦",
+            "champion_id": "DA_Garen19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 610.1333,
+      "frame_index": 18304,
+      "read_ms": 25.31,
+      "queue_ms": 362.17,
+      "infer_ms": 346.66,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 734.24,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "EMPTY",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 610.4,
+      "frame_index": 18312,
+      "read_ms": 22.9,
+      "queue_ms": 445.03,
+      "infer_ms": 408.91,
+      "confirm_ms": 0.07,
+      "state_ready_ms": 876.9,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "inferred",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "永恩",
+        "UNKNOWN",
+        "辛德拉",
+        "芸阿娜",
+        "希瓦娜"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 610.9333,
+      "frame_index": 18328,
+      "read_ms": 31.02,
+      "queue_ms": 312.62,
+      "infer_ms": 276.18,
+      "confirm_ms": 0.18,
+      "state_ready_ms": 619.99,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "贝蕾亚",
+        "霞",
+        "佛耶戈",
+        "奎桑提"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 610.9333,
+          "frame_index": 18328,
+          "action_type": "gold_change",
+          "status": "inferred",
+          "details": {
+            "from": 4,
+            "to": 2,
+            "delta": -2
+          },
+          "confidence": 0.9614
+        },
+        {
+          "timestamp_sec": 610.9333,
+          "frame_index": 18328,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 4
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 611.2,
+      "frame_index": 18336,
+      "read_ms": 24.45,
+      "queue_ms": 329.11,
+      "infer_ms": 307.89,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 661.53,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "贝蕾亚",
+        "霞",
+        "佛耶戈",
+        "奎桑提"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 611.4666,
+      "frame_index": 18344,
+      "read_ms": 16.44,
+      "queue_ms": 378.55,
+      "infer_ms": 256.13,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 651.19,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "贝蕾亚",
+        "霞",
+        "佛耶戈",
+        "奎桑提"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 611.7333,
+      "frame_index": 18352,
+      "read_ms": 23.54,
+      "queue_ms": 361.21,
+      "infer_ms": 268.99,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 653.82,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": 2,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "卡莎",
+        "贝蕾亚",
+        "霞",
+        "佛耶戈",
+        "奎桑提"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 612.0,
+      "frame_index": 18360,
+      "read_ms": 29.12,
+      "queue_ms": 358.25,
+      "infer_ms": 284.54,
+      "confirm_ms": 0.13,
+      "state_ready_ms": 672.04,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "悠米",
+        "拉克丝",
+        "卡特琳娜",
+        "盖伦",
+        "阿木木"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 612.0,
+          "frame_index": 18360,
+          "action_type": "refresh",
+          "status": "inferred",
+          "details": {
+            "changed_slots": 5
+          },
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "video_ts": 612.2666,
+      "frame_index": 18368,
+      "read_ms": 22.44,
+      "queue_ms": 383.16,
+      "infer_ms": 232.85,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 638.57,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": [
+        {
+          "timestamp_sec": 612.2666,
+          "frame_index": 18368,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 0,
+            "champion_name": "悠米",
+            "champion_id": "DA_Yuumi19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        },
+        {
+          "timestamp_sec": 612.2666,
+          "frame_index": 18368,
+          "action_type": "buy",
+          "status": "inferred",
+          "details": {
+            "slot": 3,
+            "champion_name": "盖伦",
+            "champion_id": "DA_Garen19",
+            "cost": 4
+          },
+          "confidence": 0.75
+        }
+      ]
+    },
+    {
+      "video_ts": 612.5333,
+      "frame_index": 18376,
+      "read_ms": 18.49,
+      "queue_ms": 353.6,
+      "infer_ms": 160.78,
+      "confirm_ms": 0.14,
+      "state_ready_ms": 533.01,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 612.8,
+      "frame_index": 18384,
+      "read_ms": 25.9,
+      "queue_ms": 240.63,
+      "infer_ms": 262.56,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 529.17,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 613.0666,
+      "frame_index": 18392,
+      "read_ms": 33.51,
+      "queue_ms": 229.27,
+      "infer_ms": 244.7,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 507.56,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 613.3333,
+      "frame_index": 18400,
+      "read_ms": 34.62,
+      "queue_ms": 206.48,
+      "infer_ms": 266.77,
+      "confirm_ms": 0.15,
+      "state_ready_ms": 508.02,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 613.6,
+      "frame_index": 18408,
+      "read_ms": 33.27,
+      "queue_ms": 208.28,
+      "infer_ms": 241.64,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 483.28,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 613.8666,
+      "frame_index": 18416,
+      "read_ms": 23.91,
+      "queue_ms": 192.91,
+      "infer_ms": 281.0,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 497.91,
+      "timeout_gt_500ms": false,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 614.1333,
+      "frame_index": 18424,
+      "read_ms": 20.6,
+      "queue_ms": 210.82,
+      "infer_ms": 274.48,
+      "confirm_ms": 0.1,
+      "state_ready_ms": 505.99,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 614.4,
+      "frame_index": 18432,
+      "read_ms": 35.86,
+      "queue_ms": 203.59,
+      "infer_ms": 270.54,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 510.08,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 614.6666,
+      "frame_index": 18440,
+      "read_ms": 21.92,
+      "queue_ms": 221.64,
+      "infer_ms": 256.8,
+      "confirm_ms": 0.12,
+      "state_ready_ms": 500.47,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 614.9333,
+      "frame_index": 18448,
+      "read_ms": 50.11,
+      "queue_ms": 184.03,
+      "infer_ms": 284.61,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 518.84,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 615.2,
+      "frame_index": 18456,
+      "read_ms": 37.55,
+      "queue_ms": 214.77,
+      "infer_ms": 309.83,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 562.24,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 615.4666,
+      "frame_index": 18464,
+      "read_ms": 20.48,
+      "queue_ms": 275.22,
+      "infer_ms": 291.46,
+      "confirm_ms": 0.08,
+      "state_ready_ms": 587.24,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 615.7333,
+      "frame_index": 18472,
+      "read_ms": 24.04,
+      "queue_ms": 296.47,
+      "infer_ms": 252.06,
+      "confirm_ms": 0.73,
+      "state_ready_ms": 573.3,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    },
+    {
+      "video_ts": 616.0,
+      "frame_index": 18480,
+      "read_ms": 33.21,
+      "queue_ms": 273.97,
+      "infer_ms": 314.78,
+      "confirm_ms": 0.09,
+      "state_ready_ms": 622.06,
+      "timeout_gt_500ms": true,
+      "stage": "4-3",
+      "stage_status": "observed",
+      "gold": null,
+      "level": 8,
+      "hp": 54,
+      "hp_status": "observed",
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ],
+      "actions": []
+    }
+  ]
+}

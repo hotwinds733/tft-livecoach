@@ -1,0 +1,179 @@
+{
+  "refresh": {
+    "gt_count": 17,
+    "detected_matched": 15,
+    "missed_count": 2,
+    "false_positive_count": 0,
+    "delay_p50_ms": 538.1,
+    "delay_p95_ms": 955.1,
+    "timeout_gt_500ms_count": 9,
+    "timeouts": [
+      {
+        "onset_sec": 553.0,
+        "detected_ts": 553.2,
+        "delay_ms": 552.8
+      },
+      {
+        "onset_sec": 560.3,
+        "detected_ts": 560.8,
+        "delay_ms": 953.4
+      },
+      {
+        "onset_sec": 565.3,
+        "detected_ts": 565.6,
+        "delay_ms": 859.7
+      },
+      {
+        "onset_sec": 566.5,
+        "detected_ts": 566.8,
+        "delay_ms": 959.0
+      },
+      {
+        "onset_sec": 567.8,
+        "detected_ts": 568.0,
+        "delay_ms": 665.0
+      },
+      {
+        "onset_sec": 571.8,
+        "detected_ts": 572.0,
+        "delay_ms": 538.1
+      },
+      {
+        "onset_sec": 573.7,
+        "detected_ts": 574.0,
+        "delay_ms": 722.9
+      },
+      {
+        "onset_sec": 608.5,
+        "detected_ts": 608.8,
+        "delay_ms": 591.8
+      },
+      {
+        "onset_sec": 610.6,
+        "detected_ts": 610.8,
+        "delay_ms": 504.9
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "refresh",
+        "onset_sec": 556.2,
+        "details": "->[卡特琳娜,阿狸,加里奥,雷克顿,安妮]"
+      },
+      {
+        "action_type": "refresh",
+        "onset_sec": 560.8,
+        "details": "->[阿狸,安妮,德莱文,奥拉夫,巴德]"
+      }
+    ],
+    "fp_samples": []
+  },
+  "buy": {
+    "gt_count": 17,
+    "detected_matched": 10,
+    "missed_count": 7,
+    "false_positive_count": 0,
+    "delay_p50_ms": 691.9,
+    "delay_p95_ms": 1414.3,
+    "timeout_gt_500ms_count": 7,
+    "timeouts": [
+      {
+        "onset_sec": 554.1,
+        "detected_ts": 555.2,
+        "delay_ms": 1355.3
+      },
+      {
+        "onset_sec": 555.15,
+        "detected_ts": 555.6,
+        "delay_ms": 670.7
+      },
+      {
+        "onset_sec": 555.3,
+        "detected_ts": 556.0,
+        "delay_ms": 918.2
+      },
+      {
+        "onset_sec": 556.0,
+        "detected_ts": 557.2,
+        "delay_ms": 1462.5
+      },
+      {
+        "onset_sec": 557.07,
+        "detected_ts": 557.6,
+        "delay_ms": 788.9
+      },
+      {
+        "onset_sec": 567.4,
+        "detected_ts": 567.6,
+        "delay_ms": 713.2
+      },
+      {
+        "onset_sec": 608.05,
+        "detected_ts": 608.4,
+        "delay_ms": 597.7
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 552.25,
+        "details": "slot3:奎桑提"
+      },
+      {
+        "action_type": "buy",
+        "onset_sec": 557.4,
+        "details": "slot2:加里奥"
+      },
+      {
+        "action_type": "buy",
+        "onset_sec": 562.0,
+        "details": "slot0:阿狸"
+      },
+      {
+        "action_type": "buy",
+        "onset_sec": 563.6,
+        "details": "slot1:蕾欧娜"
+      },
+      {
+        "action_type": "buy",
+        "onset_sec": 568.7,
+        "details": "slot4:卢锡安"
+      },
+      {
+        "action_type": "buy",
+        "onset_sec": 612.15,
+        "details": "slot0:悠米"
+      },
+      {
+        "action_type": "buy",
+        "onset_sec": 612.15,
+        "details": "slot3:盖伦"
+      }
+    ],
+    "fp_samples": []
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 376.3,
+    "delay_p95_ms": 376.3,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 3,
+    "detected_matched": 3,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 386.7,
+    "delay_p95_ms": 487.6,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  }
+}

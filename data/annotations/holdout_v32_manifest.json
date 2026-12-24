@@ -1,0 +1,502 @@
+[
+  {
+    "sample_id": "charlie_1_s00_t0180",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 180.0,
+    "frame_index": 5400,
+    "image_path": "frames_holdout_v32/charlie_1_s00_t0180.png"
+  },
+  {
+    "sample_id": "charlie_1_s01_t0220",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 220.41,
+    "frame_index": 6612,
+    "image_path": "frames_holdout_v32/charlie_1_s01_t0220.png"
+  },
+  {
+    "sample_id": "charlie_1_s02_t0261",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 260.82,
+    "frame_index": 7824,
+    "image_path": "frames_holdout_v32/charlie_1_s02_t0261.png"
+  },
+  {
+    "sample_id": "charlie_1_s03_t0301",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 301.22,
+    "frame_index": 9037,
+    "image_path": "frames_holdout_v32/charlie_1_s03_t0301.png"
+  },
+  {
+    "sample_id": "charlie_1_s04_t0342",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 341.63,
+    "frame_index": 10249,
+    "image_path": "frames_holdout_v32/charlie_1_s04_t0342.png"
+  },
+  {
+    "sample_id": "charlie_1_s05_t0382",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 382.04,
+    "frame_index": 11461,
+    "image_path": "frames_holdout_v32/charlie_1_s05_t0382.png"
+  },
+  {
+    "sample_id": "charlie_1_s06_t0422",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 422.45,
+    "frame_index": 12673,
+    "image_path": "frames_holdout_v32/charlie_1_s06_t0422.png"
+  },
+  {
+    "sample_id": "charlie_1_s07_t0463",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 462.86,
+    "frame_index": 13886,
+    "image_path": "frames_holdout_v32/charlie_1_s07_t0463.png"
+  },
+  {
+    "sample_id": "charlie_1_s08_t0503",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 503.27,
+    "frame_index": 15098,
+    "image_path": "frames_holdout_v32/charlie_1_s08_t0503.png"
+  },
+  {
+    "sample_id": "charlie_1_s09_t0544",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 543.67,
+    "frame_index": 16310,
+    "image_path": "frames_holdout_v32/charlie_1_s09_t0544.png"
+  },
+  {
+    "sample_id": "charlie_1_s10_t0584",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 584.08,
+    "frame_index": 17522,
+    "image_path": "frames_holdout_v32/charlie_1_s10_t0584.png"
+  },
+  {
+    "sample_id": "charlie_1_s11_t0624",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 624.49,
+    "frame_index": 18735,
+    "image_path": "frames_holdout_v32/charlie_1_s11_t0624.png"
+  },
+  {
+    "sample_id": "charlie_1_s12_t0665",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 664.9,
+    "frame_index": 19947,
+    "image_path": "frames_holdout_v32/charlie_1_s12_t0665.png"
+  },
+  {
+    "sample_id": "charlie_1_s13_t0705",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 705.31,
+    "frame_index": 21159,
+    "image_path": "frames_holdout_v32/charlie_1_s13_t0705.png"
+  },
+  {
+    "sample_id": "charlie_1_s14_t0746",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 745.71,
+    "frame_index": 22371,
+    "image_path": "frames_holdout_v32/charlie_1_s14_t0746.png"
+  },
+  {
+    "sample_id": "charlie_1_s15_t0786",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 786.12,
+    "frame_index": 23584,
+    "image_path": "frames_holdout_v32/charlie_1_s15_t0786.png"
+  },
+  {
+    "sample_id": "charlie_1_s16_t0827",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 826.53,
+    "frame_index": 24796,
+    "image_path": "frames_holdout_v32/charlie_1_s16_t0827.png"
+  },
+  {
+    "sample_id": "charlie_1_s17_t0867",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 866.94,
+    "frame_index": 26008,
+    "image_path": "frames_holdout_v32/charlie_1_s17_t0867.png"
+  },
+  {
+    "sample_id": "charlie_1_s18_t0907",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 907.35,
+    "frame_index": 27220,
+    "image_path": "frames_holdout_v32/charlie_1_s18_t0907.png"
+  },
+  {
+    "sample_id": "charlie_1_s19_t0948",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 947.76,
+    "frame_index": 28433,
+    "image_path": "frames_holdout_v32/charlie_1_s19_t0948.png"
+  },
+  {
+    "sample_id": "charlie_1_s20_t0988",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 988.16,
+    "frame_index": 29645,
+    "image_path": "frames_holdout_v32/charlie_1_s20_t0988.png"
+  },
+  {
+    "sample_id": "charlie_1_s21_t1029",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1028.57,
+    "frame_index": 30857,
+    "image_path": "frames_holdout_v32/charlie_1_s21_t1029.png"
+  },
+  {
+    "sample_id": "charlie_1_s22_t1069",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1068.98,
+    "frame_index": 32069,
+    "image_path": "frames_holdout_v32/charlie_1_s22_t1069.png"
+  },
+  {
+    "sample_id": "charlie_1_s23_t1109",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1109.39,
+    "frame_index": 33282,
+    "image_path": "frames_holdout_v32/charlie_1_s23_t1109.png"
+  },
+  {
+    "sample_id": "charlie_1_s24_t1150",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1149.8,
+    "frame_index": 34494,
+    "image_path": "frames_holdout_v32/charlie_1_s24_t1150.png"
+  },
+  {
+    "sample_id": "charlie_1_s25_t1190",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1190.2,
+    "frame_index": 35706,
+    "image_path": "frames_holdout_v32/charlie_1_s25_t1190.png"
+  },
+  {
+    "sample_id": "charlie_1_s26_t1231",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1230.61,
+    "frame_index": 36918,
+    "image_path": "frames_holdout_v32/charlie_1_s26_t1231.png"
+  },
+  {
+    "sample_id": "charlie_1_s27_t1271",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1271.02,
+    "frame_index": 38131,
+    "image_path": "frames_holdout_v32/charlie_1_s27_t1271.png"
+  },
+  {
+    "sample_id": "charlie_1_s28_t1311",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1311.43,
+    "frame_index": 39343,
+    "image_path": "frames_holdout_v32/charlie_1_s28_t1311.png"
+  },
+  {
+    "sample_id": "charlie_1_s29_t1352",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1351.84,
+    "frame_index": 40555,
+    "image_path": "frames_holdout_v32/charlie_1_s29_t1352.png"
+  },
+  {
+    "sample_id": "charlie_1_s30_t1392",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1392.24,
+    "frame_index": 41767,
+    "image_path": "frames_holdout_v32/charlie_1_s30_t1392.png"
+  },
+  {
+    "sample_id": "charlie_1_s31_t1433",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1432.65,
+    "frame_index": 42980,
+    "image_path": "frames_holdout_v32/charlie_1_s31_t1433.png"
+  },
+  {
+    "sample_id": "charlie_1_s32_t1473",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1473.06,
+    "frame_index": 44192,
+    "image_path": "frames_holdout_v32/charlie_1_s32_t1473.png"
+  },
+  {
+    "sample_id": "charlie_1_s33_t1513",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1513.47,
+    "frame_index": 45404,
+    "image_path": "frames_holdout_v32/charlie_1_s33_t1513.png"
+  },
+  {
+    "sample_id": "charlie_1_s34_t1554",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1553.88,
+    "frame_index": 46616,
+    "image_path": "frames_holdout_v32/charlie_1_s34_t1554.png"
+  },
+  {
+    "sample_id": "charlie_1_s35_t1594",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1594.29,
+    "frame_index": 47829,
+    "image_path": "frames_holdout_v32/charlie_1_s35_t1594.png"
+  },
+  {
+    "sample_id": "charlie_1_s36_t1635",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1634.69,
+    "frame_index": 49041,
+    "image_path": "frames_holdout_v32/charlie_1_s36_t1635.png"
+  },
+  {
+    "sample_id": "charlie_1_s37_t1675",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1675.1,
+    "frame_index": 50253,
+    "image_path": "frames_holdout_v32/charlie_1_s37_t1675.png"
+  },
+  {
+    "sample_id": "charlie_1_s38_t1716",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1715.51,
+    "frame_index": 51465,
+    "image_path": "frames_holdout_v32/charlie_1_s38_t1716.png"
+  },
+  {
+    "sample_id": "charlie_1_s39_t1756",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1755.92,
+    "frame_index": 52678,
+    "image_path": "frames_holdout_v32/charlie_1_s39_t1756.png"
+  },
+  {
+    "sample_id": "charlie_1_s40_t1796",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1796.33,
+    "frame_index": 53890,
+    "image_path": "frames_holdout_v32/charlie_1_s40_t1796.png"
+  },
+  {
+    "sample_id": "charlie_1_s41_t1837",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1836.73,
+    "frame_index": 55102,
+    "image_path": "frames_holdout_v32/charlie_1_s41_t1837.png"
+  },
+  {
+    "sample_id": "charlie_1_s42_t1877",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1877.14,
+    "frame_index": 56314,
+    "image_path": "frames_holdout_v32/charlie_1_s42_t1877.png"
+  },
+  {
+    "sample_id": "charlie_1_s43_t1918",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1917.55,
+    "frame_index": 57527,
+    "image_path": "frames_holdout_v32/charlie_1_s43_t1918.png"
+  },
+  {
+    "sample_id": "charlie_1_s44_t1958",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1957.96,
+    "frame_index": 58739,
+    "image_path": "frames_holdout_v32/charlie_1_s44_t1958.png"
+  },
+  {
+    "sample_id": "charlie_1_s45_t1998",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 1998.37,
+    "frame_index": 59951,
+    "image_path": "frames_holdout_v32/charlie_1_s45_t1998.png"
+  },
+  {
+    "sample_id": "charlie_1_s46_t2039",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 2038.78,
+    "frame_index": 61163,
+    "image_path": "frames_holdout_v32/charlie_1_s46_t2039.png"
+  },
+  {
+    "sample_id": "charlie_1_s47_t2079",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 2079.18,
+    "frame_index": 62376,
+    "image_path": "frames_holdout_v32/charlie_1_s47_t2079.png"
+  },
+  {
+    "sample_id": "charlie_1_s48_t2120",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 2119.59,
+    "frame_index": 63588,
+    "image_path": "frames_holdout_v32/charlie_1_s48_t2120.png"
+  },
+  {
+    "sample_id": "charlie_1_s49_t2160",
+    "video_id": "charlie_1",
+    "bvid": "BV1qdyczfEot",
+    "author": "Charlie_Tsai",
+    "split": "test",
+    "timestamp_sec": 2160.0,
+    "frame_index": 64800,
+    "image_path": "frames_holdout_v32/charlie_1_s49_t2160.png"
+  }
+]

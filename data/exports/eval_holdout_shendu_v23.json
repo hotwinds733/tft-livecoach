@@ -1,0 +1,280 @@
+{
+  "split": "test",
+  "num_frames": 25,
+  "per_video_counts": {
+    "BV1heUCzUEUi": 25
+  },
+  "per_author_counts": {
+    "Miyuea": 25
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "wall_elapsed_sec": 7.53,
+    "throughput_fps": 3.32,
+    "latency_mean_ms": 291.6,
+    "latency_p50_ms": 264.61,
+    "latency_p95_ms": 495.74,
+    "latency_p99_ms": 544.72,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 1.8,
+      "stage_ms": 47.77,
+      "hp_ms": 98.66,
+      "gold_ms": 19.9,
+      "level_ms": 20.11,
+      "shop_ms": 81.82
+    },
+    "rss_memory_mean_mb": 212.3,
+    "rss_memory_peak_mb": 213.1,
+    "process_cpu_percent": 211.7
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 25,
+      "correct": 25,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 25,
+      "correct": 24,
+      "rejected": 1,
+      "wrong": 0,
+      "accuracy": 0.96,
+      "rejection_rate": 0.04,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 148.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s02_t0148.jpg",
+          "gt": 22,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:gold_hud_hidden"
+        }
+      ]
+    },
+    "level": {
+      "name": "level",
+      "total": 25,
+      "correct": 24,
+      "rejected": 1,
+      "wrong": 0,
+      "accuracy": 0.96,
+      "rejection_rate": 0.04,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 148.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s02_t0148.jpg",
+          "gt": 4,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:level_hud_hidden"
+        }
+      ]
+    },
+    "hp": {
+      "name": "hp",
+      "total": 25,
+      "correct": 13,
+      "rejected": 11,
+      "wrong": 1,
+      "accuracy": 0.52,
+      "rejection_rate": 0.44,
+      "error_rate": 0.04,
+      "precision_on_predicted": 0.9286,
+      "sample_failures": [
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 384.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s06_t0384.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "gold1_y1:..",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 443.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s07_t0443.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "gold0_y4:他哥 | gold0_y4:他哥",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 502.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s08_t0502.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "pinned_top:他用口 | pinned_top:他用口",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 561.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s09_t0561.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "gold1_y143:一 | pinned_top:绝 | pinned_top:e词",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 620.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s10_t0620.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "gold1_y145:一 | gold1_y145:1 | pinned_top:平他哥 | pinned_top:他哥 | pinned_top:Te!",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 679.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s11_t0679.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "gold0_y239:二 | gold0_y239:I | gold1_y148:1 | gold1_y148:A | pinned_top:平他哥 | pinned_top:他哥 | pinned_top:ea",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 738.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s12_t0738.jpg",
+          "gt": 54,
+          "pred": null,
+          "raw": "gold1_y242:e | gold1_y242:L | pinned_top:平他哥 | pinned_top:平他哥回 | pinned_top:Ten",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 915.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s15_t0915.jpg",
+          "gt": 40,
+          "pred": null,
+          "raw": "gold1_y293:e2 | gold1_y293:Ten | pinned_top:他哥 | pinned_top:他刑回 | pinned_top:Ten!",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 1092.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s18_t1092.jpg",
+          "gt": 40,
+          "pred": null,
+          "raw": "gold1_y228:Like | gold1_y228:Like | gold1_y228:LDke | pinned_top:爱鱼 | pinned_top:公鱼",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 1151.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s19_t1151.jpg",
+          "gt": 40,
+          "pred": null,
+          "raw": "pinned_top:小鲨鱼 | pinned_top:小盆鱼 | pinned_top:强始",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 1269.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s21_t1269.jpg",
+          "gt": 26,
+          "pred": null,
+          "raw": "pinned_top:口 | pinned_top:心 | pinned_top:!",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 1387.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s23_t1387.jpg",
+          "gt": 26,
+          "pred": 27,
+          "raw": "gold0_y268:1,27",
+          "reason": "misrecognized"
+        }
+      ]
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 125,
+      "correct": 124,
+      "rejected": 1,
+      "wrong": 0,
+      "accuracy": 0.992,
+      "rejection_rate": 0.008,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 1269.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s21_t1269.jpg",
+          "slot": 1,
+          "gt": "瑟提",
+          "pred": "UNKNOWN",
+          "ocr": "琴提",
+          "reason": "low_confidence_or_occluded"
+        }
+      ]
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 25,
+      "correct": 24,
+      "rejected": 1,
+      "wrong": 0,
+      "accuracy": 0.96,
+      "rejection_rate": 0.04,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1heUCzUEUi",
+          "author": "Miyuea",
+          "timestamp_sec": 1269.0,
+          "image_path": "frames/shendu_1/BV1heUCzUEUi_s21_t1269.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "瑟提",
+              "pred": "UNKNOWN",
+              "ocr": "琴提"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

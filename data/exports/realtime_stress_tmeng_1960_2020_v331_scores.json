@@ -1,0 +1,59 @@
+{
+  "refresh": {
+    "gt_count": 6,
+    "detected_matched": 6,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 266.2,
+    "delay_p95_ms": 376.0,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "buy": {
+    "gt_count": 6,
+    "detected_matched": 5,
+    "missed_count": 1,
+    "false_positive_count": 0,
+    "delay_p50_ms": 186.1,
+    "delay_p95_ms": 372.1,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 2000.5,
+        "details": "slot2:奎桑提"
+      }
+    ],
+    "fp_samples": []
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 273.1,
+    "delay_p95_ms": 273.1,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 0,
+    "detected_matched": 0,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": null,
+    "delay_p95_ms": null,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "recognizer_sha256": "b0b36abc437a692a6f517d6fcc6a92decfcbec47bdb0657e264a64c895e8c585",
+  "recognizer_version": "v3.3.1",
+  "enable_dirty_roi_cache": true
+}

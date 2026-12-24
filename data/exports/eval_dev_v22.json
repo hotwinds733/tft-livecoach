@@ -1,0 +1,261 @@
+{
+  "split": "dev",
+  "num_frames": 20,
+  "per_video_counts": {
+    "BV1kmmdzeEiQ": 20
+  },
+  "per_author_counts": {
+    "黑黑黑黑莲": 20
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "wall_elapsed_sec": 6.23,
+    "throughput_fps": 3.21,
+    "latency_mean_ms": 298.82,
+    "latency_p50_ms": 286.58,
+    "latency_p95_ms": 420.08,
+    "latency_p99_ms": 428.84,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 1.93,
+      "stage_ms": 23.92,
+      "hp_ms": 98.26,
+      "gold_ms": 24.32,
+      "level_ms": 23.03,
+      "shop_ms": 103.57
+    },
+    "rss_memory_mean_mb": 214.3,
+    "rss_memory_peak_mb": 215.5,
+    "process_cpu_percent": 208.1
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "level": {
+      "name": "level",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "hp": {
+      "name": "hp",
+      "total": 20,
+      "correct": 2,
+      "rejected": 17,
+      "wrong": 1,
+      "accuracy": 0.1,
+      "rejection_rate": 0.85,
+      "error_rate": 0.05,
+      "precision_on_predicted": 0.6667,
+      "sample_failures": [
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 76.6,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s01_t0076.jpg",
+          "gt": 95,
+          "pred": null,
+          "raw": "gold0_y174:(95. | gold0_y174:(95 | gold0_y174:<95. | pinned_top:大谷 | pinned_top:天",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 133.2,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s02_t0133.jpg",
+          "gt": 97,
+          "pred": null,
+          "raw": "gold0_y119:\"97. | gold0_y119:(97. | gold0_y119:\"97. | pinned_top:口 | pinned_top:1?",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 189.7,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s03_t0189.jpg",
+          "gt": 97,
+          "pred": null,
+          "raw": "gold0_y68:(7. | gold0_y68:“ | pinned_top:口 | pinned_top:9",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 246.3,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s04_t0246.jpg",
+          "gt": 97,
+          "pred": null,
+          "raw": "gold0_y14:(97. | gold0_y14:97. | gold0_y14:“ | gold1_y225:大谷 | gold1_y225:大谷 | gold1_y225:—",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 302.9,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s05_t0302.jpg",
+          "gt": 97,
+          "pred": null,
+          "raw": "gold0_y14:\"7. | gold0_y14:《.",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 359.4,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s06_t0359.jpg",
+          "gt": 103,
+          "pred": 10,
+          "raw": "gold0_y13:10",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 416.0,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s07_t0416.jpg",
+          "gt": 103,
+          "pred": null,
+          "raw": "gold0_y14:信 | gold0_y14:(10 | gold0_y14:“103",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 472.6,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s08_t0472.jpg",
+          "gt": 103,
+          "pred": null,
+          "raw": "gold0_y14:信 | gold0_y14:(10 | gold0_y14:\"103",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 529.2,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s09_t0529.jpg",
+          "gt": 92,
+          "pred": null,
+          "raw": "gold0_y12:(92. | gold0_y12:(92 | gold0_y12:\"2",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 585.8,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s10_t0585.jpg",
+          "gt": 87,
+          "pred": null,
+          "raw": "gold0_y14:87. | gold0_y14:(87 | gold0_y14:\"87.",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 698.9,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s12_t0698.jpg",
+          "gt": 76,
+          "pred": null,
+          "raw": "gold0_y14:\"76. | gold0_y14:76. | gold0_y14:<76.",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 755.5,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s13_t0755.jpg",
+          "gt": 66,
+          "pred": null,
+          "raw": "gold0_y14:\"66. | gold0_y14:66 | gold0_y14:\"6",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 812.0,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s14_t0812.jpg",
+          "gt": 53,
+          "pred": null,
+          "raw": "gold0_y68:<53. | gold0_y68:<53. | gold0_y68:“区 | pinned_top:神兵 | pinned_top:神[ | pinned_top:兵~",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 868.6,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s15_t0868.jpg",
+          "gt": 53,
+          "pred": null,
+          "raw": "gold0_y14:\"53. | gold0_y14:<53 | gold0_y14:“.",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 925.2,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s16_t0925.jpg",
+          "gt": 48,
+          "pred": null,
+          "raw": "gold0_y14:\"48. | gold0_y14:(48. | gold0_y14:\"48.",
+          "reason": "rejected:player_hp_pill_not_confident"
+        }
+      ]
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 100,
+      "correct": 100,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    }
+  }
+}

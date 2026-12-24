@@ -1,0 +1,502 @@
+[
+  {
+    "sample_id": "xingcha_1_s00_t0120",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 120.0,
+    "frame_index": 3600,
+    "image_path": "frames_holdout_v33/xingcha_1_s00_t0120.png"
+  },
+  {
+    "sample_id": "xingcha_1_s01_t0163",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 163.27,
+    "frame_index": 4898,
+    "image_path": "frames_holdout_v33/xingcha_1_s01_t0163.png"
+  },
+  {
+    "sample_id": "xingcha_1_s02_t0207",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 206.53,
+    "frame_index": 6196,
+    "image_path": "frames_holdout_v33/xingcha_1_s02_t0207.png"
+  },
+  {
+    "sample_id": "xingcha_1_s03_t0250",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 249.8,
+    "frame_index": 7494,
+    "image_path": "frames_holdout_v33/xingcha_1_s03_t0250.png"
+  },
+  {
+    "sample_id": "xingcha_1_s04_t0293",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 293.06,
+    "frame_index": 8792,
+    "image_path": "frames_holdout_v33/xingcha_1_s04_t0293.png"
+  },
+  {
+    "sample_id": "xingcha_1_s05_t0336",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 336.33,
+    "frame_index": 10090,
+    "image_path": "frames_holdout_v33/xingcha_1_s05_t0336.png"
+  },
+  {
+    "sample_id": "xingcha_1_s06_t0380",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 379.59,
+    "frame_index": 11388,
+    "image_path": "frames_holdout_v33/xingcha_1_s06_t0380.png"
+  },
+  {
+    "sample_id": "xingcha_1_s07_t0423",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 422.86,
+    "frame_index": 12686,
+    "image_path": "frames_holdout_v33/xingcha_1_s07_t0423.png"
+  },
+  {
+    "sample_id": "xingcha_1_s08_t0466",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 466.12,
+    "frame_index": 13984,
+    "image_path": "frames_holdout_v33/xingcha_1_s08_t0466.png"
+  },
+  {
+    "sample_id": "xingcha_1_s09_t0509",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 509.39,
+    "frame_index": 15282,
+    "image_path": "frames_holdout_v33/xingcha_1_s09_t0509.png"
+  },
+  {
+    "sample_id": "xingcha_1_s10_t0553",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 552.65,
+    "frame_index": 16580,
+    "image_path": "frames_holdout_v33/xingcha_1_s10_t0553.png"
+  },
+  {
+    "sample_id": "xingcha_1_s11_t0596",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 595.92,
+    "frame_index": 17878,
+    "image_path": "frames_holdout_v33/xingcha_1_s11_t0596.png"
+  },
+  {
+    "sample_id": "xingcha_1_s12_t0639",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 639.18,
+    "frame_index": 19176,
+    "image_path": "frames_holdout_v33/xingcha_1_s12_t0639.png"
+  },
+  {
+    "sample_id": "xingcha_1_s13_t0682",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 682.45,
+    "frame_index": 20473,
+    "image_path": "frames_holdout_v33/xingcha_1_s13_t0682.png"
+  },
+  {
+    "sample_id": "xingcha_1_s14_t0726",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 725.71,
+    "frame_index": 21771,
+    "image_path": "frames_holdout_v33/xingcha_1_s14_t0726.png"
+  },
+  {
+    "sample_id": "xingcha_1_s15_t0769",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 768.98,
+    "frame_index": 23069,
+    "image_path": "frames_holdout_v33/xingcha_1_s15_t0769.png"
+  },
+  {
+    "sample_id": "xingcha_1_s16_t0812",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 812.24,
+    "frame_index": 24367,
+    "image_path": "frames_holdout_v33/xingcha_1_s16_t0812.png"
+  },
+  {
+    "sample_id": "xingcha_1_s17_t0856",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 855.51,
+    "frame_index": 25665,
+    "image_path": "frames_holdout_v33/xingcha_1_s17_t0856.png"
+  },
+  {
+    "sample_id": "xingcha_1_s18_t0899",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 898.78,
+    "frame_index": 26963,
+    "image_path": "frames_holdout_v33/xingcha_1_s18_t0899.png"
+  },
+  {
+    "sample_id": "xingcha_1_s19_t0942",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 942.04,
+    "frame_index": 28261,
+    "image_path": "frames_holdout_v33/xingcha_1_s19_t0942.png"
+  },
+  {
+    "sample_id": "xingcha_1_s20_t0985",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 985.31,
+    "frame_index": 29559,
+    "image_path": "frames_holdout_v33/xingcha_1_s20_t0985.png"
+  },
+  {
+    "sample_id": "xingcha_1_s21_t1029",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1028.57,
+    "frame_index": 30857,
+    "image_path": "frames_holdout_v33/xingcha_1_s21_t1029.png"
+  },
+  {
+    "sample_id": "xingcha_1_s22_t1072",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1071.84,
+    "frame_index": 32155,
+    "image_path": "frames_holdout_v33/xingcha_1_s22_t1072.png"
+  },
+  {
+    "sample_id": "xingcha_1_s23_t1115",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1115.1,
+    "frame_index": 33453,
+    "image_path": "frames_holdout_v33/xingcha_1_s23_t1115.png"
+  },
+  {
+    "sample_id": "xingcha_1_s24_t1158",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1158.37,
+    "frame_index": 34751,
+    "image_path": "frames_holdout_v33/xingcha_1_s24_t1158.png"
+  },
+  {
+    "sample_id": "xingcha_1_s25_t1202",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1201.63,
+    "frame_index": 36049,
+    "image_path": "frames_holdout_v33/xingcha_1_s25_t1202.png"
+  },
+  {
+    "sample_id": "xingcha_1_s26_t1245",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1244.9,
+    "frame_index": 37347,
+    "image_path": "frames_holdout_v33/xingcha_1_s26_t1245.png"
+  },
+  {
+    "sample_id": "xingcha_1_s27_t1288",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1288.16,
+    "frame_index": 38645,
+    "image_path": "frames_holdout_v33/xingcha_1_s27_t1288.png"
+  },
+  {
+    "sample_id": "xingcha_1_s28_t1331",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1331.43,
+    "frame_index": 39943,
+    "image_path": "frames_holdout_v33/xingcha_1_s28_t1331.png"
+  },
+  {
+    "sample_id": "xingcha_1_s29_t1375",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1374.69,
+    "frame_index": 41241,
+    "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png"
+  },
+  {
+    "sample_id": "xingcha_1_s30_t1418",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1417.96,
+    "frame_index": 42539,
+    "image_path": "frames_holdout_v33/xingcha_1_s30_t1418.png"
+  },
+  {
+    "sample_id": "xingcha_1_s31_t1461",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1461.22,
+    "frame_index": 43837,
+    "image_path": "frames_holdout_v33/xingcha_1_s31_t1461.png"
+  },
+  {
+    "sample_id": "xingcha_1_s32_t1504",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1504.49,
+    "frame_index": 45135,
+    "image_path": "frames_holdout_v33/xingcha_1_s32_t1504.png"
+  },
+  {
+    "sample_id": "xingcha_1_s33_t1548",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1547.76,
+    "frame_index": 46433,
+    "image_path": "frames_holdout_v33/xingcha_1_s33_t1548.png"
+  },
+  {
+    "sample_id": "xingcha_1_s34_t1591",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1591.02,
+    "frame_index": 47731,
+    "image_path": "frames_holdout_v33/xingcha_1_s34_t1591.png"
+  },
+  {
+    "sample_id": "xingcha_1_s35_t1634",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1634.29,
+    "frame_index": 49029,
+    "image_path": "frames_holdout_v33/xingcha_1_s35_t1634.png"
+  },
+  {
+    "sample_id": "xingcha_1_s36_t1678",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1677.55,
+    "frame_index": 50327,
+    "image_path": "frames_holdout_v33/xingcha_1_s36_t1678.png"
+  },
+  {
+    "sample_id": "xingcha_1_s37_t1721",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1720.82,
+    "frame_index": 51624,
+    "image_path": "frames_holdout_v33/xingcha_1_s37_t1721.png"
+  },
+  {
+    "sample_id": "xingcha_1_s38_t1764",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1764.08,
+    "frame_index": 52922,
+    "image_path": "frames_holdout_v33/xingcha_1_s38_t1764.png"
+  },
+  {
+    "sample_id": "xingcha_1_s39_t1807",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1807.35,
+    "frame_index": 54220,
+    "image_path": "frames_holdout_v33/xingcha_1_s39_t1807.png"
+  },
+  {
+    "sample_id": "xingcha_1_s40_t1851",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1850.61,
+    "frame_index": 55518,
+    "image_path": "frames_holdout_v33/xingcha_1_s40_t1851.png"
+  },
+  {
+    "sample_id": "xingcha_1_s41_t1894",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1893.88,
+    "frame_index": 56816,
+    "image_path": "frames_holdout_v33/xingcha_1_s41_t1894.png"
+  },
+  {
+    "sample_id": "xingcha_1_s42_t1937",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1937.14,
+    "frame_index": 58114,
+    "image_path": "frames_holdout_v33/xingcha_1_s42_t1937.png"
+  },
+  {
+    "sample_id": "xingcha_1_s43_t1980",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 1980.41,
+    "frame_index": 59412,
+    "image_path": "frames_holdout_v33/xingcha_1_s43_t1980.png"
+  },
+  {
+    "sample_id": "xingcha_1_s44_t2024",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 2023.67,
+    "frame_index": 60710,
+    "image_path": "frames_holdout_v33/xingcha_1_s44_t2024.png"
+  },
+  {
+    "sample_id": "xingcha_1_s45_t2067",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 2066.94,
+    "frame_index": 62008,
+    "image_path": "frames_holdout_v33/xingcha_1_s45_t2067.png"
+  },
+  {
+    "sample_id": "xingcha_1_s46_t2110",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 2110.2,
+    "frame_index": 63306,
+    "image_path": "frames_holdout_v33/xingcha_1_s46_t2110.png"
+  },
+  {
+    "sample_id": "xingcha_1_s47_t2153",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 2153.47,
+    "frame_index": 64604,
+    "image_path": "frames_holdout_v33/xingcha_1_s47_t2153.png"
+  },
+  {
+    "sample_id": "xingcha_1_s48_t2197",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 2196.73,
+    "frame_index": 65902,
+    "image_path": "frames_holdout_v33/xingcha_1_s48_t2197.png"
+  },
+  {
+    "sample_id": "xingcha_1_s49_t2240",
+    "video_id": "xingcha_1",
+    "bvid": "BV1G1k9z8Epx",
+    "author": "xingcha",
+    "split": "test",
+    "timestamp_sec": 2240.0,
+    "frame_index": 67200,
+    "image_path": "frames_holdout_v33/xingcha_1_s49_t2240.png"
+  }
+]

@@ -1,0 +1,1472 @@
+[
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 600,
+    "timestamp_sec": 20.0,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s00_t0020.jpg",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 2298,
+    "timestamp_sec": 76.6,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s01_t0076.jpg",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 12,
+      "level": 4,
+      "hp": 95,
+      "shop": [
+        "EMPTY",
+        "贝蕾亚",
+        "艾克",
+        "凯隐",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 3996,
+    "timestamp_sec": 133.2,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s02_t0133.jpg",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 31,
+      "level": 4,
+      "hp": 97,
+      "shop": [
+        "瑟提",
+        "塔里克",
+        "璐璐",
+        "凯南",
+        "崔丝塔娜"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 5691,
+    "timestamp_sec": 189.7,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s03_t0189.jpg",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 55,
+      "level": 5,
+      "hp": 97,
+      "shop": [
+        "卢锡安",
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "EMPTY",
+        "辛德拉"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 7389,
+    "timestamp_sec": 246.3,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s04_t0246.jpg",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 61,
+      "level": 5,
+      "hp": 97,
+      "shop": [
+        "格雷福斯",
+        "佛耶戈",
+        "EMPTY",
+        "韦鲁斯",
+        "奥拉夫"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 9087,
+    "timestamp_sec": 302.9,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s05_t0302.jpg",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 30,
+      "level": 6,
+      "hp": 97,
+      "shop": [
+        "卢锡安",
+        "布隆",
+        "莉莉娅",
+        "拉克丝",
+        "纳尔"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 10782,
+    "timestamp_sec": 359.4,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s06_t0359.jpg",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 20,
+      "level": 6,
+      "hp": 103,
+      "shop": [
+        "安妮",
+        "拉克丝",
+        "霞",
+        "瑟提",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 12480,
+    "timestamp_sec": 416.0,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s07_t0416.jpg",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 57,
+      "level": 6,
+      "hp": 103,
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "艾克",
+        "奥拉夫",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 14178,
+    "timestamp_sec": 472.6,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s08_t0472.jpg",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 56,
+      "level": 6,
+      "hp": 103,
+      "shop": [
+        "卡尔萨斯",
+        "伊莉丝",
+        "塔里克",
+        "纳尔",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 15876,
+    "timestamp_sec": 529.2,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s09_t0529.jpg",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 60,
+      "level": 6,
+      "hp": 92,
+      "shop": [
+        "俄洛伊",
+        "佛耶戈",
+        "卡尔萨斯",
+        "卡蜜尔",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 17574,
+    "timestamp_sec": 585.8,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s10_t0585.jpg",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 69,
+      "level": 6,
+      "hp": 87,
+      "shop": [
+        "伊泽瑞尔",
+        "悠米",
+        "阿木木",
+        "卡莎",
+        "芸阿娜"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 19269,
+    "timestamp_sec": 642.3,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s11_t0642.jpg",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 22,
+      "level": 7,
+      "hp": 87,
+      "shop": [
+        "伊泽瑞尔",
+        "卡特琳娜",
+        "赛娜",
+        "德莱文",
+        "拉克丝"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 20967,
+    "timestamp_sec": 698.9,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s12_t0698.jpg",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 32,
+      "level": 7,
+      "hp": 76,
+      "shop": [
+        "EMPTY",
+        "巴德",
+        "加里奥",
+        "凯隐",
+        "赛娜"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 22665,
+    "timestamp_sec": 755.5,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s13_t0755.jpg",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 66,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 24360,
+    "timestamp_sec": 812.0,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s14_t0812.jpg",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 40,
+      "level": 8,
+      "hp": 53,
+      "shop": [
+        "贾克斯",
+        "贝蕾亚",
+        "安妮",
+        "韦鲁斯",
+        "阿利斯塔"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 26058,
+    "timestamp_sec": 868.6,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s15_t0868.jpg",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 51,
+      "level": 8,
+      "hp": 53,
+      "shop": [
+        "俄洛伊",
+        "阿木木",
+        "贾克斯",
+        "内瑟斯",
+        "安妮"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 27756,
+    "timestamp_sec": 925.2,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s16_t0925.jpg",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 21,
+      "level": 9,
+      "hp": 48,
+      "shop": [
+        "希瓦娜",
+        "烬",
+        "格雷福斯",
+        "卢锡安",
+        "格雷福斯"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 29454,
+    "timestamp_sec": 981.8,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s17_t0981.jpg",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 4,
+      "level": 9,
+      "hp": 33,
+      "shop": [
+        "佛耶戈",
+        "雷克顿",
+        "古拉加斯",
+        "EMPTY",
+        "芮尔"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 31152,
+    "timestamp_sec": 1038.4,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s18_t1038.jpg",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 4,
+      "level": 9,
+      "hp": 33,
+      "shop": [
+        "奇亚娜",
+        "EMPTY",
+        "阿萝拉",
+        "永恩",
+        "蒙多医生"
+      ]
+    }
+  },
+  {
+    "split": "dev",
+    "video_id": "BV1kmmdzeEiQ",
+    "author": "黑黑黑黑莲",
+    "frame_index": 32847,
+    "timestamp_sec": 1094.9,
+    "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s19_t1094.jpg",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 7,
+      "level": 9,
+      "hp": 33,
+      "shop": [
+        "金克丝",
+        "EMPTY",
+        "赛娜",
+        "卢锡安",
+        "金克丝"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 1200,
+    "timestamp_sec": 40.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s00_t0040.jpg",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 6,
+      "level": 3,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "佐伊",
+        "内瑟斯",
+        "奥拉夫",
+        "奥拉夫"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 3540,
+    "timestamp_sec": 118.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s01_t0118.jpg",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 12,
+      "level": 3,
+      "hp": 96,
+      "shop": [
+        "卡尔萨斯",
+        "卡特琳娜",
+        "卢锡安",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 5910,
+    "timestamp_sec": 197.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s02_t0197.jpg",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 20,
+      "level": 4,
+      "hp": 90,
+      "shop": [
+        "卡蜜尔",
+        "凯隐",
+        "内瑟斯",
+        "塔里克",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 8280,
+    "timestamp_sec": 276.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s03_t0276.jpg",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 28,
+      "level": 4,
+      "hp": 86,
+      "shop": [
+        "卡特琳娜",
+        "芸阿娜",
+        "莎弥拉",
+        "纳尔",
+        "斯维因"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 10650,
+    "timestamp_sec": 355.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s04_t0355.jpg",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 37,
+      "level": 4,
+      "hp": 82,
+      "shop": [
+        "卡特琳娜",
+        "莎弥拉",
+        "EMPTY",
+        "EMPTY",
+        "卡特琳娜"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 13020,
+    "timestamp_sec": 434.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s05_t0434.jpg",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 53,
+      "level": 5,
+      "hp": 75,
+      "shop": [
+        "卡特琳娜",
+        "卡莎",
+        "凯隐",
+        "EMPTY",
+        "布隆"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 15390,
+    "timestamp_sec": 513.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 14,
+      "level": 6,
+      "hp": 64,
+      "shop": [
+        "塔里克",
+        "瑟提",
+        "EMPTY",
+        "赛娜",
+        "玛尔扎哈"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 17760,
+    "timestamp_sec": 592.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s07_t0592.jpg",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 11,
+      "level": 6,
+      "hp": 64,
+      "shop": [
+        "EMPTY",
+        "约里克",
+        "烈娜塔·戈拉斯克",
+        "莎弥拉",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 20130,
+    "timestamp_sec": 671.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s08_t0671.jpg",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 21,
+      "level": 6,
+      "hp": 64,
+      "shop": [
+        "佐伊",
+        "内瑟斯",
+        "卡特琳娜",
+        "烬",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 22500,
+    "timestamp_sec": 750.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s09_t0750.jpg",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 30,
+      "level": 6,
+      "hp": 64,
+      "shop": [
+        "俄洛伊",
+        "阿木木",
+        "卡蜜尔",
+        "佐伊",
+        "卢锡安"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 24870,
+    "timestamp_sec": 829.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s10_t0829.jpg",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 50,
+      "level": 6,
+      "hp": 52,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 27240,
+    "timestamp_sec": 908.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": "UNKNOWN",
+      "level": 6,
+      "hp": 52,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 29610,
+    "timestamp_sec": 987.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s12_t0987.jpg",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 59,
+      "level": 6,
+      "hp": 52,
+      "shop": [
+        "卡特琳娜",
+        "韦鲁斯",
+        "俄洛伊",
+        "辛德拉",
+        "伊芙琳"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 31980,
+    "timestamp_sec": 1066.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s13_t1066.jpg",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 41,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 34350,
+    "timestamp_sec": 1145.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s14_t1145.jpg",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 5,
+      "level": 7,
+      "hp": 41,
+      "shop": [
+        "贾克斯",
+        "辛德拉",
+        "佛耶戈",
+        "阿木木",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 36720,
+    "timestamp_sec": 1224.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s15_t1224.jpg",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 12,
+      "level": 7,
+      "hp": 41,
+      "shop": [
+        "佐伊",
+        "永恩",
+        "妮蔻",
+        "拉克丝",
+        "亚索"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 39090,
+    "timestamp_sec": 1303.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s16_t1303.jpg",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 34,
+      "level": 7,
+      "hp": 41,
+      "shop": [
+        "斯维因",
+        "莉莉娅",
+        "阿木木",
+        "艾克",
+        "贝蕾亚"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 41460,
+    "timestamp_sec": 1382.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s17_t1382.jpg",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 10,
+      "level": 7,
+      "hp": 41,
+      "shop": [
+        "卡尔萨斯",
+        "布隆",
+        "拉克丝",
+        "EMPTY",
+        "蔚"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 43800,
+    "timestamp_sec": 1460.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s18_t1460.jpg",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 41,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 46170,
+    "timestamp_sec": 1539.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s19_t1539.jpg",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": "UNKNOWN",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 48540,
+    "timestamp_sec": 1618.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s20_t1618.jpg",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 38,
+      "level": 8,
+      "hp": 41,
+      "shop": [
+        "佛耶戈",
+        "凯南",
+        "雷克顿",
+        "奈德丽",
+        "赛娜"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 50910,
+    "timestamp_sec": 1697.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s21_t1697.jpg",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 49,
+      "level": 8,
+      "hp": 41,
+      "shop": [
+        "加里奥",
+        "蕾欧娜",
+        "EMPTY",
+        "洛克",
+        "雷克顿"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 53280,
+    "timestamp_sec": 1776.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 1,
+      "level": 9,
+      "hp": 25,
+      "shop": [
+        "内瑟斯",
+        "芮尔",
+        "洛克",
+        "阿木木",
+        "玛尔扎哈"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 55650,
+    "timestamp_sec": 1855.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s23_t1855.jpg",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 25,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV13QmozDEdh",
+    "author": "图慎超了",
+    "frame_index": 58020,
+    "timestamp_sec": 1934.0,
+    "image_path": "frames/shenchao_1/BV13QmozDEdh_s24_t1934.jpg",
+    "ground_truth": {
+      "stage": "6-6",
+      "gold": 1,
+      "level": 9,
+      "hp": 6,
+      "shop": [
+        "梅尔",
+        "悠米",
+        "泽丽",
+        "贝蕾亚",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 1200,
+    "timestamp_sec": 40.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s00_t0040.jpg",
+    "ground_truth": {
+      "stage": "1-4",
+      "gold": 10,
+      "level": 3,
+      "hp": 100,
+      "shop": [
+        "伊莉丝",
+        "EMPTY",
+        "EMPTY",
+        "EMPTY",
+        "芸阿娜"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 3660,
+    "timestamp_sec": 122.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s01_t0122.jpg",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 2,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "卡特琳娜",
+        "伊泽瑞尔",
+        "EMPTY",
+        "EMPTY",
+        "吉格斯"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 6120,
+    "timestamp_sec": 204.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 0,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "贾克斯",
+        "卡特琳娜",
+        "凯南",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 8610,
+    "timestamp_sec": 287.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s03_t0287.jpg",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 5,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "拉克丝",
+        "佐伊",
+        "玛尔扎哈"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 11070,
+    "timestamp_sec": 369.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s04_t0369.jpg",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 16,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "佐伊",
+        "塔里克",
+        "崔丝塔娜",
+        "崔丝塔娜"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 13530,
+    "timestamp_sec": 451.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s05_t0451.jpg",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 14,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "古拉加斯",
+        "EMPTY",
+        "卢锡安",
+        "凯南",
+        "璐璐"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 16020,
+    "timestamp_sec": 534.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s06_t0534.jpg",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 40,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "韦鲁斯",
+        "奇亚娜",
+        "可酷伯",
+        "吉格斯",
+        "拉克丝"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 18480,
+    "timestamp_sec": 616.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s07_t0616.jpg",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 20940,
+    "timestamp_sec": 698.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s08_t0698.jpg",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 40,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "贾克斯",
+        "奎桑提",
+        "阿狸",
+        "EMPTY",
+        "永恩"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 23430,
+    "timestamp_sec": 781.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s09_t0781.jpg",
+    "ground_truth": {
+      "stage": "3-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 25890,
+    "timestamp_sec": 863.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s10_t0863.jpg",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 20,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "佛耶戈",
+        "塔里克",
+        "烬",
+        "辛德拉",
+        "贝蕾亚"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 28350,
+    "timestamp_sec": 945.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s11_t0945.jpg",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 31,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "洛克",
+        "阿狸",
+        "辛德拉",
+        "奎桑提",
+        "佛耶戈"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 30840,
+    "timestamp_sec": 1028.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s12_t1028.jpg",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 33300,
+    "timestamp_sec": 1110.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s13_t1110.jpg",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 65,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "奎桑提",
+        "努努和威朗普",
+        "辛德拉",
+        "卢锡安",
+        "斯维因"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 35760,
+    "timestamp_sec": 1192.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s14_t1192.jpg",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 34,
+      "level": 9,
+      "hp": 88,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 38250,
+    "timestamp_sec": 1275.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s15_t1275.jpg",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 74,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 40710,
+    "timestamp_sec": 1357.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s16_t1357.jpg",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 60,
+      "level": 9,
+      "hp": 61,
+      "shop": [
+        "奇亚娜",
+        "蔚",
+        "EMPTY",
+        "佛耶戈",
+        "奇亚娜"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 43170,
+    "timestamp_sec": 1439.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s17_t1439.jpg",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 11,
+      "level": 10,
+      "hp": 47,
+      "shop": [
+        "卡蜜尔",
+        "永恩",
+        "梅尔",
+        "拉克丝",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 45660,
+    "timestamp_sec": 1522.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s18_t1522.jpg",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 3,
+      "level": 10,
+      "hp": 47,
+      "shop": [
+        "霞",
+        "EMPTY",
+        "永恩",
+        "EMPTY",
+        "蕾欧娜"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 48120,
+    "timestamp_sec": 1604.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s19_t1604.jpg",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 10,
+      "level": 10,
+      "hp": 47,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "洛克",
+        "辛德拉",
+        "卡蜜尔"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 50580,
+    "timestamp_sec": 1686.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s20_t1686.jpg",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 47,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 53070,
+    "timestamp_sec": 1769.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s21_t1769.jpg",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 6,
+      "level": 10,
+      "hp": 47,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 55530,
+    "timestamp_sec": 1851.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s22_t1851.jpg",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 11,
+      "level": 10,
+      "hp": 47,
+      "shop": [
+        "阿狸",
+        "格雷福斯",
+        "霞",
+        "佐伊",
+        "烬"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 58020,
+    "timestamp_sec": 1934.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s23_t1934.jpg",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 5,
+      "level": 10,
+      "hp": 47,
+      "shop": [
+        "德莱文",
+        "阿狸",
+        "约里克",
+        "洛",
+        "阿萝拉"
+      ]
+    }
+  },
+  {
+    "split": "test",
+    "video_id": "BV1snmRzPENb",
+    "author": "云顶小广z",
+    "frame_index": 60480,
+    "timestamp_sec": 2016.0,
+    "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s24_t2016.jpg",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 118,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "古拉加斯",
+        "约里克",
+        "阿萝拉",
+        "悠米",
+        "EMPTY"
+      ]
+    }
+  }
+]

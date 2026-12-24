@@ -1,0 +1,502 @@
+[
+  {
+    "sample_id": "fanta_1_s00_t0120",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 120.0,
+    "frame_index": 3600,
+    "image_path": "frames_holdout_v33/fanta_1_s00_t0120.png"
+  },
+  {
+    "sample_id": "fanta_1_s01_t0161",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 160.82,
+    "frame_index": 4824,
+    "image_path": "frames_holdout_v33/fanta_1_s01_t0161.png"
+  },
+  {
+    "sample_id": "fanta_1_s02_t0202",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 201.63,
+    "frame_index": 6049,
+    "image_path": "frames_holdout_v33/fanta_1_s02_t0202.png"
+  },
+  {
+    "sample_id": "fanta_1_s03_t0242",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 242.45,
+    "frame_index": 7273,
+    "image_path": "frames_holdout_v33/fanta_1_s03_t0242.png"
+  },
+  {
+    "sample_id": "fanta_1_s04_t0283",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 283.27,
+    "frame_index": 8498,
+    "image_path": "frames_holdout_v33/fanta_1_s04_t0283.png"
+  },
+  {
+    "sample_id": "fanta_1_s05_t0324",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 324.08,
+    "frame_index": 9722,
+    "image_path": "frames_holdout_v33/fanta_1_s05_t0324.png"
+  },
+  {
+    "sample_id": "fanta_1_s06_t0365",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 364.9,
+    "frame_index": 10947,
+    "image_path": "frames_holdout_v33/fanta_1_s06_t0365.png"
+  },
+  {
+    "sample_id": "fanta_1_s07_t0406",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 405.71,
+    "frame_index": 12171,
+    "image_path": "frames_holdout_v33/fanta_1_s07_t0406.png"
+  },
+  {
+    "sample_id": "fanta_1_s08_t0447",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 446.53,
+    "frame_index": 13396,
+    "image_path": "frames_holdout_v33/fanta_1_s08_t0447.png"
+  },
+  {
+    "sample_id": "fanta_1_s09_t0487",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 487.35,
+    "frame_index": 14620,
+    "image_path": "frames_holdout_v33/fanta_1_s09_t0487.png"
+  },
+  {
+    "sample_id": "fanta_1_s10_t0528",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 528.16,
+    "frame_index": 15845,
+    "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png"
+  },
+  {
+    "sample_id": "fanta_1_s11_t0569",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 568.98,
+    "frame_index": 17069,
+    "image_path": "frames_holdout_v33/fanta_1_s11_t0569.png"
+  },
+  {
+    "sample_id": "fanta_1_s12_t0610",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 609.8,
+    "frame_index": 18294,
+    "image_path": "frames_holdout_v33/fanta_1_s12_t0610.png"
+  },
+  {
+    "sample_id": "fanta_1_s13_t0651",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 650.61,
+    "frame_index": 19518,
+    "image_path": "frames_holdout_v33/fanta_1_s13_t0651.png"
+  },
+  {
+    "sample_id": "fanta_1_s14_t0691",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 691.43,
+    "frame_index": 20743,
+    "image_path": "frames_holdout_v33/fanta_1_s14_t0691.png"
+  },
+  {
+    "sample_id": "fanta_1_s15_t0732",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 732.24,
+    "frame_index": 21967,
+    "image_path": "frames_holdout_v33/fanta_1_s15_t0732.png"
+  },
+  {
+    "sample_id": "fanta_1_s16_t0773",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 773.06,
+    "frame_index": 23192,
+    "image_path": "frames_holdout_v33/fanta_1_s16_t0773.png"
+  },
+  {
+    "sample_id": "fanta_1_s17_t0814",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 813.88,
+    "frame_index": 24416,
+    "image_path": "frames_holdout_v33/fanta_1_s17_t0814.png"
+  },
+  {
+    "sample_id": "fanta_1_s18_t0855",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 854.69,
+    "frame_index": 25641,
+    "image_path": "frames_holdout_v33/fanta_1_s18_t0855.png"
+  },
+  {
+    "sample_id": "fanta_1_s19_t0896",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 895.51,
+    "frame_index": 26865,
+    "image_path": "frames_holdout_v33/fanta_1_s19_t0896.png"
+  },
+  {
+    "sample_id": "fanta_1_s20_t0936",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 936.33,
+    "frame_index": 28090,
+    "image_path": "frames_holdout_v33/fanta_1_s20_t0936.png"
+  },
+  {
+    "sample_id": "fanta_1_s21_t0977",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 977.14,
+    "frame_index": 29314,
+    "image_path": "frames_holdout_v33/fanta_1_s21_t0977.png"
+  },
+  {
+    "sample_id": "fanta_1_s22_t1018",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1017.96,
+    "frame_index": 30539,
+    "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png"
+  },
+  {
+    "sample_id": "fanta_1_s23_t1059",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1058.78,
+    "frame_index": 31763,
+    "image_path": "frames_holdout_v33/fanta_1_s23_t1059.png"
+  },
+  {
+    "sample_id": "fanta_1_s24_t1100",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1099.59,
+    "frame_index": 32988,
+    "image_path": "frames_holdout_v33/fanta_1_s24_t1100.png"
+  },
+  {
+    "sample_id": "fanta_1_s25_t1140",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1140.41,
+    "frame_index": 34212,
+    "image_path": "frames_holdout_v33/fanta_1_s25_t1140.png"
+  },
+  {
+    "sample_id": "fanta_1_s26_t1181",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1181.22,
+    "frame_index": 35437,
+    "image_path": "frames_holdout_v33/fanta_1_s26_t1181.png"
+  },
+  {
+    "sample_id": "fanta_1_s27_t1222",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1222.04,
+    "frame_index": 36661,
+    "image_path": "frames_holdout_v33/fanta_1_s27_t1222.png"
+  },
+  {
+    "sample_id": "fanta_1_s28_t1263",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1262.86,
+    "frame_index": 37886,
+    "image_path": "frames_holdout_v33/fanta_1_s28_t1263.png"
+  },
+  {
+    "sample_id": "fanta_1_s29_t1304",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1303.67,
+    "frame_index": 39110,
+    "image_path": "frames_holdout_v33/fanta_1_s29_t1304.png"
+  },
+  {
+    "sample_id": "fanta_1_s30_t1344",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1344.49,
+    "frame_index": 40335,
+    "image_path": "frames_holdout_v33/fanta_1_s30_t1344.png"
+  },
+  {
+    "sample_id": "fanta_1_s31_t1385",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1385.31,
+    "frame_index": 41559,
+    "image_path": "frames_holdout_v33/fanta_1_s31_t1385.png"
+  },
+  {
+    "sample_id": "fanta_1_s32_t1426",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1426.12,
+    "frame_index": 42784,
+    "image_path": "frames_holdout_v33/fanta_1_s32_t1426.png"
+  },
+  {
+    "sample_id": "fanta_1_s33_t1467",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1466.94,
+    "frame_index": 44008,
+    "image_path": "frames_holdout_v33/fanta_1_s33_t1467.png"
+  },
+  {
+    "sample_id": "fanta_1_s34_t1508",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1507.76,
+    "frame_index": 45233,
+    "image_path": "frames_holdout_v33/fanta_1_s34_t1508.png"
+  },
+  {
+    "sample_id": "fanta_1_s35_t1549",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1548.57,
+    "frame_index": 46457,
+    "image_path": "frames_holdout_v33/fanta_1_s35_t1549.png"
+  },
+  {
+    "sample_id": "fanta_1_s36_t1589",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1589.39,
+    "frame_index": 47682,
+    "image_path": "frames_holdout_v33/fanta_1_s36_t1589.png"
+  },
+  {
+    "sample_id": "fanta_1_s37_t1630",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1630.2,
+    "frame_index": 48906,
+    "image_path": "frames_holdout_v33/fanta_1_s37_t1630.png"
+  },
+  {
+    "sample_id": "fanta_1_s38_t1671",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1671.02,
+    "frame_index": 50131,
+    "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png"
+  },
+  {
+    "sample_id": "fanta_1_s39_t1712",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1711.84,
+    "frame_index": 51355,
+    "image_path": "frames_holdout_v33/fanta_1_s39_t1712.png"
+  },
+  {
+    "sample_id": "fanta_1_s40_t1753",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1752.65,
+    "frame_index": 52580,
+    "image_path": "frames_holdout_v33/fanta_1_s40_t1753.png"
+  },
+  {
+    "sample_id": "fanta_1_s41_t1793",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1793.47,
+    "frame_index": 53804,
+    "image_path": "frames_holdout_v33/fanta_1_s41_t1793.png"
+  },
+  {
+    "sample_id": "fanta_1_s42_t1834",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1834.29,
+    "frame_index": 55029,
+    "image_path": "frames_holdout_v33/fanta_1_s42_t1834.png"
+  },
+  {
+    "sample_id": "fanta_1_s43_t1875",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1875.1,
+    "frame_index": 56253,
+    "image_path": "frames_holdout_v33/fanta_1_s43_t1875.png"
+  },
+  {
+    "sample_id": "fanta_1_s44_t1916",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1915.92,
+    "frame_index": 57478,
+    "image_path": "frames_holdout_v33/fanta_1_s44_t1916.png"
+  },
+  {
+    "sample_id": "fanta_1_s45_t1957",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1956.73,
+    "frame_index": 58702,
+    "image_path": "frames_holdout_v33/fanta_1_s45_t1957.png"
+  },
+  {
+    "sample_id": "fanta_1_s46_t1998",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 1997.55,
+    "frame_index": 59927,
+    "image_path": "frames_holdout_v33/fanta_1_s46_t1998.png"
+  },
+  {
+    "sample_id": "fanta_1_s47_t2038",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 2038.37,
+    "frame_index": 61151,
+    "image_path": "frames_holdout_v33/fanta_1_s47_t2038.png"
+  },
+  {
+    "sample_id": "fanta_1_s48_t2079",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 2079.18,
+    "frame_index": 62376,
+    "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png"
+  },
+  {
+    "sample_id": "fanta_1_s49_t2120",
+    "video_id": "fanta_1",
+    "bvid": "BV1NBSpzJE2n",
+    "author": "饭塔Fanta",
+    "split": "test",
+    "timestamp_sec": 2120.0,
+    "frame_index": 63600,
+    "image_path": "frames_holdout_v33/fanta_1_s49_t2120.png"
+  }
+]

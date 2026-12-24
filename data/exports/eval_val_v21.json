@@ -1,0 +1,374 @@
+{
+  "split": "test",
+  "num_frames": 50,
+  "per_video_counts": {
+    "BV13QmozDEdh": 25,
+    "BV1snmRzPENb": 25
+  },
+  "per_author_counts": {
+    "图慎超了": 25,
+    "云顶小广z": 25
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "wall_elapsed_sec": 13.63,
+    "throughput_fps": 3.67,
+    "latency_mean_ms": 262.88,
+    "latency_p50_ms": 236.38,
+    "latency_p95_ms": 463.12,
+    "latency_p99_ms": 580.0,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 1.54,
+      "stage_ms": 32.79,
+      "hp_ms": 70.88,
+      "gold_ms": 21.6,
+      "level_ms": 21.97,
+      "shop_ms": 98.98
+    },
+    "rss_memory_mean_mb": 211.4,
+    "rss_memory_peak_mb": 212.6,
+    "process_cpu_percent": 212.7
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 50,
+      "correct": 50,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 50,
+      "correct": 49,
+      "rejected": 0,
+      "wrong": 1,
+      "accuracy": 0.98,
+      "rejection_rate": 0.0,
+      "error_rate": 0.02,
+      "precision_on_predicted": 0.98,
+      "sample_failures": [
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "gt": 0,
+          "pred": 80,
+          "raw": "80",
+          "reason": "misrecognized"
+        }
+      ]
+    },
+    "level": {
+      "name": "level",
+      "total": 50,
+      "correct": 50,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "hp": {
+      "name": "hp",
+      "total": 50,
+      "correct": 42,
+      "rejected": 5,
+      "wrong": 3,
+      "accuracy": 0.84,
+      "rejection_rate": 0.1,
+      "error_rate": 0.06,
+      "precision_on_predicted": 0.9333,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 197.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s02_t0197.jpg",
+          "gt": 90,
+          "pred": null,
+          "raw": "pinned_top:小不是 | pinned_top:小不是 | pinned_top:小不组",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1303.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s16_t1303.jpg",
+          "gt": 41,
+          "pred": null,
+          "raw": "gold0_y14:41 | gold0_y14:④1",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1460.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s18_t1460.jpg",
+          "gt": 41,
+          "pred": 24,
+          "raw": "gold0_y9:24",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1618.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s20_t1618.jpg",
+          "gt": 41,
+          "pred": 4,
+          "raw": "gold1_y14:4",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1697.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s21_t1697.jpg",
+          "gt": 41,
+          "pred": null,
+          "raw": "gold0_y324:一张售厂 | gold0_y324:一张售厂 | gold1_y8:741 | gold1_y8:741 | gold1_y8:741 | gold2_y375:片路厂 | gold2_y375:中维厂 | gold2_y375:ren.",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 1522.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s18_t1522.jpg",
+          "gt": 47,
+          "pred": 19,
+          "raw": "gold0_y377:19",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 1604.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s19_t1604.jpg",
+          "gt": 47,
+          "pred": null,
+          "raw": "gold0_y11:K47 | gold0_y11:K47 | gold0_y11:747",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 1851.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s22_t1851.jpg",
+          "gt": 47,
+          "pred": null,
+          "raw": "gold0_y14:K47 | gold0_y14:K47 | gold0_y14:.47",
+          "reason": "rejected:player_hp_pill_not_confident"
+        }
+      ]
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 250,
+      "correct": 242,
+      "rejected": 7,
+      "wrong": 1,
+      "accuracy": 0.968,
+      "rejection_rate": 0.028,
+      "error_rate": 0.004,
+      "precision_on_predicted": 0.9959,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "slot": 1,
+          "gt": "瑟提",
+          "pred": "UNKNOWN",
+          "ocr": "琴提",
+          "reason": "low_confidence_or_occluded"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "slot": 3,
+          "gt": "UNKNOWN",
+          "pred": "EMPTY",
+          "ocr": "",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "slot": 1,
+          "gt": "芮尔",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "low_confidence_or_occluded"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 0,
+          "gt": "贾克斯",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 1,
+          "gt": "卡特琳娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 2,
+          "gt": "凯南",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        }
+      ]
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 50,
+      "correct": 46,
+      "rejected": 3,
+      "wrong": 1,
+      "accuracy": 0.92,
+      "rejection_rate": 0.06,
+      "error_rate": 0.02,
+      "precision_on_predicted": 0.9787,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "瑟提",
+              "pred": "UNKNOWN",
+              "ocr": "琴提"
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "diffs": [
+            {
+              "slot": 3,
+              "gt": "UNKNOWN",
+              "pred": "EMPTY",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "芮尔",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "贾克斯",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "凯南",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1252 @@
+[
+  {
+    "sample_id": "liuxu_1_s00_t0090",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 2700,
+    "timestamp_sec": 90.0,
+    "image_path": "frames_holdout_v331/liuxu_1_s00_t0090.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "1-4",
+      "gold": 1,
+      "level": 3,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "奇亚娜",
+        "莉莉娅",
+        "莉莉娅",
+        "吉格斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s01_t0126",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 3784,
+    "timestamp_sec": 126.12,
+    "image_path": "frames_holdout_v331/liuxu_1_s01_t0126.png",
+    "true_hp_row": 3,
+    "note": "augment_select",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s02_t0162",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 4867,
+    "timestamp_sec": 162.24,
+    "image_path": "frames_holdout_v331/liuxu_1_s02_t0162.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 4,
+      "level": 3,
+      "hp": "UNKNOWN",
+      "shop": [
+        "韦鲁斯",
+        "莉莉娅",
+        "卡特琳娜",
+        "韦鲁斯",
+        "拉克丝"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s03_t0198",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 5951,
+    "timestamp_sec": 198.37,
+    "image_path": "frames_holdout_v331/liuxu_1_s03_t0198.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 7,
+      "level": 4,
+      "hp": "UNKNOWN",
+      "shop": [
+        "韦鲁斯",
+        "莉莉娅",
+        "EMPTY",
+        "韦鲁斯",
+        "拉克丝"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s04_t0234",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 7035,
+    "timestamp_sec": 234.49,
+    "image_path": "frames_holdout_v331/liuxu_1_s04_t0234.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 8,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "韦鲁斯",
+        "卢锡安",
+        "拉克丝",
+        "EMPTY",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s05_t0271",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 8118,
+    "timestamp_sec": 270.61,
+    "image_path": "frames_holdout_v331/liuxu_1_s05_t0271.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 10,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "卢锡安",
+        "卡蜜尔",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s06_t0307",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 9202,
+    "timestamp_sec": 306.73,
+    "image_path": "frames_holdout_v331/liuxu_1_s06_t0307.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 10,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "卢锡安",
+        "卡蜜尔",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s07_t0343",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 10286,
+    "timestamp_sec": 342.86,
+    "image_path": "frames_holdout_v331/liuxu_1_s07_t0343.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "2-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s08_t0379",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 11369,
+    "timestamp_sec": 378.98,
+    "image_path": "frames_holdout_v331/liuxu_1_s08_t0379.png",
+    "true_hp_row": 0,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 15,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s09_t0415",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 12453,
+    "timestamp_sec": 415.1,
+    "image_path": "frames_holdout_v331/liuxu_1_s09_t0415.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 15,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "妮蔻",
+        "莉莉娅",
+        "伊莉丝",
+        "吉格斯",
+        "纳尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s10_t0451",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 13537,
+    "timestamp_sec": 451.22,
+    "image_path": "frames_holdout_v331/liuxu_1_s10_t0451.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 21,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "莉莉娅",
+        "EMPTY",
+        "伊莉丝",
+        "拉克丝",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s11_t0487",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 14620,
+    "timestamp_sec": 487.35,
+    "image_path": "frames_holdout_v331/liuxu_1_s11_t0487.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 31,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "韦鲁斯",
+        "奎桑提",
+        "卡特琳娜",
+        "佐伊",
+        "卡特琳娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s12_t0523",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 15704,
+    "timestamp_sec": 523.47,
+    "image_path": "frames_holdout_v331/liuxu_1_s12_t0523.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 30,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "韦鲁斯",
+        "奎桑提",
+        "EMPTY",
+        "佐伊",
+        "卡特琳娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s13_t0560",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 16788,
+    "timestamp_sec": 559.59,
+    "image_path": "frames_holdout_v331/liuxu_1_s13_t0560.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 50,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "辛德拉",
+        "安妮",
+        "梅尔",
+        "玛尔扎哈",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s14_t0596",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 17871,
+    "timestamp_sec": 595.71,
+    "image_path": "frames_holdout_v331/liuxu_1_s14_t0596.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 51,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "辛德拉",
+        "安妮",
+        "梅尔",
+        "玛尔扎哈",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s15_t0632",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 18955,
+    "timestamp_sec": 631.84,
+    "image_path": "frames_holdout_v331/liuxu_1_s15_t0632.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 70,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "凯南",
+        "阿木木",
+        "奥拉夫",
+        "卡尔萨斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s16_t0668",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 20039,
+    "timestamp_sec": 667.96,
+    "image_path": "frames_holdout_v331/liuxu_1_s16_t0668.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel;all_empty",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 53,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "EMPTY",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s17_t0704",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 21122,
+    "timestamp_sec": 704.08,
+    "image_path": "frames_holdout_v331/liuxu_1_s17_t0704.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 67,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "奇亚娜",
+        "辛德拉",
+        "瑟提",
+        "霞",
+        "佛耶戈"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s18_t0740",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 22206,
+    "timestamp_sec": 740.2,
+    "image_path": "frames_holdout_v331/liuxu_1_s18_t0740.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 52,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "奇亚娜",
+        "辛德拉",
+        "瑟提",
+        "EMPTY",
+        "佛耶戈"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s19_t0776",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 23290,
+    "timestamp_sec": 776.33,
+    "image_path": "frames_holdout_v331/liuxu_1_s19_t0776.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "3-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s20_t0812",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 24373,
+    "timestamp_sec": 812.45,
+    "image_path": "frames_holdout_v331/liuxu_1_s20_t0812.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 54,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "雷克顿",
+        "妮蔻",
+        "韦鲁斯",
+        "阿木木",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s21_t0849",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 25457,
+    "timestamp_sec": 848.57,
+    "image_path": "frames_holdout_v331/liuxu_1_s21_t0849.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 49,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "雷克顿",
+        "妮蔻",
+        "EMPTY",
+        "EMPTY",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s22_t0885",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 26541,
+    "timestamp_sec": 884.69,
+    "image_path": "frames_holdout_v331/liuxu_1_s22_t0885.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 66,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "奎桑提",
+        "卡尔萨斯",
+        "塔里克",
+        "卡尔萨斯",
+        "蕾欧娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s23_t0921",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 27624,
+    "timestamp_sec": 920.82,
+    "image_path": "frames_holdout_v331/liuxu_1_s23_t0921.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 59,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "卡尔萨斯",
+        "塔里克",
+        "卡尔萨斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s24_t0957",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 28708,
+    "timestamp_sec": 956.94,
+    "image_path": "frames_holdout_v331/liuxu_1_s24_t0957.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 70,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "卡蜜尔",
+        "德莱文",
+        "EMPTY",
+        "莉莉娅",
+        "孙悟空"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s25_t0993",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 29792,
+    "timestamp_sec": 993.06,
+    "image_path": "frames_holdout_v331/liuxu_1_s25_t0993.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 63,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "霞",
+        "洛克"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s26_t1029",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 30876,
+    "timestamp_sec": 1029.18,
+    "image_path": "frames_holdout_v331/liuxu_1_s26_t1029.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 51,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "卡特琳娜",
+        "EMPTY",
+        "EMPTY",
+        "EMPTY",
+        "洛克"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s27_t1065",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 31959,
+    "timestamp_sec": 1065.31,
+    "image_path": "frames_holdout_v331/liuxu_1_s27_t1065.png",
+    "true_hp_row": 0,
+    "note": "augment_select",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s28_t1101",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 33043,
+    "timestamp_sec": 1101.43,
+    "image_path": "frames_holdout_v331/liuxu_1_s28_t1101.png",
+    "true_hp_row": 0,
+    "note": "anvil_popup",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s29_t1138",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 34127,
+    "timestamp_sec": 1137.55,
+    "image_path": "frames_holdout_v331/liuxu_1_s29_t1138.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 56,
+      "level": 7,
+      "hp": 100,
+      "shop": [
+        "佐伊",
+        "艾克",
+        "赛娜",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s30_t1174",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 35210,
+    "timestamp_sec": 1173.67,
+    "image_path": "frames_holdout_v331/liuxu_1_s30_t1174.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 49,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "格雷福斯",
+        "布隆",
+        "卡特琳娜",
+        "斯维因",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s31_t1210",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 36294,
+    "timestamp_sec": 1209.8,
+    "image_path": "frames_holdout_v331/liuxu_1_s31_t1210.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 47,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "格雷福斯",
+        "布隆",
+        "卡特琳娜",
+        "斯维因",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s32_t1246",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 37378,
+    "timestamp_sec": 1245.92,
+    "image_path": "frames_holdout_v331/liuxu_1_s32_t1246.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s33_t1282",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 38461,
+    "timestamp_sec": 1282.04,
+    "image_path": "frames_holdout_v331/liuxu_1_s33_t1282.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 63,
+      "level": 8,
+      "hp": "UNKNOWN",
+      "shop": [
+        "烬",
+        "赛娜",
+        "赛娜",
+        "佐伊",
+        "希瓦娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s34_t1318",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 39545,
+    "timestamp_sec": 1318.16,
+    "image_path": "frames_holdout_v331/liuxu_1_s34_t1318.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 52,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "烬",
+        "赛娜",
+        "赛娜",
+        "佐伊",
+        "希瓦娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s35_t1354",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 40629,
+    "timestamp_sec": 1354.29,
+    "image_path": "frames_holdout_v331/liuxu_1_s35_t1354.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 51,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "俄洛伊",
+        "EMPTY",
+        "玛尔扎哈",
+        "烈娜塔·戈拉斯克",
+        "孙悟空"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s36_t1390",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 41712,
+    "timestamp_sec": 1390.41,
+    "image_path": "frames_holdout_v331/liuxu_1_s36_t1390.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 55,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "俄洛伊",
+        "EMPTY",
+        "玛尔扎哈",
+        "烈娜塔·戈拉斯克",
+        "孙悟空"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s37_t1427",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 42796,
+    "timestamp_sec": 1426.53,
+    "image_path": "frames_holdout_v331/liuxu_1_s37_t1427.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 53,
+      "level": 8,
+      "hp": 100,
+      "shop": [
+        "布隆",
+        "妮蔻",
+        "烬",
+        "佛耶戈",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s38_t1463",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 43880,
+    "timestamp_sec": 1462.65,
+    "image_path": "frames_holdout_v331/liuxu_1_s38_t1463.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 43,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "加里奥",
+        "伊泽瑞尔",
+        "内瑟斯",
+        "雷克顿",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s39_t1499",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 44963,
+    "timestamp_sec": 1498.78,
+    "image_path": "frames_holdout_v331/liuxu_1_s39_t1499.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 28,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "霞",
+        "约里克",
+        "EMPTY",
+        "崔斯特"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s40_t1535",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 46047,
+    "timestamp_sec": 1534.9,
+    "image_path": "frames_holdout_v331/liuxu_1_s40_t1535.png",
+    "true_hp_row": 0,
+    "note": "gold0;dimmed",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 0,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "芮尔",
+        "永恩",
+        "阿木木",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s41_t1571",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 47131,
+    "timestamp_sec": 1571.02,
+    "image_path": "frames_holdout_v331/liuxu_1_s41_t1571.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 11,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "芮尔",
+        "永恩",
+        "阿木木",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s42_t1607",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 48214,
+    "timestamp_sec": 1607.14,
+    "image_path": "frames_holdout_v331/liuxu_1_s42_t1607.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 5,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "德莱文",
+        "希瓦娜",
+        "贾克斯",
+        "奇亚娜",
+        "约里克"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s43_t1643",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 49298,
+    "timestamp_sec": 1643.27,
+    "image_path": "frames_holdout_v331/liuxu_1_s43_t1643.png",
+    "true_hp_row": null,
+    "note": "cutscene_finisher",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": "UNKNOWN",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s44_t1679",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 50382,
+    "timestamp_sec": 1679.39,
+    "image_path": "frames_holdout_v331/liuxu_1_s44_t1679.png",
+    "true_hp_row": null,
+    "note": "carousel_or_scouting;hp_inspect_panel",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": "UNKNOWN",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s45_t1716",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 51465,
+    "timestamp_sec": 1715.51,
+    "image_path": "frames_holdout_v331/liuxu_1_s45_t1716.png",
+    "true_hp_row": 0,
+    "note": "scouting_hud_hidden",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s46_t1752",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 52549,
+    "timestamp_sec": 1751.63,
+    "image_path": "frames_holdout_v331/liuxu_1_s46_t1752.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 6,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "辛德拉",
+        "烬",
+        "泽丽",
+        "金克丝",
+        "蒙多医生"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s47_t1788",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 53633,
+    "timestamp_sec": 1787.76,
+    "image_path": "frames_holdout_v331/liuxu_1_s47_t1788.png",
+    "true_hp_row": 0,
+    "note": "gold0;dimmed",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 0,
+      "level": 9,
+      "hp": 100,
+      "shop": [
+        "辛德拉",
+        "阿萝拉",
+        "李青",
+        "悠米",
+        "蒙多医生"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s48_t1824",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 54716,
+    "timestamp_sec": 1823.88,
+    "image_path": "frames_holdout_v331/liuxu_1_s48_t1824.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-7",
+      "gold": 5,
+      "level": 9,
+      "hp": 89,
+      "shop": [
+        "艾克",
+        "悠米",
+        "赛娜",
+        "卡尔萨斯",
+        "霞"
+      ]
+    }
+  },
+  {
+    "sample_id": "liuxu_1_s49_t1860",
+    "split": "test",
+    "video_id": "BV1rKC7z5E81",
+    "match_tag": "liuxu_1",
+    "author": "柳絮Sz",
+    "frame_index": 55800,
+    "timestamp_sec": 1860.0,
+    "image_path": "frames_holdout_v331/liuxu_1_s49_t1860.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 16,
+      "level": 9,
+      "hp": 89,
+      "shop": [
+        "凯尔",
+        "格雷福斯",
+        "努努和威朗普",
+        "内瑟斯",
+        "阿木木"
+      ]
+    }
+  }
+]

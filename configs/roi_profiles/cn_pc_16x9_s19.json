@@ -1,0 +1,111 @@
+{
+  "name": "cn_pc_16x9_s19",
+  "reference_resolution": [1920, 1080],
+  "notes": "Calibrated against real TFT Set 19 (Patch 19.2) CN PC 16:9 standalone client HUD.",
+  "regions": {
+    "stage": {
+      "x": 0.391,
+      "y": 0.002,
+      "w": 0.035,
+      "h": 0.031,
+      "label": "Stage",
+      "group": "p0_hud"
+    },
+    "gold": {
+      "x": 0.478,
+      "y": 0.814,
+      "w": 0.042,
+      "h": 0.036,
+      "label": "Gold",
+      "group": "p0_hud"
+    },
+    "level": {
+      "x": 0.141,
+      "y": 0.813,
+      "w": 0.038,
+      "h": 0.035,
+      "label": "Level",
+      "group": "p0_hud"
+    },
+    "hp": {
+      "x": 0.922,
+      "y": 0.172,
+      "w": 0.036,
+      "h": 0.036,
+      "label": "HP",
+      "group": "p0_hud"
+    },
+    "hp_scoreboard": {
+      "x": 0.880,
+      "y": 0.155,
+      "w": 0.118,
+      "h": 0.610,
+      "label": "Scoreboard",
+      "group": "p0_hud"
+    },
+    "shop_slot_0": {
+      "x": 0.249,
+      "y": 0.858,
+      "w": 0.102,
+      "h": 0.137,
+      "label": "Shop 1",
+      "group": "p0_shop"
+    },
+    "shop_slot_1": {
+      "x": 0.354,
+      "y": 0.858,
+      "w": 0.102,
+      "h": 0.137,
+      "label": "Shop 2",
+      "group": "p0_shop"
+    },
+    "shop_slot_2": {
+      "x": 0.459,
+      "y": 0.858,
+      "w": 0.102,
+      "h": 0.137,
+      "label": "Shop 3",
+      "group": "p0_shop"
+    },
+    "shop_slot_3": {
+      "x": 0.564,
+      "y": 0.858,
+      "w": 0.102,
+      "h": 0.137,
+      "label": "Shop 4",
+      "group": "p0_shop"
+    },
+    "shop_slot_4": {
+      "x": 0.669,
+      "y": 0.858,
+      "w": 0.102,
+      "h": 0.137,
+      "label": "Shop 5",
+      "group": "p0_shop"
+    },
+    "p1_items": {
+      "x": 0.002,
+      "y": 0.228,
+      "w": 0.032,
+      "h": 0.415,
+      "label": "P1 Items",
+      "group": "p1_items"
+    },
+    "p1_traits": {
+      "x": 0.034,
+      "y": 0.228,
+      "w": 0.095,
+      "h": 0.450,
+      "label": "P1 Traits",
+      "group": "p1_traits"
+    },
+    "p2_board": {
+      "x": 0.145,
+      "y": 0.120,
+      "w": 0.710,
+      "h": 0.680,
+      "label": "P2 Board+Bench",
+      "group": "p2_board"
+    }
+  }
+}

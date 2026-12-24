@@ -1,0 +1,2502 @@
+[
+  {
+    "sample_id": "qitu_1_s00_t0030",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 900,
+    "timestamp_sec": 30.0,
+    "image_path": "frames_holdout_v3/qitu_1_s00_t0030.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 15,
+      "level": 3,
+      "hp": 100,
+      "shop": [
+        "拉克丝",
+        "吉格斯",
+        "雷克顿",
+        "佐伊",
+        "凯隐"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s01_t0054",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 1635,
+    "timestamp_sec": 54.49,
+    "image_path": "frames_holdout_v3/qitu_1_s01_t0054.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 10,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "拉克丝",
+        "EMPTY",
+        "雷克顿",
+        "佐伊",
+        "凯隐"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s02_t0079",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 2369,
+    "timestamp_sec": 78.98,
+    "image_path": "frames_holdout_v3/qitu_1_s02_t0079.png",
+    "true_hp_row": 2,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 5,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s03_t0103",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 3104,
+    "timestamp_sec": 103.47,
+    "image_path": "frames_holdout_v3/qitu_1_s03_t0103.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 3,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "塔里克",
+        "EMPTY",
+        "EMPTY",
+        "卡尔萨斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s04_t0128",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 3839,
+    "timestamp_sec": 127.96,
+    "image_path": "frames_holdout_v3/qitu_1_s04_t0128.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 9,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "塔里克",
+        "EMPTY",
+        "EMPTY",
+        "卡尔萨斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s05_t0152",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 4573,
+    "timestamp_sec": 152.45,
+    "image_path": "frames_holdout_v3/qitu_1_s05_t0152.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "2-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s06_t0177",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 5308,
+    "timestamp_sec": 176.94,
+    "image_path": "frames_holdout_v3/qitu_1_s06_t0177.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 12,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "伊莉丝",
+        "EMPTY",
+        "莉莉娅",
+        "凯隐"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s07_t0201",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 6043,
+    "timestamp_sec": 201.43,
+    "image_path": "frames_holdout_v3/qitu_1_s07_t0201.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 19,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "莉莉娅",
+        "伊泽瑞尔",
+        "EMPTY",
+        "艾克",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s08_t0226",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 6778,
+    "timestamp_sec": 225.92,
+    "image_path": "frames_holdout_v3/qitu_1_s08_t0226.png",
+    "true_hp_row": 0,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 26,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s09_t0250",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 7512,
+    "timestamp_sec": 250.41,
+    "image_path": "frames_holdout_v3/qitu_1_s09_t0250.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku_occluded",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 28,
+      "level": 5,
+      "hp": 100,
+      "shop": [
+        "辛德拉",
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "卡蜜尔",
+        "伊莉丝"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s10_t0275",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 8247,
+    "timestamp_sec": 274.9,
+    "image_path": "frames_holdout_v3/qitu_1_s10_t0275.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 40,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "内瑟斯",
+        "卡特琳娜",
+        "拉克丝",
+        "俄洛伊",
+        "安妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s11_t0299",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 8982,
+    "timestamp_sec": 299.39,
+    "image_path": "frames_holdout_v3/qitu_1_s11_t0299.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 40,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "内瑟斯",
+        "卡特琳娜",
+        "拉克丝",
+        "俄洛伊",
+        "安妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s12_t0324",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 9716,
+    "timestamp_sec": 323.88,
+    "image_path": "frames_holdout_v3/qitu_1_s12_t0324.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 49,
+      "level": 6,
+      "hp": 100,
+      "shop": [
+        "奥拉夫",
+        "EMPTY",
+        "赛娜",
+        "内瑟斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s13_t0348",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 10451,
+    "timestamp_sec": 348.37,
+    "image_path": "frames_holdout_v3/qitu_1_s13_t0348.png",
+    "true_hp_row": null,
+    "note": "stage_danmaku_occluded;hp_champ_inspect_panel",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 50,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "奥拉夫",
+        "EMPTY",
+        "赛娜",
+        "内瑟斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s14_t0373",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 11186,
+    "timestamp_sec": 372.86,
+    "image_path": "frames_holdout_v3/qitu_1_s14_t0373.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 53,
+      "level": 6,
+      "hp": 88,
+      "shop": [
+        "塔里克",
+        "凯南",
+        "韦鲁斯",
+        "阿木木",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s15_t0397",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 11920,
+    "timestamp_sec": 397.35,
+    "image_path": "frames_holdout_v3/qitu_1_s15_t0397.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 60,
+      "level": 6,
+      "hp": 88,
+      "shop": [
+        "佐伊",
+        "伊莉丝",
+        "伊泽瑞尔",
+        "卡蜜尔",
+        "佐伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s16_t0422",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 12655,
+    "timestamp_sec": 421.84,
+    "image_path": "frames_holdout_v3/qitu_1_s16_t0422.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 50,
+      "level": 7,
+      "hp": 88,
+      "shop": [
+        "佐伊",
+        "EMPTY",
+        "伊泽瑞尔",
+        "卡蜜尔",
+        "佐伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s17_t0446",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 13390,
+    "timestamp_sec": 446.33,
+    "image_path": "frames_holdout_v3/qitu_1_s17_t0446.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 50,
+      "level": 7,
+      "hp": 88,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "伊泽瑞尔",
+        "卡蜜尔",
+        "佐伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s18_t0471",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 14124,
+    "timestamp_sec": 470.82,
+    "image_path": "frames_holdout_v3/qitu_1_s18_t0471.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 53,
+      "level": 7,
+      "hp": 79,
+      "shop": [
+        "赛娜",
+        "EMPTY",
+        "EMPTY",
+        "烈娜塔·戈拉斯克",
+        "玛尔扎哈"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s19_t0495",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 14859,
+    "timestamp_sec": 495.31,
+    "image_path": "frames_holdout_v3/qitu_1_s19_t0495.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 52,
+      "level": 7,
+      "hp": 79,
+      "shop": [
+        "伊泽瑞尔",
+        "斯维因",
+        "烈娜塔·戈拉斯克",
+        "玛尔扎哈",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s20_t0520",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 15594,
+    "timestamp_sec": 519.8,
+    "image_path": "frames_holdout_v3/qitu_1_s20_t0520.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 53,
+      "level": 7,
+      "hp": 79,
+      "shop": [
+        "玛尔扎哈",
+        "巴德",
+        "贾克斯",
+        "妮蔻",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s21_t0544",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 16329,
+    "timestamp_sec": 544.29,
+    "image_path": "frames_holdout_v3/qitu_1_s21_t0544.png",
+    "true_hp_row": 2,
+    "note": "augment_dimmed",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 67,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s22_t0569",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 17063,
+    "timestamp_sec": 568.78,
+    "image_path": "frames_holdout_v3/qitu_1_s22_t0569.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 5,
+      "level": 8,
+      "hp": 67,
+      "shop": [
+        "斯维因",
+        "格雷福斯",
+        "希瓦娜",
+        "妮蔻",
+        "卢锡安"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s23_t0593",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 17798,
+    "timestamp_sec": 593.27,
+    "image_path": "frames_holdout_v3/qitu_1_s23_t0593.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 3,
+      "level": 8,
+      "hp": 67,
+      "shop": [
+        "卡莎",
+        "德莱文",
+        "EMPTY",
+        "贾克斯",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s24_t0618",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 18533,
+    "timestamp_sec": 617.76,
+    "image_path": "frames_holdout_v3/qitu_1_s24_t0618.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 0,
+      "level": 8,
+      "hp": 54,
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡特琳娜",
+        "EMPTY",
+        "阿木木"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s25_t0642",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 19267,
+    "timestamp_sec": 642.24,
+    "image_path": "frames_holdout_v3/qitu_1_s25_t0642.png",
+    "true_hp_row": 1,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 54,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s26_t0667",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 20002,
+    "timestamp_sec": 666.73,
+    "image_path": "frames_holdout_v3/qitu_1_s26_t0667.png",
+    "true_hp_row": 1,
+    "note": "stage_danmaku_occluded",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 2,
+      "level": 8,
+      "hp": 54,
+      "shop": [
+        "崔斯特",
+        "EMPTY",
+        "EMPTY",
+        "奇亚娜",
+        "艾克"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s27_t0691",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 20737,
+    "timestamp_sec": 691.22,
+    "image_path": "frames_holdout_v3/qitu_1_s27_t0691.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 8,
+      "level": 8,
+      "hp": 44,
+      "shop": [
+        "奇亚娜",
+        "雷克顿",
+        "烈娜塔·戈拉斯克",
+        "凯隐",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s28_t0716",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 21471,
+    "timestamp_sec": 715.71,
+    "image_path": "frames_holdout_v3/qitu_1_s28_t0716.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 23,
+      "level": 8,
+      "hp": 44,
+      "shop": [
+        "奇亚娜",
+        "雷克顿",
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s29_t0740",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 22206,
+    "timestamp_sec": 740.2,
+    "image_path": "frames_holdout_v3/qitu_1_s29_t0740.png",
+    "true_hp_row": 0,
+    "note": "hp_dimmed",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 24,
+      "level": 8,
+      "hp": 44,
+      "shop": [
+        "奇亚娜",
+        "雷克顿",
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s30_t0765",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 22941,
+    "timestamp_sec": 764.69,
+    "image_path": "frames_holdout_v3/qitu_1_s30_t0765.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku_occluded",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 39,
+      "level": 8,
+      "hp": 44,
+      "shop": [
+        "瑟提",
+        "烬",
+        "卢锡安",
+        "贝蕾亚",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s31_t0789",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 23676,
+    "timestamp_sec": 789.18,
+    "image_path": "frames_holdout_v3/qitu_1_s31_t0789.png",
+    "true_hp_row": 0,
+    "note": "anvil_popup",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 44,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s32_t0814",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 24410,
+    "timestamp_sec": 813.67,
+    "image_path": "frames_holdout_v3/qitu_1_s32_t0814.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 1,
+      "level": 9,
+      "hp": 44,
+      "shop": [
+        "希瓦娜",
+        "霞",
+        "EMPTY",
+        "EMPTY",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s33_t0838",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 25145,
+    "timestamp_sec": 838.16,
+    "image_path": "frames_holdout_v3/qitu_1_s33_t0838.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 6,
+      "level": 9,
+      "hp": 44,
+      "shop": [
+        "卡莎",
+        "奎桑提",
+        "韦鲁斯",
+        "艾克",
+        "斯维因"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s34_t0863",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 25880,
+    "timestamp_sec": 862.65,
+    "image_path": "frames_holdout_v3/qitu_1_s34_t0863.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 0,
+      "level": 9,
+      "hp": 44,
+      "shop": [
+        "EMPTY",
+        "烬",
+        "伊泽瑞尔",
+        "悠米",
+        "卢锡安"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s35_t0887",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 26614,
+    "timestamp_sec": 887.14,
+    "image_path": "frames_holdout_v3/qitu_1_s35_t0887.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 11,
+      "level": 9,
+      "hp": 44,
+      "shop": [
+        "EMPTY",
+        "烬",
+        "伊泽瑞尔",
+        "悠米",
+        "卢锡安"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s36_t0912",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 27349,
+    "timestamp_sec": 911.63,
+    "image_path": "frames_holdout_v3/qitu_1_s36_t0912.png",
+    "true_hp_row": 1,
+    "note": "stage_danmaku_near",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 3,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "约里克",
+        "玛尔扎哈",
+        "EMPTY",
+        "EMPTY",
+        "悠米"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s37_t0936",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 28084,
+    "timestamp_sec": 936.12,
+    "image_path": "frames_holdout_v3/qitu_1_s37_t0936.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 3,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "约里克",
+        "玛尔扎哈",
+        "EMPTY",
+        "EMPTY",
+        "悠米"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s38_t0961",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 28818,
+    "timestamp_sec": 960.61,
+    "image_path": "frames_holdout_v3/qitu_1_s38_t0961.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 4,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "约里克",
+        "玛尔扎哈",
+        "EMPTY",
+        "EMPTY",
+        "悠米"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s39_t0985",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 29553,
+    "timestamp_sec": 985.1,
+    "image_path": "frames_holdout_v3/qitu_1_s39_t0985.png",
+    "true_hp_row": 1,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s40_t1010",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 30288,
+    "timestamp_sec": 1009.59,
+    "image_path": "frames_holdout_v3/qitu_1_s40_t1010.png",
+    "true_hp_row": 1,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 3,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s41_t1034",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 31022,
+    "timestamp_sec": 1034.08,
+    "image_path": "frames_holdout_v3/qitu_1_s41_t1034.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 3,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "加里奥",
+        "巴德",
+        "崔斯特",
+        "拉克丝",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s42_t1059",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 31757,
+    "timestamp_sec": 1058.57,
+    "image_path": "frames_holdout_v3/qitu_1_s42_t1059.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku_occluded;hud_hidden",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s43_t1083",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 32492,
+    "timestamp_sec": 1083.06,
+    "image_path": "frames_holdout_v3/qitu_1_s43_t1083.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 12,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "凯南",
+        "EMPTY",
+        "EMPTY",
+        "蕾欧娜",
+        "格雷福斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s44_t1108",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 33227,
+    "timestamp_sec": 1107.55,
+    "image_path": "frames_holdout_v3/qitu_1_s44_t1108.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 12,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "凯南",
+        "EMPTY",
+        "EMPTY",
+        "蕾欧娜",
+        "格雷福斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s45_t1132",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 33961,
+    "timestamp_sec": 1132.04,
+    "image_path": "frames_holdout_v3/qitu_1_s45_t1132.png",
+    "true_hp_row": 1,
+    "note": "stage_danmaku_occluded",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 28,
+      "level": 9,
+      "hp": 14,
+      "shop": [
+        "约里克",
+        "俄洛伊",
+        "悠米",
+        "贝蕾亚",
+        "悠米"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s46_t1157",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 34696,
+    "timestamp_sec": 1156.53,
+    "image_path": "frames_holdout_v3/qitu_1_s46_t1157.png",
+    "true_hp_row": 1,
+    "note": "anvil_or_choice",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 14,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s47_t1181",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 35431,
+    "timestamp_sec": 1181.02,
+    "image_path": "frames_holdout_v3/qitu_1_s47_t1181.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 0,
+      "level": 10,
+      "hp": 14,
+      "shop": [
+        "EMPTY",
+        "瑟提",
+        "希瓦娜",
+        "约里克",
+        "霞"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s48_t1206",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 36165,
+    "timestamp_sec": 1205.51,
+    "image_path": "frames_holdout_v3/qitu_1_s48_t1206.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 6,
+      "level": 10,
+      "hp": 14,
+      "shop": [
+        "雷克顿",
+        "德莱文",
+        "阿狸",
+        "EMPTY",
+        "洛克"
+      ]
+    }
+  },
+  {
+    "sample_id": "qitu_1_s49_t1230",
+    "split": "test",
+    "video_id": "BV1gyUszFE1s",
+    "match_tag": "qitu_1",
+    "author": "图图的直播日常",
+    "frame_index": 36900,
+    "timestamp_sec": 1230.0,
+    "image_path": "frames_holdout_v3/qitu_1_s49_t1230.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku_occluded",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 1,
+      "level": 10,
+      "hp": 14,
+      "shop": [
+        "永恩",
+        "拉克丝",
+        "悠米",
+        "内瑟斯",
+        "卢锡安"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s00_t0015",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 450,
+    "timestamp_sec": 15.0,
+    "image_path": "frames_holdout_v3/shoutuge_1_s00_t0015.png",
+    "true_hp_row": 5,
+    "note": "augment_dimmed;mid_video_start",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 71,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s01_t0042",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 1246,
+    "timestamp_sec": 41.53,
+    "image_path": "frames_holdout_v3/shoutuge_1_s01_t0042.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 56,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "芸阿娜",
+        "EMPTY",
+        "吉格斯",
+        "布隆",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s02_t0068",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 2042,
+    "timestamp_sec": 68.06,
+    "image_path": "frames_holdout_v3/shoutuge_1_s02_t0068.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 50,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "EMPTY",
+        "俄洛伊",
+        "芸阿娜",
+        "内瑟斯",
+        "梅尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s03_t0095",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 2838,
+    "timestamp_sec": 94.59,
+    "image_path": "frames_holdout_v3/shoutuge_1_s03_t0095.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 51,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "EMPTY",
+        "俄洛伊",
+        "芸阿娜",
+        "EMPTY",
+        "梅尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s04_t0121",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 3634,
+    "timestamp_sec": 121.12,
+    "image_path": "frames_holdout_v3/shoutuge_1_s04_t0121.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 53,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "佛耶戈",
+        "凯南",
+        "EMPTY",
+        "希瓦娜",
+        "洛克"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s05_t0148",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 4430,
+    "timestamp_sec": 147.65,
+    "image_path": "frames_holdout_v3/shoutuge_1_s05_t0148.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 49,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "贝蕾亚",
+        "伊莉丝",
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s06_t0174",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 5226,
+    "timestamp_sec": 174.18,
+    "image_path": "frames_holdout_v3/shoutuge_1_s06_t0174.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 50,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "贝蕾亚",
+        "EMPTY",
+        "烈娜塔·戈拉斯克",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s07_t0201",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 6022,
+    "timestamp_sec": 200.71,
+    "image_path": "frames_holdout_v3/shoutuge_1_s07_t0201.png",
+    "true_hp_row": 4,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "3-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 71,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s08_t0227",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 6817,
+    "timestamp_sec": 227.24,
+    "image_path": "frames_holdout_v3/shoutuge_1_s08_t0227.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 62,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "瑟提",
+        "纳尔",
+        "贝蕾亚",
+        "烈娜塔·戈拉斯克",
+        "盖伦"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s09_t0254",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 7613,
+    "timestamp_sec": 253.78,
+    "image_path": "frames_holdout_v3/shoutuge_1_s09_t0254.png",
+    "true_hp_row": null,
+    "note": "hp_champ_inspect_panel",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 51,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "可酷伯",
+        "阿木木",
+        "贝蕾亚",
+        "卡特琳娜",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s10_t0280",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 8409,
+    "timestamp_sec": 280.31,
+    "image_path": "frames_holdout_v3/shoutuge_1_s10_t0280.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 49,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "格雷福斯",
+        "卡尔萨斯",
+        "EMPTY",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s11_t0307",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 9205,
+    "timestamp_sec": 306.84,
+    "image_path": "frames_holdout_v3/shoutuge_1_s11_t0307.png",
+    "true_hp_row": 3,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 60,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s12_t0333",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 10001,
+    "timestamp_sec": 333.37,
+    "image_path": "frames_holdout_v3/shoutuge_1_s12_t0333.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 51,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "可酷伯",
+        "吉格斯",
+        "EMPTY",
+        "贾克斯",
+        "玛尔扎哈"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s13_t0360",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 10797,
+    "timestamp_sec": 359.9,
+    "image_path": "frames_holdout_v3/shoutuge_1_s13_t0360.png",
+    "true_hp_row": 0,
+    "note": "damage_meter_open",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 52,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "可酷伯",
+        "吉格斯",
+        "EMPTY",
+        "贾克斯",
+        "玛尔扎哈"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s14_t0386",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 11593,
+    "timestamp_sec": 386.43,
+    "image_path": "frames_holdout_v3/shoutuge_1_s14_t0386.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 57,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "辛德拉",
+        "EMPTY",
+        "塔里克",
+        "卢锡安",
+        "伊泽瑞尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s15_t0413",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 12389,
+    "timestamp_sec": 412.96,
+    "image_path": "frames_holdout_v3/shoutuge_1_s15_t0413.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 56,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "内瑟斯",
+        "EMPTY",
+        "卡尔萨斯",
+        "EMPTY",
+        "雷克顿"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s16_t0439",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 13185,
+    "timestamp_sec": 439.49,
+    "image_path": "frames_holdout_v3/shoutuge_1_s16_t0439.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 63,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "贾克斯",
+        "霞",
+        "布隆",
+        "瑟提",
+        "古拉加斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s17_t0466",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 13981,
+    "timestamp_sec": 466.02,
+    "image_path": "frames_holdout_v3/shoutuge_1_s17_t0466.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 40,
+      "level": 6,
+      "hp": 71,
+      "shop": [
+        "EMPTY",
+        "卡尔萨斯",
+        "佛耶戈",
+        "凯隐",
+        "烬"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s18_t0493",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 14777,
+    "timestamp_sec": 492.55,
+    "image_path": "frames_holdout_v3/shoutuge_1_s18_t0493.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 41,
+      "level": 6,
+      "hp": 61,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "佛耶戈",
+        "凯隐",
+        "烬"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s19_t0519",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 15573,
+    "timestamp_sec": 519.08,
+    "image_path": "frames_holdout_v3/shoutuge_1_s19_t0519.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 49,
+      "level": 6,
+      "hp": 61,
+      "shop": [
+        "吉格斯",
+        "阿木木",
+        "EMPTY",
+        "玛尔扎哈",
+        "艾克"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s20_t0546",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 16369,
+    "timestamp_sec": 545.61,
+    "image_path": "frames_holdout_v3/shoutuge_1_s20_t0546.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 40,
+      "level": 6,
+      "hp": 61,
+      "shop": [
+        "卢锡安",
+        "盖伦",
+        "凯隐",
+        "EMPTY",
+        "雷克顿"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s21_t0572",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 17164,
+    "timestamp_sec": 572.14,
+    "image_path": "frames_holdout_v3/shoutuge_1_s21_t0572.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 40,
+      "level": 6,
+      "hp": 61,
+      "shop": [
+        "卢锡安",
+        "盖伦",
+        "凯隐",
+        "EMPTY",
+        "雷克顿"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s22_t0599",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 17960,
+    "timestamp_sec": 598.67,
+    "image_path": "frames_holdout_v3/shoutuge_1_s22_t0599.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 46,
+      "level": 6,
+      "hp": 61,
+      "shop": [
+        "贾克斯",
+        "安妮",
+        "辛德拉",
+        "可酷伯",
+        "奇亚娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s23_t0625",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 18756,
+    "timestamp_sec": 625.2,
+    "image_path": "frames_holdout_v3/shoutuge_1_s23_t0625.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 44,
+      "level": 6,
+      "hp": 61,
+      "shop": [
+        "贾克斯",
+        "安妮",
+        "辛德拉",
+        "可酷伯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s24_t0652",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 19552,
+    "timestamp_sec": 651.73,
+    "image_path": "frames_holdout_v3/shoutuge_1_s24_t0652.png",
+    "true_hp_row": 2,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 61,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s25_t0678",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 20348,
+    "timestamp_sec": 678.27,
+    "image_path": "frames_holdout_v3/shoutuge_1_s25_t0678.png",
+    "true_hp_row": 2,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 61,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s26_t0705",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 21144,
+    "timestamp_sec": 704.8,
+    "image_path": "frames_holdout_v3/shoutuge_1_s26_t0705.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 23,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "EMPTY",
+        "厄运小姐",
+        "拉克丝",
+        "阿木木",
+        "安妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s27_t0731",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 21940,
+    "timestamp_sec": 731.33,
+    "image_path": "frames_holdout_v3/shoutuge_1_s27_t0731.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 18,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "伊莉丝",
+        "玛尔扎哈",
+        "EMPTY",
+        "伊泽瑞尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s28_t0758",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 22736,
+    "timestamp_sec": 757.86,
+    "image_path": "frames_holdout_v3/shoutuge_1_s28_t0758.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 25,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "悠米",
+        "加里奥",
+        "阿木木",
+        "巴德",
+        "烈娜塔·戈拉斯克"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s29_t0784",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 23532,
+    "timestamp_sec": 784.39,
+    "image_path": "frames_holdout_v3/shoutuge_1_s29_t0784.png",
+    "true_hp_row": null,
+    "note": "hp_champ_inspect_panel",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 2,
+      "level": 7,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "约里克",
+        "烈娜塔·戈拉斯克",
+        "安妮",
+        "纳尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s30_t0811",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 24328,
+    "timestamp_sec": 810.92,
+    "image_path": "frames_holdout_v3/shoutuge_1_s30_t0811.png",
+    "true_hp_row": 0,
+    "note": "damage_meter_open",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 3,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "EMPTY",
+        "约里克",
+        "烈娜塔·戈拉斯克",
+        "安妮",
+        "纳尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s31_t0837",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 25124,
+    "timestamp_sec": 837.45,
+    "image_path": "frames_holdout_v3/shoutuge_1_s31_t0837.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 9,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "巴德",
+        "卡蜜尔",
+        "斯维因",
+        "贾克斯",
+        "艾克"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s32_t0864",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 25920,
+    "timestamp_sec": 863.98,
+    "image_path": "frames_holdout_v3/shoutuge_1_s32_t0864.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 25,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "辛德拉",
+        "赛娜",
+        "悠米",
+        "卡尔萨斯",
+        "塔里克"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s33_t0891",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 26716,
+    "timestamp_sec": 890.51,
+    "image_path": "frames_holdout_v3/shoutuge_1_s33_t0891.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 22,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "阿木木",
+        "卡蜜尔",
+        "玛尔扎哈",
+        "玛尔扎哈",
+        "加里奥"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s34_t0917",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 27512,
+    "timestamp_sec": 917.04,
+    "image_path": "frames_holdout_v3/shoutuge_1_s34_t0917.png",
+    "true_hp_row": 0,
+    "note": "damage_meter_open",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 24,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "泽丽",
+        "佛耶戈",
+        "凯隐",
+        "芸阿娜",
+        "霞"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s35_t0944",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 28307,
+    "timestamp_sec": 943.57,
+    "image_path": "frames_holdout_v3/shoutuge_1_s35_t0944.png",
+    "true_hp_row": 0,
+    "note": "choice_popup",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 61,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s36_t0970",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 29103,
+    "timestamp_sec": 970.1,
+    "image_path": "frames_holdout_v3/shoutuge_1_s36_t0970.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 21,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "卡莎",
+        "加里奥",
+        "俄洛伊",
+        "梅尔",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s37_t0997",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 29899,
+    "timestamp_sec": 996.63,
+    "image_path": "frames_holdout_v3/shoutuge_1_s37_t0997.png",
+    "true_hp_row": 0,
+    "note": "damage_meter_open",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 23,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "卡莎",
+        "加里奥",
+        "俄洛伊",
+        "梅尔",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s38_t1023",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 30695,
+    "timestamp_sec": 1023.16,
+    "image_path": "frames_holdout_v3/shoutuge_1_s38_t1023.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 18,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "雷克顿",
+        "斯维因",
+        "雷克顿",
+        "贝蕾亚",
+        "雷克顿"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s39_t1050",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 31491,
+    "timestamp_sec": 1049.69,
+    "image_path": "frames_holdout_v3/shoutuge_1_s39_t1050.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 7,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "阿萝拉",
+        "玛尔扎哈",
+        "EMPTY",
+        "辛德拉",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s40_t1076",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 32287,
+    "timestamp_sec": 1076.22,
+    "image_path": "frames_holdout_v3/shoutuge_1_s40_t1076.png",
+    "true_hp_row": 0,
+    "note": "damage_meter_open",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 8,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "阿萝拉",
+        "玛尔扎哈",
+        "EMPTY",
+        "辛德拉",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s41_t1103",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 33083,
+    "timestamp_sec": 1102.76,
+    "image_path": "frames_holdout_v3/shoutuge_1_s41_t1103.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 61,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s42_t1129",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 33879,
+    "timestamp_sec": 1129.29,
+    "image_path": "frames_holdout_v3/shoutuge_1_s42_t1129.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 16,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "加里奥",
+        "斯维因",
+        "加里奥",
+        "佛耶戈",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s43_t1156",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 34675,
+    "timestamp_sec": 1155.82,
+    "image_path": "frames_holdout_v3/shoutuge_1_s43_t1156.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 16,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "加里奥",
+        "斯维因",
+        "加里奥",
+        "佛耶戈",
+        "德莱文"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s44_t1182",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 35471,
+    "timestamp_sec": 1182.35,
+    "image_path": "frames_holdout_v3/shoutuge_1_s44_t1182.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 31,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "俄洛伊",
+        "巴德",
+        "辛德拉",
+        "卡蜜尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s45_t1209",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 36267,
+    "timestamp_sec": 1208.88,
+    "image_path": "frames_holdout_v3/shoutuge_1_s45_t1209.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 31,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "俄洛伊",
+        "巴德",
+        "辛德拉",
+        "卡蜜尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s46_t1235",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 37063,
+    "timestamp_sec": 1235.41,
+    "image_path": "frames_holdout_v3/shoutuge_1_s46_t1235.png",
+    "true_hp_row": 0,
+    "note": "hud_hidden_return_btn",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 61,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s47_t1262",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 37859,
+    "timestamp_sec": 1261.94,
+    "image_path": "frames_holdout_v3/shoutuge_1_s47_t1262.png",
+    "true_hp_row": 0,
+    "note": "team_planner_dimmed",
+    "ground_truth": {
+      "stage": "5-7",
+      "gold": 41,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "EMPTY",
+        "金克丝",
+        "加里奥",
+        "内瑟斯",
+        "奥拉夫"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s48_t1288",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 38655,
+    "timestamp_sec": 1288.47,
+    "image_path": "frames_holdout_v3/shoutuge_1_s48_t1288.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 62,
+      "level": 7,
+      "hp": 61,
+      "shop": [
+        "拉克丝",
+        "烈娜塔·戈拉斯克",
+        "韦鲁斯",
+        "艾克",
+        "赛娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "shoutuge_1_s49_t1315",
+    "split": "test",
+    "video_id": "BV1u6SPzKErZ",
+    "match_tag": "shoutuge_1",
+    "author": "乱斗收徒哥",
+    "frame_index": 39450,
+    "timestamp_sec": 1315.0,
+    "image_path": "frames_holdout_v3/shoutuge_1_s49_t1315.png",
+    "true_hp_row": 0,
+    "note": "anvil_popup_level_visible",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": "UNKNOWN",
+      "level": 8,
+      "hp": 61,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  }
+]

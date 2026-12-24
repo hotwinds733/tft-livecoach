@@ -1,0 +1,141 @@
+{
+  "split": "dev",
+  "num_frames": 20,
+  "per_video_counts": {
+    "BV1kmmdzeEiQ": 20
+  },
+  "per_author_counts": {
+    "黑黑黑黑莲": 20
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "wall_elapsed_sec": 5.15,
+    "throughput_fps": 3.88,
+    "latency_mean_ms": 244.76,
+    "latency_p50_ms": 228.03,
+    "latency_p95_ms": 296.26,
+    "latency_p99_ms": 368.76,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 2.13,
+      "stage_ms": 24.32,
+      "hp_ms": 36.57,
+      "gold_ms": 26.89,
+      "level_ms": 24.99,
+      "shop_ms": 105.08
+    },
+    "rss_memory_mean_mb": 214.4,
+    "rss_memory_peak_mb": 215.6,
+    "process_cpu_percent": 209.9
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "level": {
+      "name": "level",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "hp": {
+      "name": "hp",
+      "total": 20,
+      "correct": 17,
+      "rejected": 0,
+      "wrong": 3,
+      "accuracy": 0.85,
+      "rejection_rate": 0.0,
+      "error_rate": 0.15,
+      "precision_on_predicted": 0.85,
+      "sample_failures": [
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 133.2,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s02_t0133.jpg",
+          "gt": 97,
+          "pred": 7,
+          "raw": "gold0_y121:7",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 416.0,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s07_t0416.jpg",
+          "gt": 103,
+          "pred": 108,
+          "raw": "gold0_y11:108",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV1kmmdzeEiQ",
+          "author": "黑黑黑黑莲",
+          "timestamp_sec": 472.6,
+          "image_path": "frames/honglian_1/BV1kmmdzeEiQ_s08_t0472.jpg",
+          "gt": 103,
+          "pred": 10,
+          "raw": "gold0_y11:10",
+          "reason": "misrecognized"
+        }
+      ]
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 100,
+      "correct": 100,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 20,
+      "correct": 20,
+      "rejected": 0,
+      "wrong": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    }
+  }
+}

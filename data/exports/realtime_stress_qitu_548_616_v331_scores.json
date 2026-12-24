@@ -1,0 +1,65 @@
+{
+  "refresh": {
+    "gt_count": 17,
+    "detected_matched": 17,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 288.9,
+    "delay_p95_ms": 447.8,
+    "timeout_gt_500ms_count": 1,
+    "timeouts": [
+      {
+        "onset_sec": 565.3,
+        "detected_ts": 565.5,
+        "delay_ms": 508.4
+      }
+    ],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "buy": {
+    "gt_count": 18,
+    "detected_matched": 17,
+    "missed_count": 1,
+    "false_positive_count": 0,
+    "delay_p50_ms": 277.0,
+    "delay_p95_ms": 412.0,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 554.1,
+        "details": "slot1:俄洛伊"
+      }
+    ],
+    "fp_samples": []
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 234.4,
+    "delay_p95_ms": 234.4,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 3,
+    "detected_matched": 3,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 157.7,
+    "delay_p95_ms": 226.9,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "recognizer_sha256": "b0b36abc437a692a6f517d6fcc6a92decfcbec47bdb0657e264a64c895e8c585",
+  "recognizer_version": "v3.3.1",
+  "enable_dirty_roi_cache": true
+}

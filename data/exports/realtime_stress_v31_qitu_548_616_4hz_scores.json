@@ -1,0 +1,103 @@
+{
+  "refresh": {
+    "gt_count": 17,
+    "detected_matched": 15,
+    "missed_count": 2,
+    "false_positive_count": 1,
+    "delay_p50_ms": 319.5,
+    "delay_p95_ms": 717.8,
+    "timeout_gt_500ms_count": 5,
+    "timeouts": [
+      {
+        "onset_sec": 560.3,
+        "detected_ts": 560.8,
+        "delay_ms": 881.9
+      },
+      {
+        "onset_sec": 566.5,
+        "detected_ts": 566.6666,
+        "delay_ms": 647.5
+      },
+      {
+        "onset_sec": 567.8,
+        "detected_ts": 568.0,
+        "delay_ms": 507.4
+      },
+      {
+        "onset_sec": 571.8,
+        "detected_ts": 572.0,
+        "delay_ms": 526.6
+      },
+      {
+        "onset_sec": 573.7,
+        "detected_ts": 573.8666,
+        "delay_ms": 625.9
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "refresh",
+        "onset_sec": 556.2,
+        "details": "->[卡特琳娜,阿狸,加里奥,雷克顿,安妮]"
+      },
+      {
+        "action_type": "refresh",
+        "onset_sec": 560.8,
+        "details": "->[阿狸,安妮,德莱文,奥拉夫,巴德]"
+      }
+    ],
+    "fp_samples": [
+      {
+        "video_ts": 559.7333,
+        "frame_index": 16792,
+        "action_type": "refresh",
+        "details": {
+          "changed_slots": 3
+        },
+        "state_ready_ms": 337.05
+      }
+    ]
+  },
+  "buy": {
+    "gt_count": 17,
+    "detected_matched": 16,
+    "missed_count": 1,
+    "false_positive_count": 0,
+    "delay_p50_ms": 276.9,
+    "delay_p95_ms": 363.9,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 563.6,
+        "details": "slot1:蕾欧娜"
+      }
+    ],
+    "fp_samples": []
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 368.3,
+    "delay_p95_ms": 368.3,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 3,
+    "detected_matched": 3,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 126.6,
+    "delay_p95_ms": 169.3,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  }
+}

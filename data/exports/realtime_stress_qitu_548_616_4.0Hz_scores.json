@@ -1,0 +1,189 @@
+{
+  "refresh": {
+    "gt_count": 17,
+    "detected_matched": 15,
+    "missed_count": 2,
+    "false_positive_count": 1,
+    "delay_p50_ms": 698.9,
+    "delay_p95_ms": 1048.3,
+    "timeout_gt_500ms_count": 12,
+    "timeouts": [
+      {
+        "onset_sec": 551.2,
+        "detected_ts": 551.2,
+        "delay_ms": 732.6
+      },
+      {
+        "onset_sec": 560.3,
+        "detected_ts": 560.8,
+        "delay_ms": 1270.1
+      },
+      {
+        "onset_sec": 562.4,
+        "detected_ts": 562.4,
+        "delay_ms": 676.2
+      },
+      {
+        "onset_sec": 564.3,
+        "detected_ts": 564.2666,
+        "delay_ms": 680.5
+      },
+      {
+        "onset_sec": 565.3,
+        "detected_ts": 565.3333,
+        "delay_ms": 834.6
+      },
+      {
+        "onset_sec": 566.5,
+        "detected_ts": 566.6666,
+        "delay_ms": 887.0
+      },
+      {
+        "onset_sec": 567.8,
+        "detected_ts": 568.0,
+        "delay_ms": 725.0
+      },
+      {
+        "onset_sec": 571.8,
+        "detected_ts": 572.0,
+        "delay_ms": 529.6
+      },
+      {
+        "onset_sec": 573.7,
+        "detected_ts": 573.8666,
+        "delay_ms": 717.4
+      },
+      {
+        "onset_sec": 608.5,
+        "detected_ts": 608.5333,
+        "delay_ms": 698.9
+      },
+      {
+        "onset_sec": 610.6,
+        "detected_ts": 610.9333,
+        "delay_ms": 953.3
+      },
+      {
+        "onset_sec": 612.0,
+        "detected_ts": 612.0,
+        "delay_ms": 672.0
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "refresh",
+        "onset_sec": 556.2,
+        "details": "->[卡特琳娜,阿狸,加里奥,雷克顿,安妮]"
+      },
+      {
+        "action_type": "refresh",
+        "onset_sec": 560.8,
+        "details": "->[阿狸,安妮,德莱文,奥拉夫,巴德]"
+      }
+    ],
+    "fp_samples": [
+      {
+        "video_ts": 559.7333,
+        "frame_index": 16792,
+        "action_type": "refresh",
+        "details": {
+          "changed_slots": 3
+        },
+        "state_ready_ms": 371.97
+      }
+    ]
+  },
+  "buy": {
+    "gt_count": 17,
+    "detected_matched": 16,
+    "missed_count": 1,
+    "false_positive_count": 0,
+    "delay_p50_ms": 593.4,
+    "delay_p95_ms": 1337.0,
+    "timeout_gt_500ms_count": 10,
+    "timeouts": [
+      {
+        "onset_sec": 557.4,
+        "detected_ts": 557.6,
+        "delay_ms": 505.0
+      },
+      {
+        "onset_sec": 562.0,
+        "detected_ts": 563.4666,
+        "delay_ms": 2212.5
+      },
+      {
+        "onset_sec": 563.4,
+        "detected_ts": 563.7333,
+        "delay_ms": 1045.1
+      },
+      {
+        "onset_sec": 567.4,
+        "detected_ts": 567.4666,
+        "delay_ms": 632.8
+      },
+      {
+        "onset_sec": 568.7,
+        "detected_ts": 568.8,
+        "delay_ms": 581.5
+      },
+      {
+        "onset_sec": 587.2,
+        "detected_ts": 587.2,
+        "delay_ms": 605.4
+      },
+      {
+        "onset_sec": 608.05,
+        "detected_ts": 608.2666,
+        "delay_ms": 831.0
+      },
+      {
+        "onset_sec": 609.5,
+        "detected_ts": 609.6,
+        "delay_ms": 1020.6
+      },
+      {
+        "onset_sec": 612.15,
+        "detected_ts": 612.2666,
+        "delay_ms": 755.2
+      },
+      {
+        "onset_sec": 612.15,
+        "detected_ts": 612.2666,
+        "delay_ms": 755.2
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 563.6,
+        "details": "slot1:蕾欧娜"
+      }
+    ],
+    "fp_samples": []
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 463.7,
+    "delay_p95_ms": 463.7,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 3,
+    "detected_matched": 3,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 301.6,
+    "delay_p95_ms": 376.6,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  }
+}

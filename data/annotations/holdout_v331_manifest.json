@@ -1,0 +1,502 @@
+[
+  {
+    "sample_id": "liuxu_1_s00_t0090",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 90.0,
+    "frame_index": 2700,
+    "image_path": "frames_holdout_v331/liuxu_1_s00_t0090.png"
+  },
+  {
+    "sample_id": "liuxu_1_s01_t0126",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 126.12,
+    "frame_index": 3784,
+    "image_path": "frames_holdout_v331/liuxu_1_s01_t0126.png"
+  },
+  {
+    "sample_id": "liuxu_1_s02_t0162",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 162.24,
+    "frame_index": 4867,
+    "image_path": "frames_holdout_v331/liuxu_1_s02_t0162.png"
+  },
+  {
+    "sample_id": "liuxu_1_s03_t0198",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 198.37,
+    "frame_index": 5951,
+    "image_path": "frames_holdout_v331/liuxu_1_s03_t0198.png"
+  },
+  {
+    "sample_id": "liuxu_1_s04_t0234",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 234.49,
+    "frame_index": 7035,
+    "image_path": "frames_holdout_v331/liuxu_1_s04_t0234.png"
+  },
+  {
+    "sample_id": "liuxu_1_s05_t0271",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 270.61,
+    "frame_index": 8118,
+    "image_path": "frames_holdout_v331/liuxu_1_s05_t0271.png"
+  },
+  {
+    "sample_id": "liuxu_1_s06_t0307",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 306.73,
+    "frame_index": 9202,
+    "image_path": "frames_holdout_v331/liuxu_1_s06_t0307.png"
+  },
+  {
+    "sample_id": "liuxu_1_s07_t0343",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 342.86,
+    "frame_index": 10286,
+    "image_path": "frames_holdout_v331/liuxu_1_s07_t0343.png"
+  },
+  {
+    "sample_id": "liuxu_1_s08_t0379",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 378.98,
+    "frame_index": 11369,
+    "image_path": "frames_holdout_v331/liuxu_1_s08_t0379.png"
+  },
+  {
+    "sample_id": "liuxu_1_s09_t0415",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 415.1,
+    "frame_index": 12453,
+    "image_path": "frames_holdout_v331/liuxu_1_s09_t0415.png"
+  },
+  {
+    "sample_id": "liuxu_1_s10_t0451",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 451.22,
+    "frame_index": 13537,
+    "image_path": "frames_holdout_v331/liuxu_1_s10_t0451.png"
+  },
+  {
+    "sample_id": "liuxu_1_s11_t0487",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 487.35,
+    "frame_index": 14620,
+    "image_path": "frames_holdout_v331/liuxu_1_s11_t0487.png"
+  },
+  {
+    "sample_id": "liuxu_1_s12_t0523",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 523.47,
+    "frame_index": 15704,
+    "image_path": "frames_holdout_v331/liuxu_1_s12_t0523.png"
+  },
+  {
+    "sample_id": "liuxu_1_s13_t0560",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 559.59,
+    "frame_index": 16788,
+    "image_path": "frames_holdout_v331/liuxu_1_s13_t0560.png"
+  },
+  {
+    "sample_id": "liuxu_1_s14_t0596",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 595.71,
+    "frame_index": 17871,
+    "image_path": "frames_holdout_v331/liuxu_1_s14_t0596.png"
+  },
+  {
+    "sample_id": "liuxu_1_s15_t0632",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 631.84,
+    "frame_index": 18955,
+    "image_path": "frames_holdout_v331/liuxu_1_s15_t0632.png"
+  },
+  {
+    "sample_id": "liuxu_1_s16_t0668",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 667.96,
+    "frame_index": 20039,
+    "image_path": "frames_holdout_v331/liuxu_1_s16_t0668.png"
+  },
+  {
+    "sample_id": "liuxu_1_s17_t0704",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 704.08,
+    "frame_index": 21122,
+    "image_path": "frames_holdout_v331/liuxu_1_s17_t0704.png"
+  },
+  {
+    "sample_id": "liuxu_1_s18_t0740",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 740.2,
+    "frame_index": 22206,
+    "image_path": "frames_holdout_v331/liuxu_1_s18_t0740.png"
+  },
+  {
+    "sample_id": "liuxu_1_s19_t0776",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 776.33,
+    "frame_index": 23290,
+    "image_path": "frames_holdout_v331/liuxu_1_s19_t0776.png"
+  },
+  {
+    "sample_id": "liuxu_1_s20_t0812",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 812.45,
+    "frame_index": 24373,
+    "image_path": "frames_holdout_v331/liuxu_1_s20_t0812.png"
+  },
+  {
+    "sample_id": "liuxu_1_s21_t0849",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 848.57,
+    "frame_index": 25457,
+    "image_path": "frames_holdout_v331/liuxu_1_s21_t0849.png"
+  },
+  {
+    "sample_id": "liuxu_1_s22_t0885",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 884.69,
+    "frame_index": 26541,
+    "image_path": "frames_holdout_v331/liuxu_1_s22_t0885.png"
+  },
+  {
+    "sample_id": "liuxu_1_s23_t0921",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 920.82,
+    "frame_index": 27624,
+    "image_path": "frames_holdout_v331/liuxu_1_s23_t0921.png"
+  },
+  {
+    "sample_id": "liuxu_1_s24_t0957",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 956.94,
+    "frame_index": 28708,
+    "image_path": "frames_holdout_v331/liuxu_1_s24_t0957.png"
+  },
+  {
+    "sample_id": "liuxu_1_s25_t0993",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 993.06,
+    "frame_index": 29792,
+    "image_path": "frames_holdout_v331/liuxu_1_s25_t0993.png"
+  },
+  {
+    "sample_id": "liuxu_1_s26_t1029",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1029.18,
+    "frame_index": 30876,
+    "image_path": "frames_holdout_v331/liuxu_1_s26_t1029.png"
+  },
+  {
+    "sample_id": "liuxu_1_s27_t1065",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1065.31,
+    "frame_index": 31959,
+    "image_path": "frames_holdout_v331/liuxu_1_s27_t1065.png"
+  },
+  {
+    "sample_id": "liuxu_1_s28_t1101",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1101.43,
+    "frame_index": 33043,
+    "image_path": "frames_holdout_v331/liuxu_1_s28_t1101.png"
+  },
+  {
+    "sample_id": "liuxu_1_s29_t1138",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1137.55,
+    "frame_index": 34127,
+    "image_path": "frames_holdout_v331/liuxu_1_s29_t1138.png"
+  },
+  {
+    "sample_id": "liuxu_1_s30_t1174",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1173.67,
+    "frame_index": 35210,
+    "image_path": "frames_holdout_v331/liuxu_1_s30_t1174.png"
+  },
+  {
+    "sample_id": "liuxu_1_s31_t1210",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1209.8,
+    "frame_index": 36294,
+    "image_path": "frames_holdout_v331/liuxu_1_s31_t1210.png"
+  },
+  {
+    "sample_id": "liuxu_1_s32_t1246",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1245.92,
+    "frame_index": 37378,
+    "image_path": "frames_holdout_v331/liuxu_1_s32_t1246.png"
+  },
+  {
+    "sample_id": "liuxu_1_s33_t1282",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1282.04,
+    "frame_index": 38461,
+    "image_path": "frames_holdout_v331/liuxu_1_s33_t1282.png"
+  },
+  {
+    "sample_id": "liuxu_1_s34_t1318",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1318.16,
+    "frame_index": 39545,
+    "image_path": "frames_holdout_v331/liuxu_1_s34_t1318.png"
+  },
+  {
+    "sample_id": "liuxu_1_s35_t1354",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1354.29,
+    "frame_index": 40629,
+    "image_path": "frames_holdout_v331/liuxu_1_s35_t1354.png"
+  },
+  {
+    "sample_id": "liuxu_1_s36_t1390",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1390.41,
+    "frame_index": 41712,
+    "image_path": "frames_holdout_v331/liuxu_1_s36_t1390.png"
+  },
+  {
+    "sample_id": "liuxu_1_s37_t1427",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1426.53,
+    "frame_index": 42796,
+    "image_path": "frames_holdout_v331/liuxu_1_s37_t1427.png"
+  },
+  {
+    "sample_id": "liuxu_1_s38_t1463",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1462.65,
+    "frame_index": 43880,
+    "image_path": "frames_holdout_v331/liuxu_1_s38_t1463.png"
+  },
+  {
+    "sample_id": "liuxu_1_s39_t1499",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1498.78,
+    "frame_index": 44963,
+    "image_path": "frames_holdout_v331/liuxu_1_s39_t1499.png"
+  },
+  {
+    "sample_id": "liuxu_1_s40_t1535",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1534.9,
+    "frame_index": 46047,
+    "image_path": "frames_holdout_v331/liuxu_1_s40_t1535.png"
+  },
+  {
+    "sample_id": "liuxu_1_s41_t1571",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1571.02,
+    "frame_index": 47131,
+    "image_path": "frames_holdout_v331/liuxu_1_s41_t1571.png"
+  },
+  {
+    "sample_id": "liuxu_1_s42_t1607",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1607.14,
+    "frame_index": 48214,
+    "image_path": "frames_holdout_v331/liuxu_1_s42_t1607.png"
+  },
+  {
+    "sample_id": "liuxu_1_s43_t1643",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1643.27,
+    "frame_index": 49298,
+    "image_path": "frames_holdout_v331/liuxu_1_s43_t1643.png"
+  },
+  {
+    "sample_id": "liuxu_1_s44_t1679",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1679.39,
+    "frame_index": 50382,
+    "image_path": "frames_holdout_v331/liuxu_1_s44_t1679.png"
+  },
+  {
+    "sample_id": "liuxu_1_s45_t1716",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1715.51,
+    "frame_index": 51465,
+    "image_path": "frames_holdout_v331/liuxu_1_s45_t1716.png"
+  },
+  {
+    "sample_id": "liuxu_1_s46_t1752",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1751.63,
+    "frame_index": 52549,
+    "image_path": "frames_holdout_v331/liuxu_1_s46_t1752.png"
+  },
+  {
+    "sample_id": "liuxu_1_s47_t1788",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1787.76,
+    "frame_index": 53633,
+    "image_path": "frames_holdout_v331/liuxu_1_s47_t1788.png"
+  },
+  {
+    "sample_id": "liuxu_1_s48_t1824",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1823.88,
+    "frame_index": 54716,
+    "image_path": "frames_holdout_v331/liuxu_1_s48_t1824.png"
+  },
+  {
+    "sample_id": "liuxu_1_s49_t1860",
+    "video_id": "liuxu_1",
+    "bvid": "BV1rKC7z5E81",
+    "author": "柳絮Sz",
+    "split": "test",
+    "timestamp_sec": 1860.0,
+    "frame_index": 55800,
+    "image_path": "frames_holdout_v331/liuxu_1_s49_t1860.png"
+  }
+]

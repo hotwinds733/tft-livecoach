@@ -1,0 +1,15 @@
+[
+  {"action_type": "refresh", "onset_sec": 1977.00, "details": "free_shop->[阿木木,凯南,烬,厄运小姐,阿木木]"},
+  {"action_type": "buy", "onset_sec": 1978.00, "details": "slot3:厄运小姐"},
+  {"action_type": "level_up", "onset_sec": 1992.60, "details": "9->10"},
+  {"action_type": "refresh", "onset_sec": 1996.50, "details": "->[芮尔,蔚,奈德丽,弗拉基米尔,梅尔]"},
+  {"action_type": "buy", "onset_sec": 1997.50, "details": "slot0:芮尔"},
+  {"action_type": "refresh", "onset_sec": 1998.40, "details": "->[约里克,迦娜,巴德,伊莉丝,格雷福斯]"},
+  {"action_type": "buy", "onset_sec": 1999.30, "details": "slot1:迦娜"},
+  {"action_type": "refresh", "onset_sec": 1999.50, "details": "->[巴德,拉克丝,奎桑提,约里克,约里克]"},
+  {"action_type": "buy", "onset_sec": 2000.50, "details": "slot2:奎桑提"},
+  {"action_type": "refresh", "onset_sec": 2000.70, "details": "->[厄运小姐,德莱文,奈德丽,赛娜,崔斯特]"},
+  {"action_type": "buy", "onset_sec": 2001.50, "details": "slot4:崔斯特"},
+  {"action_type": "buy", "onset_sec": 2002.50, "details": "slot0:厄运小姐"},
+  {"action_type": "refresh", "onset_sec": 2004.10, "details": "->[布隆,洛克,梅尔,阿罗拉,蔚]"}
+]

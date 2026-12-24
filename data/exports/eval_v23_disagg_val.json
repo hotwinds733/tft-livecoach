@@ -1,0 +1,3427 @@
+{
+  "split": "test",
+  "num_frames": 50,
+  "per_video_counts": {
+    "BV13QmozDEdh": 25,
+    "BV1snmRzPENb": 25
+  },
+  "per_author_counts": {
+    "图慎超了": 25,
+    "云顶小广z": 25
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "timing_stop_point": "single_frame_state_ready (excludes UI render; read_ms reported separately)",
+    "wall_elapsed_sec": 12.46,
+    "throughput_fps": 4.01,
+    "read_mean_ms": 8.93,
+    "latency_mean_ms": 240.02,
+    "latency_p50_ms": 226.76,
+    "latency_p95_ms": 424.32,
+    "latency_p99_ms": 565.65,
+    "read_plus_infer_p95_ms": 433.12,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 1.16,
+      "stage_ms": 32.71,
+      "hp_ms": 55.51,
+      "gold_ms": 21.34,
+      "level_ms": 19.86,
+      "shop_ms": 95.24
+    },
+    "rss_memory_mean_mb": 203.9,
+    "rss_memory_peak_mb": 204.4,
+    "process_cpu_percent": 213.6
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 50,
+      "correct": 50,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 50,
+      "correct": 49,
+      "rejected": 1,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 0.98,
+      "rejection_rate": 0.02,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "gt": 0,
+          "pred": null,
+          "raw": "0 | o",
+          "reason": "rejected:gold_not_readable"
+        }
+      ]
+    },
+    "level": {
+      "name": "level",
+      "total": 50,
+      "correct": 50,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "hp": {
+      "name": "hp",
+      "total": 50,
+      "correct": 45,
+      "rejected": 5,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 0.9,
+      "rejection_rate": 0.1,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "gt": 52,
+          "pred": null,
+          "raw": "gold0_y330:一 | gold0_y330:# | gold1_y4:不是 | gold1_y4:不不是回 | gold1_y4:怀足",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 987.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s12_t0987.jpg",
+          "gt": 52,
+          "pred": null,
+          "raw": "gold0_y324:张厂 | pinned_top:不是口 | pinned_top:不是回 | pinned_top:体是！",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1066.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s13_t1066.jpg",
+          "gt": 41,
+          "pred": null,
+          "raw": "gold0_y130:4 | gold0_y130:1 | gold0_y130:\" | gold1_y6:不是 | gold1_y6:不是回 | gold1_y6:你足",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1224.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s15_t1224.jpg",
+          "gt": 41,
+          "pred": null,
+          "raw": "gold0_y325:一张席厂 | gold0_y325:张席厂 | pinned_top:不是口 | pinned_top:不是口 | pinned_top:你是！",
+          "reason": "rejected:player_hp_pill_not_confident"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1934.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s24_t1934.jpg",
+          "gt": 6,
+          "pred": null,
+          "raw": "gold0_y68:# | pinned_top:可轩装口 | pinned_top:可肝装口 | pinned_top:可肝糖、",
+          "reason": "rejected:player_hp_pill_not_confident"
+        }
+      ]
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 250,
+      "correct": 242,
+      "rejected": 7,
+      "wrong": 1,
+      "excluded": 0,
+      "accuracy": 0.968,
+      "rejection_rate": 0.028,
+      "error_rate": 0.004,
+      "precision_on_predicted": 0.9959,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "slot": 1,
+          "gt": "瑟提",
+          "pred": "UNKNOWN",
+          "ocr": "琴提",
+          "reason": "low_confidence_or_occluded"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "slot": 3,
+          "gt": "UNKNOWN",
+          "pred": "EMPTY",
+          "ocr": "",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "slot": 1,
+          "gt": "芮尔",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "low_confidence_or_occluded"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 0,
+          "gt": "贾克斯",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 1,
+          "gt": "卡特琳娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 2,
+          "gt": "凯南",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        }
+      ]
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 50,
+      "correct": 46,
+      "rejected": 3,
+      "wrong": 1,
+      "excluded": 0,
+      "accuracy": 0.92,
+      "rejection_rate": 0.06,
+      "error_rate": 0.02,
+      "precision_on_predicted": 0.9787,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "瑟提",
+              "pred": "UNKNOWN",
+              "ocr": "琴提"
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "diffs": [
+            {
+              "slot": 3,
+              "gt": "UNKNOWN",
+              "pred": "EMPTY",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "芮尔",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "贾克斯",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "凯南",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        }
+      ]
+    },
+    "shop_visible_champ": {
+      "name": "shop_visible_champ",
+      "total": 154,
+      "correct": 149,
+      "rejected": 5,
+      "wrong": 0,
+      "excluded": 96,
+      "accuracy": 0.9675,
+      "rejection_rate": 0.0325,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "slot": 1,
+          "gt": "瑟提",
+          "pred": "UNKNOWN",
+          "ocr": "琴提",
+          "reason": "low_confidence_or_occluded"
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "slot": 1,
+          "gt": "芮尔",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "low_confidence_or_occluded"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 0,
+          "gt": "贾克斯",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 1,
+          "gt": "卡特琳娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 2,
+          "gt": "凯南",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        }
+      ]
+    },
+    "shop_empty": {
+      "name": "shop_empty",
+      "total": 31,
+      "correct": 29,
+      "rejected": 2,
+      "wrong": 0,
+      "excluded": 219,
+      "accuracy": 0.9355,
+      "rejection_rate": 0.0645,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        }
+      ]
+    },
+    "shop_occluded": {
+      "name": "shop_occluded",
+      "total": 65,
+      "correct": 64,
+      "rejected": 0,
+      "wrong": 1,
+      "excluded": 185,
+      "accuracy": 0.9846,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0154,
+      "precision_on_predicted": 0.9846,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "slot": 3,
+          "gt": "UNKNOWN",
+          "pred": "EMPTY",
+          "ocr": "",
+          "reason": "occluded_false_positive"
+        }
+      ]
+    },
+    "shop_all5_strict_visible": {
+      "name": "shop_all5_strict_visible",
+      "total": 37,
+      "correct": 34,
+      "rejected": 3,
+      "wrong": 0,
+      "excluded": 13,
+      "accuracy": 0.9189,
+      "rejection_rate": 0.0811,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "瑟提",
+              "pred": "UNKNOWN",
+              "ocr": "琴提"
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "芮尔",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "贾克斯",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "凯南",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        }
+      ]
+    },
+    "shop_all5_all_nonnull": {
+      "name": "shop_all5_all_nonnull",
+      "total": 50,
+      "correct": 46,
+      "rejected": 3,
+      "wrong": 1,
+      "excluded": 0,
+      "accuracy": 0.92,
+      "rejection_rate": 0.06,
+      "error_rate": 0.02,
+      "precision_on_predicted": 0.9787,
+      "sample_failures": [
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 513.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "瑟提",
+              "pred": "UNKNOWN",
+              "ocr": "琴提"
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 908.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+          "diffs": [
+            {
+              "slot": 3,
+              "gt": "UNKNOWN",
+              "pred": "EMPTY",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV13QmozDEdh",
+          "author": "图慎超了",
+          "timestamp_sec": 1776.0,
+          "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+          "diffs": [
+            {
+              "slot": 1,
+              "gt": "芮尔",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1snmRzPENb",
+          "author": "云顶小广z",
+          "timestamp_sec": 204.0,
+          "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "贾克斯",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "凯南",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "per_author_metrics": {
+    "图慎超了": {
+      "stage": {
+        "name": "stage",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "gold": {
+        "name": "gold",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "level": {
+        "name": "level",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "hp": {
+        "name": "hp",
+        "total": 25,
+        "correct": 20,
+        "rejected": 5,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.8,
+        "rejection_rate": 0.2,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 908.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+            "gt": 52,
+            "pred": null,
+            "raw": "gold0_y330:一 | gold0_y330:# | gold1_y4:不是 | gold1_y4:不不是回 | gold1_y4:怀足",
+            "reason": "rejected:player_hp_pill_not_confident"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 987.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s12_t0987.jpg",
+            "gt": 52,
+            "pred": null,
+            "raw": "gold0_y324:张厂 | pinned_top:不是口 | pinned_top:不是回 | pinned_top:体是！",
+            "reason": "rejected:player_hp_pill_not_confident"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1066.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s13_t1066.jpg",
+            "gt": 41,
+            "pred": null,
+            "raw": "gold0_y130:4 | gold0_y130:1 | gold0_y130:\" | gold1_y6:不是 | gold1_y6:不是回 | gold1_y6:你足",
+            "reason": "rejected:player_hp_pill_not_confident"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1224.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s15_t1224.jpg",
+            "gt": 41,
+            "pred": null,
+            "raw": "gold0_y325:一张席厂 | gold0_y325:张席厂 | pinned_top:不是口 | pinned_top:不是口 | pinned_top:你是！",
+            "reason": "rejected:player_hp_pill_not_confident"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1934.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s24_t1934.jpg",
+            "gt": 6,
+            "pred": null,
+            "raw": "gold0_y68:# | pinned_top:可轩装口 | pinned_top:可肝装口 | pinned_top:可肝糖、",
+            "reason": "rejected:player_hp_pill_not_confident"
+          }
+        ]
+      },
+      "shop_slot": {
+        "name": "shop_slot",
+        "total": 125,
+        "correct": 122,
+        "rejected": 2,
+        "wrong": 1,
+        "excluded": 0,
+        "accuracy": 0.976,
+        "rejection_rate": 0.016,
+        "error_rate": 0.008,
+        "precision_on_predicted": 0.9919,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 513.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+            "slot": 1,
+            "gt": "瑟提",
+            "pred": "UNKNOWN",
+            "ocr": "琴提",
+            "reason": "low_confidence_or_occluded"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 908.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+            "slot": 3,
+            "gt": "UNKNOWN",
+            "pred": "EMPTY",
+            "ocr": "",
+            "reason": "misrecognized"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1776.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+            "slot": 1,
+            "gt": "芮尔",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "low_confidence_or_occluded"
+          }
+        ]
+      },
+      "shop_all5": {
+        "name": "shop_all5",
+        "total": 25,
+        "correct": 22,
+        "rejected": 2,
+        "wrong": 1,
+        "excluded": 0,
+        "accuracy": 0.88,
+        "rejection_rate": 0.08,
+        "error_rate": 0.04,
+        "precision_on_predicted": 0.9565,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 513.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+            "diffs": [
+              {
+                "slot": 1,
+                "gt": "瑟提",
+                "pred": "UNKNOWN",
+                "ocr": "琴提"
+              }
+            ]
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 908.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+            "diffs": [
+              {
+                "slot": 3,
+                "gt": "UNKNOWN",
+                "pred": "EMPTY",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1776.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+            "diffs": [
+              {
+                "slot": 1,
+                "gt": "芮尔",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      },
+      "shop_visible_champ": {
+        "name": "shop_visible_champ",
+        "total": 82,
+        "correct": 80,
+        "rejected": 2,
+        "wrong": 0,
+        "excluded": 43,
+        "accuracy": 0.9756,
+        "rejection_rate": 0.0244,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 513.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+            "slot": 1,
+            "gt": "瑟提",
+            "pred": "UNKNOWN",
+            "ocr": "琴提",
+            "reason": "low_confidence_or_occluded"
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1776.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+            "slot": 1,
+            "gt": "芮尔",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "low_confidence_or_occluded"
+          }
+        ]
+      },
+      "shop_empty": {
+        "name": "shop_empty",
+        "total": 13,
+        "correct": 13,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 112,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_occluded": {
+        "name": "shop_occluded",
+        "total": 30,
+        "correct": 29,
+        "rejected": 0,
+        "wrong": 1,
+        "excluded": 95,
+        "accuracy": 0.9667,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0333,
+        "precision_on_predicted": 0.9667,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 908.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+            "slot": 3,
+            "gt": "UNKNOWN",
+            "pred": "EMPTY",
+            "ocr": "",
+            "reason": "occluded_false_positive"
+          }
+        ]
+      },
+      "shop_all5_strict_visible": {
+        "name": "shop_all5_strict_visible",
+        "total": 19,
+        "correct": 17,
+        "rejected": 2,
+        "wrong": 0,
+        "excluded": 6,
+        "accuracy": 0.8947,
+        "rejection_rate": 0.1053,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 513.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+            "diffs": [
+              {
+                "slot": 1,
+                "gt": "瑟提",
+                "pred": "UNKNOWN",
+                "ocr": "琴提"
+              }
+            ]
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1776.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+            "diffs": [
+              {
+                "slot": 1,
+                "gt": "芮尔",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      },
+      "shop_all5_all_nonnull": {
+        "name": "shop_all5_all_nonnull",
+        "total": 25,
+        "correct": 22,
+        "rejected": 2,
+        "wrong": 1,
+        "excluded": 0,
+        "accuracy": 0.88,
+        "rejection_rate": 0.08,
+        "error_rate": 0.04,
+        "precision_on_predicted": 0.9565,
+        "sample_failures": [
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 513.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+            "diffs": [
+              {
+                "slot": 1,
+                "gt": "瑟提",
+                "pred": "UNKNOWN",
+                "ocr": "琴提"
+              }
+            ]
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 908.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+            "diffs": [
+              {
+                "slot": 3,
+                "gt": "UNKNOWN",
+                "pred": "EMPTY",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV13QmozDEdh",
+            "author": "图慎超了",
+            "timestamp_sec": 1776.0,
+            "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+            "diffs": [
+              {
+                "slot": 1,
+                "gt": "芮尔",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "云顶小广z": {
+      "stage": {
+        "name": "stage",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "gold": {
+        "name": "gold",
+        "total": 25,
+        "correct": 24,
+        "rejected": 1,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.96,
+        "rejection_rate": 0.04,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "gt": 0,
+            "pred": null,
+            "raw": "0 | o",
+            "reason": "rejected:gold_not_readable"
+          }
+        ]
+      },
+      "level": {
+        "name": "level",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "hp": {
+        "name": "hp",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_slot": {
+        "name": "shop_slot",
+        "total": 125,
+        "correct": 120,
+        "rejected": 5,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.96,
+        "rejection_rate": 0.04,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 0,
+            "gt": "贾克斯",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 1,
+            "gt": "卡特琳娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 2,
+            "gt": "凯南",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 3,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 4,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          }
+        ]
+      },
+      "shop_all5": {
+        "name": "shop_all5",
+        "total": 25,
+        "correct": 24,
+        "rejected": 1,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.96,
+        "rejection_rate": 0.04,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "贾克斯",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "卡特琳娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "凯南",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      },
+      "shop_visible_champ": {
+        "name": "shop_visible_champ",
+        "total": 72,
+        "correct": 69,
+        "rejected": 3,
+        "wrong": 0,
+        "excluded": 53,
+        "accuracy": 0.9583,
+        "rejection_rate": 0.0417,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 0,
+            "gt": "贾克斯",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 1,
+            "gt": "卡特琳娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 2,
+            "gt": "凯南",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          }
+        ]
+      },
+      "shop_empty": {
+        "name": "shop_empty",
+        "total": 18,
+        "correct": 16,
+        "rejected": 2,
+        "wrong": 0,
+        "excluded": 107,
+        "accuracy": 0.8889,
+        "rejection_rate": 0.1111,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 3,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "slot": 4,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          }
+        ]
+      },
+      "shop_occluded": {
+        "name": "shop_occluded",
+        "total": 35,
+        "correct": 35,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 90,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_all5_strict_visible": {
+        "name": "shop_all5_strict_visible",
+        "total": 18,
+        "correct": 17,
+        "rejected": 1,
+        "wrong": 0,
+        "excluded": 7,
+        "accuracy": 0.9444,
+        "rejection_rate": 0.0556,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "贾克斯",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "卡特琳娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "凯南",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      },
+      "shop_all5_all_nonnull": {
+        "name": "shop_all5_all_nonnull",
+        "total": 25,
+        "correct": 24,
+        "rejected": 1,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.96,
+        "rejection_rate": 0.04,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1snmRzPENb",
+            "author": "云顶小广z",
+            "timestamp_sec": 204.0,
+            "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "贾克斯",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "卡特琳娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "凯南",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "frame_predictions": [
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 40.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s00_t0040.jpg",
+      "read_ms": 9.7,
+      "infer_ms": 280.73,
+      "gt": {
+        "stage": "2-1",
+        "gold": 6,
+        "level": 3,
+        "hp": 100,
+        "shop": [
+          "EMPTY",
+          "佐伊",
+          "内瑟斯",
+          "奥拉夫",
+          "奥拉夫"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": 6,
+        "level": 3,
+        "hp": 100,
+        "shop": [
+          "EMPTY",
+          "佐伊",
+          "内瑟斯",
+          "奥拉夫",
+          "奥拉夫"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "6",
+        "level": "了级",
+        "hp": "gold1_y385:100"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 118.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s01_t0118.jpg",
+      "read_ms": 9.73,
+      "infer_ms": 225.69,
+      "gt": {
+        "stage": "2-2",
+        "gold": 12,
+        "level": 3,
+        "hp": 96,
+        "shop": [
+          "卡尔萨斯",
+          "卡特琳娜",
+          "卢锡安",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-2",
+        "gold": 12,
+        "level": 3,
+        "hp": 96,
+        "shop": [
+          "卡尔萨斯",
+          "卡特琳娜",
+          "卢锡安",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "2-2",
+        "gold": "12",
+        "level": "了级",
+        "hp": "gold0_y328:96"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 197.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s02_t0197.jpg",
+      "read_ms": 9.7,
+      "infer_ms": 205.0,
+      "gt": {
+        "stage": "2-3",
+        "gold": 20,
+        "level": 4,
+        "hp": 90,
+        "shop": [
+          "卡蜜尔",
+          "凯隐",
+          "内瑟斯",
+          "塔里克",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 20,
+        "level": 4,
+        "hp": 90,
+        "shop": [
+          "卡蜜尔",
+          "凯隐",
+          "内瑟斯",
+          "塔里克",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "20",
+        "level": "4级",
+        "hp": "gold0_y386:90"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 276.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s03_t0276.jpg",
+      "read_ms": 9.41,
+      "infer_ms": 336.96,
+      "gt": {
+        "stage": "2-5",
+        "gold": 28,
+        "level": 4,
+        "hp": 86,
+        "shop": [
+          "卡特琳娜",
+          "芸阿娜",
+          "莎弥拉",
+          "纳尔",
+          "斯维因"
+        ]
+      },
+      "pred": {
+        "stage": "2-5",
+        "gold": 28,
+        "level": 4,
+        "hp": 86,
+        "shop": [
+          "卡特琳娜",
+          "芸阿娜",
+          "莎弥拉",
+          "纳尔",
+          "斯维因"
+        ]
+      },
+      "raw": {
+        "stage": "2-5",
+        "gold": "28",
+        "level": "4级",
+        "hp": "gold0_y328:86"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 355.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s04_t0355.jpg",
+      "read_ms": 9.46,
+      "infer_ms": 179.01,
+      "gt": {
+        "stage": "2-6",
+        "gold": 37,
+        "level": 4,
+        "hp": 82,
+        "shop": [
+          "卡特琳娜",
+          "莎弥拉",
+          "EMPTY",
+          "EMPTY",
+          "卡特琳娜"
+        ]
+      },
+      "pred": {
+        "stage": "2-6",
+        "gold": 37,
+        "level": 4,
+        "hp": 82,
+        "shop": [
+          "卡特琳娜",
+          "莎弥拉",
+          "EMPTY",
+          "EMPTY",
+          "卡特琳娜"
+        ]
+      },
+      "raw": {
+        "stage": "2-6",
+        "gold": "37",
+        "level": "4级",
+        "hp": "gold0_y332:82"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 434.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s05_t0434.jpg",
+      "read_ms": 8.39,
+      "infer_ms": 249.95,
+      "gt": {
+        "stage": "3-1",
+        "gold": 53,
+        "level": 5,
+        "hp": 75,
+        "shop": [
+          "卡特琳娜",
+          "卡莎",
+          "凯隐",
+          "EMPTY",
+          "布隆"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 53,
+        "level": 5,
+        "hp": 75,
+        "shop": [
+          "卡特琳娜",
+          "卡莎",
+          "凯隐",
+          "EMPTY",
+          "布隆"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "53",
+        "level": "5级",
+        "hp": "gold0_y332:75"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 513.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s06_t0513.jpg",
+      "read_ms": 10.03,
+      "infer_ms": 245.97,
+      "gt": {
+        "stage": "3-2",
+        "gold": 14,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "塔里克",
+          "瑟提",
+          "EMPTY",
+          "赛娜",
+          "玛尔扎哈"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 14,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "塔里克",
+          "UNKNOWN",
+          "EMPTY",
+          "赛娜",
+          "玛尔扎哈"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "14",
+        "level": "6级",
+        "hp": "gold0_y329:64"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 592.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s07_t0592.jpg",
+      "read_ms": 7.89,
+      "infer_ms": 253.3,
+      "gt": {
+        "stage": "UNKNOWN",
+        "gold": 11,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "EMPTY",
+          "约里克",
+          "烈娜塔·戈拉斯克",
+          "莎弥拉",
+          "莉莉娅"
+        ]
+      },
+      "pred": {
+        "stage": "UNKNOWN",
+        "gold": 11,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "EMPTY",
+          "约里克",
+          "烈娜塔·戈拉斯克",
+          "莎弥拉",
+          "莉莉娅"
+        ]
+      },
+      "raw": {
+        "stage": "个棱彩 | 个棱彩 | 4个棱彩 | 彩",
+        "gold": "11",
+        "level": "6级",
+        "hp": "gold0_y326:64"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 671.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s08_t0671.jpg",
+      "read_ms": 9.42,
+      "infer_ms": 307.01,
+      "gt": {
+        "stage": "3-5",
+        "gold": 21,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "佐伊",
+          "内瑟斯",
+          "卡特琳娜",
+          "烬",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 21,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "佐伊",
+          "内瑟斯",
+          "卡特琳娜",
+          "烬",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "21",
+        "level": "6级",
+        "hp": "gold1_y228:64"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 750.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s09_t0750.jpg",
+      "read_ms": 9.36,
+      "infer_ms": 363.0,
+      "gt": {
+        "stage": "3-6",
+        "gold": 30,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "俄洛伊",
+          "阿木木",
+          "卡蜜尔",
+          "佐伊",
+          "卢锡安"
+        ]
+      },
+      "pred": {
+        "stage": "3-6",
+        "gold": 30,
+        "level": 6,
+        "hp": 64,
+        "shop": [
+          "俄洛伊",
+          "阿木木",
+          "卡蜜尔",
+          "佐伊",
+          "卢锡安"
+        ]
+      },
+      "raw": {
+        "stage": "3-6",
+        "gold": "30",
+        "level": "6级",
+        "hp": "gold1_y174:64"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 829.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s10_t0829.jpg",
+      "read_ms": 8.14,
+      "infer_ms": 107.47,
+      "gt": {
+        "stage": "4-1",
+        "gold": 50,
+        "level": 6,
+        "hp": 52,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": 50,
+        "level": 6,
+        "hp": 52,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "50",
+        "level": "6级",
+        "hp": "gold1_y175:52"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 908.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s11_t0908.jpg",
+      "read_ms": 7.46,
+      "infer_ms": 604.73,
+      "gt": {
+        "stage": "4-2",
+        "gold": "UNKNOWN",
+        "level": 6,
+        "hp": 52,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": "UNKNOWN",
+        "level": 6,
+        "hp": "UNKNOWN",
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "EMPTY",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "",
+        "level": "6级",
+        "hp": "gold0_y330:一 | gold0_y330:# | gold1_y4:不是 | gold1_y4:不不是回 | gold1_y4:怀足"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 987.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s12_t0987.jpg",
+      "read_ms": 9.11,
+      "infer_ms": 387.44,
+      "gt": {
+        "stage": "4-3",
+        "gold": 59,
+        "level": 6,
+        "hp": 52,
+        "shop": [
+          "卡特琳娜",
+          "韦鲁斯",
+          "俄洛伊",
+          "辛德拉",
+          "伊芙琳"
+        ]
+      },
+      "pred": {
+        "stage": "4-3",
+        "gold": 59,
+        "level": 6,
+        "hp": "UNKNOWN",
+        "shop": [
+          "卡特琳娜",
+          "韦鲁斯",
+          "俄洛伊",
+          "辛德拉",
+          "伊芙琳"
+        ]
+      },
+      "raw": {
+        "stage": "4-3",
+        "gold": "59",
+        "level": "6级",
+        "hp": "gold0_y324:张厂 | pinned_top:不是口 | pinned_top:不是回 | pinned_top:体是！"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1066.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s13_t1066.jpg",
+      "read_ms": 9.84,
+      "infer_ms": 169.23,
+      "gt": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 41,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-4",
+        "gold": "",
+        "level": "",
+        "hp": "gold0_y130:4 | gold0_y130:1 | gold0_y130:\" | gold1_y6:不是 | gold1_y6:不是回 | gold1_y6:你足"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1145.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s14_t1145.jpg",
+      "read_ms": 8.79,
+      "infer_ms": 271.77,
+      "gt": {
+        "stage": "4-5",
+        "gold": 5,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "贾克斯",
+          "辛德拉",
+          "佛耶戈",
+          "阿木木",
+          "瑟提"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 5,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "贾克斯",
+          "辛德拉",
+          "佛耶戈",
+          "阿木木",
+          "瑟提"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "5",
+        "level": "7级",
+        "hp": "gold0_y119:41"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1224.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s15_t1224.jpg",
+      "read_ms": 8.71,
+      "infer_ms": 447.37,
+      "gt": {
+        "stage": "4-6",
+        "gold": 12,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "佐伊",
+          "永恩",
+          "妮蔻",
+          "拉克丝",
+          "亚索"
+        ]
+      },
+      "pred": {
+        "stage": "4-6",
+        "gold": 12,
+        "level": 7,
+        "hp": "UNKNOWN",
+        "shop": [
+          "佐伊",
+          "永恩",
+          "妮蔻",
+          "拉克丝",
+          "亚索"
+        ]
+      },
+      "raw": {
+        "stage": "4-6",
+        "gold": "12",
+        "level": "7级",
+        "hp": "gold0_y325:一张席厂 | gold0_y325:张席厂 | pinned_top:不是口 | pinned_top:不是口 | pinned_top:你是！"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1303.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s16_t1303.jpg",
+      "read_ms": 7.81,
+      "infer_ms": 219.18,
+      "gt": {
+        "stage": "5-2",
+        "gold": 34,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "斯维因",
+          "莉莉娅",
+          "阿木木",
+          "艾克",
+          "贝蕾亚"
+        ]
+      },
+      "pred": {
+        "stage": "5-2",
+        "gold": 34,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "斯维因",
+          "莉莉娅",
+          "阿木木",
+          "艾克",
+          "贝蕾亚"
+        ]
+      },
+      "raw": {
+        "stage": "5-2",
+        "gold": "34",
+        "level": "7级",
+        "hp": "gold0_y16:41"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1382.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s17_t1382.jpg",
+      "read_ms": 9.11,
+      "infer_ms": 524.98,
+      "gt": {
+        "stage": "UNKNOWN",
+        "gold": 10,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "卡尔萨斯",
+          "布隆",
+          "拉克丝",
+          "EMPTY",
+          "蔚"
+        ]
+      },
+      "pred": {
+        "stage": "UNKNOWN",
+        "gold": 10,
+        "level": 7,
+        "hp": 41,
+        "shop": [
+          "卡尔萨斯",
+          "布隆",
+          "拉克丝",
+          "EMPTY",
+          "蔚"
+        ]
+      },
+      "raw": {
+        "stage": "和法爆 | 口法爆 | 和法爆： | 爆？？",
+        "gold": "10",
+        "level": "7级",
+        "hp": "pinned_top:41"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1460.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s18_t1460.jpg",
+      "read_ms": 10.74,
+      "infer_ms": 71.19,
+      "gt": {
+        "stage": "5-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 41,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "5-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 41,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": ". 5-4",
+        "gold": "",
+        "level": "",
+        "hp": "gold0_y10:41"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1539.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s19_t1539.jpg",
+      "read_ms": 6.85,
+      "infer_ms": 249.74,
+      "gt": {
+        "stage": "UNKNOWN",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "UNKNOWN",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "非主 | 非主 | 非主流 | 流垃圾",
+        "gold": "",
+        "level": "1 | 1",
+        "hp": "pinned_top:T"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1618.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s20_t1618.jpg",
+      "read_ms": 8.79,
+      "infer_ms": 254.28,
+      "gt": {
+        "stage": "6-1",
+        "gold": 38,
+        "level": 8,
+        "hp": 41,
+        "shop": [
+          "佛耶戈",
+          "凯南",
+          "雷克顿",
+          "奈德丽",
+          "赛娜"
+        ]
+      },
+      "pred": {
+        "stage": "6-1",
+        "gold": 38,
+        "level": 8,
+        "hp": 41,
+        "shop": [
+          "佛耶戈",
+          "凯南",
+          "雷克顿",
+          "奈德丽",
+          "赛娜"
+        ]
+      },
+      "raw": {
+        "stage": "6-1",
+        "gold": "38",
+        "level": "8级",
+        "hp": "gold0_y14:41"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1697.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s21_t1697.jpg",
+      "read_ms": 10.72,
+      "infer_ms": 327.41,
+      "gt": {
+        "stage": "6-2",
+        "gold": 49,
+        "level": 8,
+        "hp": 41,
+        "shop": [
+          "加里奥",
+          "蕾欧娜",
+          "EMPTY",
+          "洛克",
+          "雷克顿"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 49,
+        "level": 8,
+        "hp": 41,
+        "shop": [
+          "加里奥",
+          "蕾欧娜",
+          "EMPTY",
+          "洛克",
+          "雷克顿"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "49",
+        "level": "8级",
+        "hp": "gold0_y10:41"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1776.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s22_t1776.jpg",
+      "read_ms": 8.9,
+      "infer_ms": 396.16,
+      "gt": {
+        "stage": "UNKNOWN",
+        "gold": 1,
+        "level": 9,
+        "hp": 25,
+        "shop": [
+          "内瑟斯",
+          "芮尔",
+          "洛克",
+          "阿木木",
+          "玛尔扎哈"
+        ]
+      },
+      "pred": {
+        "stage": "UNKNOWN",
+        "gold": 1,
+        "level": 9,
+        "hp": 25,
+        "shop": [
+          "内瑟斯",
+          "UNKNOWN",
+          "洛克",
+          "阿木木",
+          "玛尔扎哈"
+        ]
+      },
+      "raw": {
+        "stage": "6-三 | 6三 | 6真 | 三真伤干",
+        "gold": "1",
+        "level": "9级",
+        "hp": "gold0_y12:25"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1855.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s23_t1855.jpg",
+      "read_ms": 8.04,
+      "infer_ms": 131.08,
+      "gt": {
+        "stage": "UNKNOWN",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 25,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "UNKNOWN",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 25,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "寡妇 | 寡妇 | 件寡妇",
+        "gold": "",
+        "level": "",
+        "hp": "gold0_y12:25"
+      }
+    },
+    {
+      "video_id": "BV13QmozDEdh",
+      "author": "图慎超了",
+      "timestamp_sec": 1934.0,
+      "image_path": "frames/shenchao_1/BV13QmozDEdh_s24_t1934.jpg",
+      "read_ms": 8.8,
+      "infer_ms": 307.38,
+      "gt": {
+        "stage": "6-6",
+        "gold": 1,
+        "level": 9,
+        "hp": 6,
+        "shop": [
+          "梅尔",
+          "悠米",
+          "泽丽",
+          "贝蕾亚",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "6-6",
+        "gold": 1,
+        "level": 9,
+        "hp": "UNKNOWN",
+        "shop": [
+          "梅尔",
+          "悠米",
+          "泽丽",
+          "贝蕾亚",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "6-6",
+        "gold": "1",
+        "level": "9级",
+        "hp": "gold0_y68:# | pinned_top:可轩装口 | pinned_top:可肝装口 | pinned_top:可肝糖、"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 40.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s00_t0040.jpg",
+      "read_ms": 9.05,
+      "infer_ms": 246.89,
+      "gt": {
+        "stage": "1-4",
+        "gold": 10,
+        "level": 3,
+        "hp": 100,
+        "shop": [
+          "伊莉丝",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "芸阿娜"
+        ]
+      },
+      "pred": {
+        "stage": "1-4",
+        "gold": 10,
+        "level": 3,
+        "hp": 100,
+        "shop": [
+          "伊莉丝",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "芸阿娜"
+        ]
+      },
+      "raw": {
+        "stage": "心 | 心 | 忘1 | & 1-4",
+        "gold": "10",
+        "level": "了级",
+        "hp": "gold0_y65:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 122.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s01_t0122.jpg",
+      "read_ms": 9.03,
+      "infer_ms": 193.26,
+      "gt": {
+        "stage": "2-1",
+        "gold": 2,
+        "level": 4,
+        "hp": 100,
+        "shop": [
+          "卡特琳娜",
+          "伊泽瑞尔",
+          "EMPTY",
+          "EMPTY",
+          "吉格斯"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": 2,
+        "level": 4,
+        "hp": 100,
+        "shop": [
+          "卡特琳娜",
+          "伊泽瑞尔",
+          "EMPTY",
+          "EMPTY",
+          "吉格斯"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "2",
+        "level": "4级",
+        "hp": "gold0_y63:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 204.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s02_t0204.jpg",
+      "read_ms": 7.16,
+      "infer_ms": 163.14,
+      "gt": {
+        "stage": "2-2",
+        "gold": 0,
+        "level": 5,
+        "hp": 100,
+        "shop": [
+          "贾克斯",
+          "卡特琳娜",
+          "凯南",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-2",
+        "gold": "UNKNOWN",
+        "level": 5,
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-2",
+        "gold": "0 | o",
+        "level": "5级",
+        "hp": "gold0_y12:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 287.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s03_t0287.jpg",
+      "read_ms": 8.43,
+      "infer_ms": 181.95,
+      "gt": {
+        "stage": "2-3",
+        "gold": 5,
+        "level": 5,
+        "hp": 100,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "拉克丝",
+          "佐伊",
+          "玛尔扎哈"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 5,
+        "level": 5,
+        "hp": 100,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "拉克丝",
+          "佐伊",
+          "玛尔扎哈"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "5",
+        "level": "5级",
+        "hp": "gold0_y12:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 369.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s04_t0369.jpg",
+      "read_ms": 8.57,
+      "infer_ms": 201.35,
+      "gt": {
+        "stage": "2-5",
+        "gold": 16,
+        "level": 5,
+        "hp": 100,
+        "shop": [
+          "EMPTY",
+          "佐伊",
+          "塔里克",
+          "崔丝塔娜",
+          "崔丝塔娜"
+        ]
+      },
+      "pred": {
+        "stage": "2-5",
+        "gold": 16,
+        "level": 5,
+        "hp": 100,
+        "shop": [
+          "EMPTY",
+          "佐伊",
+          "塔里克",
+          "崔丝塔娜",
+          "崔丝塔娜"
+        ]
+      },
+      "raw": {
+        "stage": "2-5",
+        "gold": "16",
+        "level": "5级",
+        "hp": "gold0_y11:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 451.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s05_t0451.jpg",
+      "read_ms": 8.81,
+      "infer_ms": 199.72,
+      "gt": {
+        "stage": "2-6",
+        "gold": 14,
+        "level": 6,
+        "hp": 100,
+        "shop": [
+          "古拉加斯",
+          "EMPTY",
+          "卢锡安",
+          "凯南",
+          "璐璐"
+        ]
+      },
+      "pred": {
+        "stage": "2-6",
+        "gold": 14,
+        "level": 6,
+        "hp": 100,
+        "shop": [
+          "古拉加斯",
+          "EMPTY",
+          "卢锡安",
+          "凯南",
+          "璐璐"
+        ]
+      },
+      "raw": {
+        "stage": "2-6",
+        "gold": "14",
+        "level": "6级",
+        "hp": "gold0_y12:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 534.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s06_t0534.jpg",
+      "read_ms": 12.7,
+      "infer_ms": 227.83,
+      "gt": {
+        "stage": "3-1",
+        "gold": 40,
+        "level": 6,
+        "hp": 100,
+        "shop": [
+          "韦鲁斯",
+          "奇亚娜",
+          "可酷伯",
+          "吉格斯",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 40,
+        "level": 6,
+        "hp": 100,
+        "shop": [
+          "韦鲁斯",
+          "奇亚娜",
+          "可酷伯",
+          "吉格斯",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "40",
+        "level": "6级",
+        "hp": "gold0_y10:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 616.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s07_t0616.jpg",
+      "read_ms": 8.75,
+      "infer_ms": 61.49,
+      "gt": {
+        "stage": "3-2",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "",
+        "level": "",
+        "hp": "gold0_y11:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 698.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s08_t0698.jpg",
+      "read_ms": 7.74,
+      "infer_ms": 210.62,
+      "gt": {
+        "stage": "3-2",
+        "gold": 40,
+        "level": 7,
+        "hp": 100,
+        "shop": [
+          "贾克斯",
+          "奎桑提",
+          "阿狸",
+          "EMPTY",
+          "永恩"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 40,
+        "level": 7,
+        "hp": 100,
+        "shop": [
+          "贾克斯",
+          "奎桑提",
+          "阿狸",
+          "EMPTY",
+          "永恩"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "40",
+        "level": "7级",
+        "hp": "gold0_y10:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 781.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s09_t0781.jpg",
+      "read_ms": 7.51,
+      "infer_ms": 66.86,
+      "gt": {
+        "stage": "3-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "3-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "3-4",
+        "gold": "",
+        "level": "",
+        "hp": "gold0_y13:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 863.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s10_t0863.jpg",
+      "read_ms": 8.92,
+      "infer_ms": 315.34,
+      "gt": {
+        "stage": "3-5",
+        "gold": 20,
+        "level": 8,
+        "hp": 100,
+        "shop": [
+          "佛耶戈",
+          "塔里克",
+          "烬",
+          "辛德拉",
+          "贝蕾亚"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 20,
+        "level": 8,
+        "hp": 100,
+        "shop": [
+          "佛耶戈",
+          "塔里克",
+          "烬",
+          "辛德拉",
+          "贝蕾亚"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "20",
+        "level": "8级",
+        "hp": "gold0_y10:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 945.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s11_t0945.jpg",
+      "read_ms": 9.89,
+      "infer_ms": 222.41,
+      "gt": {
+        "stage": "3-6",
+        "gold": 31,
+        "level": 8,
+        "hp": 100,
+        "shop": [
+          "洛克",
+          "阿狸",
+          "辛德拉",
+          "奎桑提",
+          "佛耶戈"
+        ]
+      },
+      "pred": {
+        "stage": "3-6",
+        "gold": 31,
+        "level": 8,
+        "hp": 100,
+        "shop": [
+          "洛克",
+          "阿狸",
+          "辛德拉",
+          "奎桑提",
+          "佛耶戈"
+        ]
+      },
+      "raw": {
+        "stage": "3-6",
+        "gold": "31",
+        "level": "8级",
+        "hp": "gold0_y13:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1028.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s12_t1028.jpg",
+      "read_ms": 6.74,
+      "infer_ms": 64.97,
+      "gt": {
+        "stage": "4-1",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 100,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "",
+        "level": "",
+        "hp": "gold0_y11:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1110.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s13_t1110.jpg",
+      "read_ms": 8.67,
+      "infer_ms": 230.41,
+      "gt": {
+        "stage": "4-2",
+        "gold": 65,
+        "level": 8,
+        "hp": 100,
+        "shop": [
+          "奎桑提",
+          "努努和威朗普",
+          "辛德拉",
+          "卢锡安",
+          "斯维因"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": 65,
+        "level": 8,
+        "hp": 100,
+        "shop": [
+          "奎桑提",
+          "努努和威朗普",
+          "辛德拉",
+          "卢锡安",
+          "斯维因"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "65",
+        "level": "8级",
+        "hp": "gold0_y11:100"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1192.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s14_t1192.jpg",
+      "read_ms": 8.68,
+      "infer_ms": 118.45,
+      "gt": {
+        "stage": "4-3",
+        "gold": 34,
+        "level": 9,
+        "hp": 88,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-3",
+        "gold": 34,
+        "level": 9,
+        "hp": 88,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-3",
+        "gold": "34",
+        "level": "9级",
+        "hp": "gold0_y12:88"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1275.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s15_t1275.jpg",
+      "read_ms": 8.14,
+      "infer_ms": 211.65,
+      "gt": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 74,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 74,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-4",
+        "gold": "",
+        "level": "",
+        "hp": "pinned_top:74"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1357.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s16_t1357.jpg",
+      "read_ms": 11.6,
+      "infer_ms": 234.4,
+      "gt": {
+        "stage": "4-6",
+        "gold": 60,
+        "level": 9,
+        "hp": 61,
+        "shop": [
+          "奇亚娜",
+          "蔚",
+          "EMPTY",
+          "佛耶戈",
+          "奇亚娜"
+        ]
+      },
+      "pred": {
+        "stage": "4-6",
+        "gold": 60,
+        "level": 9,
+        "hp": 61,
+        "shop": [
+          "奇亚娜",
+          "蔚",
+          "EMPTY",
+          "佛耶戈",
+          "奇亚娜"
+        ]
+      },
+      "raw": {
+        "stage": "4-6",
+        "gold": "60",
+        "level": "9级",
+        "hp": "gold0_y12:61"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1439.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s17_t1439.jpg",
+      "read_ms": 9.25,
+      "infer_ms": 211.42,
+      "gt": {
+        "stage": "4-7",
+        "gold": 11,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "卡蜜尔",
+          "永恩",
+          "梅尔",
+          "拉克丝",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-7",
+        "gold": 11,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "卡蜜尔",
+          "永恩",
+          "梅尔",
+          "拉克丝",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-7",
+        "gold": "11",
+        "level": "10级",
+        "hp": "gold0_y119:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1522.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s18_t1522.jpg",
+      "read_ms": 9.5,
+      "infer_ms": 179.41,
+      "gt": {
+        "stage": "5-1",
+        "gold": 3,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "霞",
+          "EMPTY",
+          "永恩",
+          "EMPTY",
+          "蕾欧娜"
+        ]
+      },
+      "pred": {
+        "stage": "5-1",
+        "gold": 3,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "霞",
+          "EMPTY",
+          "永恩",
+          "EMPTY",
+          "蕾欧娜"
+        ]
+      },
+      "raw": {
+        "stage": "5-1",
+        "gold": "3",
+        "level": "10级",
+        "hp": "gold0_y15:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1604.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s19_t1604.jpg",
+      "read_ms": 10.32,
+      "infer_ms": 198.27,
+      "gt": {
+        "stage": "5-3",
+        "gold": 10,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "烈娜塔·戈拉斯克",
+          "EMPTY",
+          "洛克",
+          "辛德拉",
+          "卡蜜尔"
+        ]
+      },
+      "pred": {
+        "stage": "5-3",
+        "gold": 10,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "烈娜塔·戈拉斯克",
+          "EMPTY",
+          "洛克",
+          "辛德拉",
+          "卡蜜尔"
+        ]
+      },
+      "raw": {
+        "stage": "5-3",
+        "gold": "10",
+        "level": "10级",
+        "hp": "gold0_y16:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1686.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s20_t1686.jpg",
+      "read_ms": 8.15,
+      "infer_ms": 207.31,
+      "gt": {
+        "stage": "5-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 47,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "5-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 47,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "5-4",
+        "gold": "",
+        "level": "",
+        "hp": "pinned_top:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1769.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s21_t1769.jpg",
+      "read_ms": 7.58,
+      "infer_ms": 119.96,
+      "gt": {
+        "stage": "5-5",
+        "gold": 6,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "5-5",
+        "gold": 6,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "5-5",
+        "gold": "6",
+        "level": "10级",
+        "hp": "gold0_y13:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1851.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s22_t1851.jpg",
+      "read_ms": 8.14,
+      "infer_ms": 289.56,
+      "gt": {
+        "stage": "5-6",
+        "gold": 11,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "阿狸",
+          "格雷福斯",
+          "霞",
+          "佐伊",
+          "烬"
+        ]
+      },
+      "pred": {
+        "stage": "5-6",
+        "gold": 11,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "阿狸",
+          "格雷福斯",
+          "霞",
+          "佐伊",
+          "烬"
+        ]
+      },
+      "raw": {
+        "stage": "5-6",
+        "gold": "11",
+        "level": "10级",
+        "hp": "gold0_y11:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 1934.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s23_t1934.jpg",
+      "read_ms": 9.38,
+      "infer_ms": 245.25,
+      "gt": {
+        "stage": "6-1",
+        "gold": 5,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "德莱文",
+          "阿狸",
+          "约里克",
+          "洛",
+          "阿萝拉"
+        ]
+      },
+      "pred": {
+        "stage": "6-1",
+        "gold": 5,
+        "level": 10,
+        "hp": 47,
+        "shop": [
+          "德莱文",
+          "阿狸",
+          "约里克",
+          "洛",
+          "阿萝拉"
+        ]
+      },
+      "raw": {
+        "stage": "6-1",
+        "gold": "5",
+        "level": "10级",
+        "hp": "gold0_y10:47"
+      }
+    },
+    {
+      "video_id": "BV1snmRzPENb",
+      "author": "云顶小广z",
+      "timestamp_sec": 2016.0,
+      "image_path": "frames/xiaoguang_1/BV1snmRzPENb_s24_t2016.jpg",
+      "read_ms": 8.87,
+      "infer_ms": 283.17,
+      "gt": {
+        "stage": "6-2",
+        "gold": 118,
+        "level": 10,
+        "hp": 31,
+        "shop": [
+          "古拉加斯",
+          "约里克",
+          "阿萝拉",
+          "悠米",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 118,
+        "level": 10,
+        "hp": 31,
+        "shop": [
+          "古拉加斯",
+          "约里克",
+          "阿萝拉",
+          "悠米",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "118",
+        "level": "10级",
+        "hp": "gold0_y13:31"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "groups": {
+    "tft-item": {
+      "version": "16.24.1",
+      "unique_icons": 170,
+      "available": 170,
+      "newly_downloaded": 170,
+      "failed_count": 0,
+      "failed_sample": []
+    },
+    "tft-augment": {
+      "version": "16.24.1",
+      "unique_icons": 346,
+      "available": 345,
+      "newly_downloaded": 345,
+      "failed_count": 1,
+      "failed_sample": [
+        [
+          "DA_AllThatShimmers+.png",
+          "HTTP Error 403: Forbidden"
+        ]
+      ]
+    },
+    "tft-trait": {
+      "version": "16.24.1",
+      "unique_icons": 50,
+      "available": 50,
+      "newly_downloaded": 50,
+      "failed_count": 0,
+      "failed_sample": []
+    }
+  }
+}

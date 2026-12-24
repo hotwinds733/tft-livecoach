@@ -1,0 +1,145 @@
+{
+  "refresh": {
+    "gt_count": 17,
+    "detected_matched": 16,
+    "missed_count": 1,
+    "false_positive_count": 1,
+    "delay_p50_ms": 405.5,
+    "delay_p95_ms": 2023.5,
+    "timeout_gt_500ms_count": 7,
+    "timeouts": [
+      {
+        "onset_sec": 560.3,
+        "detected_ts": 560.7666,
+        "delay_ms": 989.1
+      },
+      {
+        "onset_sec": 560.8,
+        "detected_ts": 562.5,
+        "delay_ms": 1982.3
+      },
+      {
+        "onset_sec": 562.4,
+        "detected_ts": 564.2666,
+        "delay_ms": 2147.2
+      },
+      {
+        "onset_sec": 564.3,
+        "detected_ts": 565.5,
+        "delay_ms": 1620.4
+      },
+      {
+        "onset_sec": 565.3,
+        "detected_ts": 566.5,
+        "delay_ms": 1645.4
+      },
+      {
+        "onset_sec": 566.5,
+        "detected_ts": 568.0,
+        "delay_ms": 1757.9
+      },
+      {
+        "onset_sec": 610.6,
+        "detected_ts": 610.7666,
+        "delay_ms": 519.7
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "refresh",
+        "onset_sec": 567.8,
+        "details": "->[斯维因,格雷福斯,希瓦娜,妮蔻,卢锡安]"
+      }
+    ],
+    "fp_samples": [
+      {
+        "video_ts": 559.7666,
+        "frame_index": 16793,
+        "action_type": "refresh",
+        "details": {
+          "changed_slots": 5
+        },
+        "state_ready_ms": 342.79
+      }
+    ]
+  },
+  "buy": {
+    "gt_count": 17,
+    "detected_matched": 16,
+    "missed_count": 1,
+    "false_positive_count": 1,
+    "delay_p50_ms": 319.3,
+    "delay_p95_ms": 1401.8,
+    "timeout_gt_500ms_count": 4,
+    "timeouts": [
+      {
+        "onset_sec": 554.1,
+        "detected_ts": 555.2666,
+        "delay_ms": 1376.5
+      },
+      {
+        "onset_sec": 555.3,
+        "detected_ts": 556.0,
+        "delay_ms": 840.6
+      },
+      {
+        "onset_sec": 556.0,
+        "detected_ts": 557.2666,
+        "delay_ms": 1477.9
+      },
+      {
+        "onset_sec": 557.07,
+        "detected_ts": 557.5,
+        "delay_ms": 671.0
+      }
+    ],
+    "missed_samples": [
+      {
+        "action_type": "buy",
+        "onset_sec": 557.4,
+        "details": "slot2:加里奥"
+      }
+    ],
+    "fp_samples": [
+      {
+        "video_ts": 560.5,
+        "frame_index": 16815,
+        "action_type": "buy",
+        "details": {
+          "slot": 3,
+          "champion_name": "蕾欧娜",
+          "champion_id": "DA_Leona19",
+          "cost": 4
+        },
+        "state_ready_ms": 256.34
+      }
+    ]
+  },
+  "level_up": {
+    "gt_count": 1,
+    "detected_matched": 1,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 272.6,
+    "delay_p95_ms": 272.6,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "hp_change": {
+    "gt_count": 3,
+    "detected_matched": 3,
+    "missed_count": 0,
+    "false_positive_count": 0,
+    "delay_p50_ms": 208.7,
+    "delay_p95_ms": 242.3,
+    "timeout_gt_500ms_count": 0,
+    "timeouts": [],
+    "missed_samples": [],
+    "fp_samples": []
+  },
+  "recognizer_sha256": "fb70422cdef69d8189c959d6e84ca01ade4a53c803be1e30e70002a73a0526e3",
+  "recognizer_version": "v3.2",
+  "enable_dirty_roi_cache": true
+}

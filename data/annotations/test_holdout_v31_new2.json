@@ -1,0 +1,2502 @@
+[
+  {
+    "sample_id": "tmeng_1_s00_t0055",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 1650,
+    "timestamp_sec": 55.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s00_t0055.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel;gold0",
+    "ground_truth": {
+      "stage": "1-3",
+      "gold": 0,
+      "level": 2,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "韦鲁斯",
+        "莉莉娅",
+        "瑟提",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s01_t0096",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 2893,
+    "timestamp_sec": 96.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s01_t0096.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel;dimmed",
+    "ground_truth": {
+      "stage": "1-4",
+      "gold": 2,
+      "level": 3,
+      "hp": "UNKNOWN",
+      "shop": [
+        "卢锡安",
+        "凯隐",
+        "纳尔",
+        "凯隐",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s02_t0138",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 4136,
+    "timestamp_sec": 137.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s02_t0138.png",
+    "true_hp_row": 0,
+    "note": "augment_dimmed",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s03_t0179",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 5379,
+    "timestamp_sec": 179.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s03_t0179.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 4,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "古拉加斯",
+        "凯隐",
+        "EMPTY",
+        "内瑟斯",
+        "芸阿娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s04_t0221",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 6621,
+    "timestamp_sec": 220.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s04_t0221.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel;dimmed",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 10,
+      "level": 4,
+      "hp": "UNKNOWN",
+      "shop": [
+        "安妮",
+        "佐伊",
+        "奥拉夫",
+        "塔里克",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s05_t0262",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 7864,
+    "timestamp_sec": 262.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s05_t0262.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-2",
+      "gold": 10,
+      "level": 4,
+      "hp": "UNKNOWN",
+      "shop": [
+        "安妮",
+        "佐伊",
+        "奥拉夫",
+        "塔里克",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s06_t0304",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 9107,
+    "timestamp_sec": 303.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s06_t0304.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 16,
+      "level": 4,
+      "hp": "UNKNOWN",
+      "shop": [
+        "纳尔",
+        "俄洛伊",
+        "塔里克",
+        "莉莉娅",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s07_t0345",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 10350,
+    "timestamp_sec": 345.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s07_t0345.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 15,
+      "level": 4,
+      "hp": 97,
+      "shop": [
+        "纳尔",
+        "俄洛伊",
+        "EMPTY",
+        "莉莉娅",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s08_t0386",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 11593,
+    "timestamp_sec": 386.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s08_t0386.png",
+    "true_hp_row": 4,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "2-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 94,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s09_t0428",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 12836,
+    "timestamp_sec": 427.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s09_t0428.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 14,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "吉格斯",
+        "塔里克",
+        "EMPTY",
+        "凯隐",
+        "佐伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s10_t0469",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 14079,
+    "timestamp_sec": 469.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s10_t0469.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 14,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "吉格斯",
+        "塔里克",
+        "EMPTY",
+        "凯隐",
+        "佐伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s11_t0511",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 15321,
+    "timestamp_sec": 510.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s11_t0511.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 26,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "卡蜜尔",
+        "卢锡安",
+        "EMPTY",
+        "奥拉夫"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s12_t0552",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 16564,
+    "timestamp_sec": 552.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s12_t0552.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 31,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "卡蜜尔",
+        "卢锡安",
+        "EMPTY",
+        "奥拉夫"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s13_t0594",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 17807,
+    "timestamp_sec": 593.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s13_t0594.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 37,
+      "level": 5,
+      "hp": 90,
+      "shop": [
+        "EMPTY",
+        "卡蜜尔",
+        "雷克顿",
+        "卡蜜尔",
+        "霞"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s14_t0635",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 19050,
+    "timestamp_sec": 635.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s14_t0635.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 33,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "卡蜜尔",
+        "雷克顿",
+        "卡蜜尔",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s15_t0676",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 20293,
+    "timestamp_sec": 676.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s15_t0676.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 41,
+      "level": 5,
+      "hp": "UNKNOWN",
+      "shop": [
+        "佛耶戈",
+        "塔里克",
+        "巴德",
+        "卡特琳娜",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s16_t0718",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 21536,
+    "timestamp_sec": 717.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s16_t0718.png",
+    "true_hp_row": 1,
+    "note": "scouting_hud_hidden",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 90,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s17_t0759",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 22779,
+    "timestamp_sec": 759.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s17_t0759.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 37,
+      "level": 6,
+      "hp": 90,
+      "shop": [
+        "辛德拉",
+        "EMPTY",
+        "伊莉丝",
+        "EMPTY",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s18_t0801",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 24021,
+    "timestamp_sec": 800.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s18_t0801.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 37,
+      "level": 6,
+      "hp": 80,
+      "shop": [
+        "辛德拉",
+        "EMPTY",
+        "伊莉丝",
+        "EMPTY",
+        "韦鲁斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s19_t0842",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 25264,
+    "timestamp_sec": 842.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s19_t0842.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 44,
+      "level": 6,
+      "hp": 80,
+      "shop": [
+        "EMPTY",
+        "辛德拉",
+        "EMPTY",
+        "奥拉夫",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s20_t0884",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 26507,
+    "timestamp_sec": 883.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s20_t0884.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 52,
+      "level": 6,
+      "hp": 72,
+      "shop": [
+        "EMPTY",
+        "辛德拉",
+        "EMPTY",
+        "奥拉夫",
+        "妮蔻"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s21_t0925",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 27750,
+    "timestamp_sec": 925.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s21_t0925.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 63,
+      "level": 6,
+      "hp": 72,
+      "shop": [
+        "卡尔萨斯",
+        "布隆",
+        "伊泽瑞尔",
+        "佐伊",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s22_t0966",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 28993,
+    "timestamp_sec": 966.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s22_t0966.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 29,
+      "level": 7,
+      "hp": 72,
+      "shop": [
+        "卡尔萨斯",
+        "布隆",
+        "EMPTY",
+        "佐伊",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s23_t1008",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 30236,
+    "timestamp_sec": 1007.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s23_t1008.png",
+    "true_hp_row": null,
+    "note": "item_tooltip_over_gold_and_shop23;hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": "UNKNOWN",
+      "level": 7,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "贾克斯",
+        "UNKNOWN",
+        "UNKNOWN",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s24_t1049",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 31479,
+    "timestamp_sec": 1049.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s24_t1049.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 32,
+      "level": 7,
+      "hp": 72,
+      "shop": [
+        "EMPTY",
+        "贾克斯",
+        "佛耶戈",
+        "德莱文",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s25_t1091",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 32721,
+    "timestamp_sec": 1090.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s25_t1091.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 40,
+      "level": 7,
+      "hp": 64,
+      "shop": [
+        "芸阿娜",
+        "烈娜塔·戈拉斯克",
+        "加里奥",
+        "加里奥",
+        "贝蕾亚"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s26_t1132",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 33964,
+    "timestamp_sec": 1132.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s26_t1132.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 58,
+      "level": 7,
+      "hp": 64,
+      "shop": [
+        "EMPTY",
+        "德莱文",
+        "艾克",
+        "吉格斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s27_t1174",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 35207,
+    "timestamp_sec": 1173.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s27_t1174.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "4-1",
+      "gold": 59,
+      "level": 7,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "德莱文",
+        "艾克",
+        "吉格斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s28_t1215",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 36450,
+    "timestamp_sec": 1215.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s28_t1215.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 61,
+      "level": 7,
+      "hp": 64,
+      "shop": [
+        "加里奥",
+        "辛德拉",
+        "斯维因",
+        "卡尔萨斯",
+        "金克丝"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s29_t1256",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 37693,
+    "timestamp_sec": 1256.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s29_t1256.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-2",
+      "gold": 50,
+      "level": 7,
+      "hp": 64,
+      "shop": [
+        "玛尔扎哈",
+        "艾克",
+        "佐伊",
+        "佛耶戈",
+        "古拉加斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s30_t1298",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 38936,
+    "timestamp_sec": 1297.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s30_t1298.png",
+    "true_hp_row": 3,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 57,
+      "level": 7,
+      "hp": 64,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "雷克顿",
+        "巴德",
+        "拉克丝",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s31_t1339",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 40179,
+    "timestamp_sec": 1339.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s31_t1339.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-3",
+      "gold": 52,
+      "level": 7,
+      "hp": 64,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "雷克顿",
+        "巴德",
+        "拉克丝",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s32_t1381",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 41421,
+    "timestamp_sec": 1380.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s32_t1381.png",
+    "true_hp_row": null,
+    "note": "carousel_return;hp_inspect_panel",
+    "ground_truth": {
+      "stage": "4-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": "UNKNOWN",
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s33_t1422",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 42664,
+    "timestamp_sec": 1422.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s33_t1422.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-5",
+      "gold": 54,
+      "level": 8,
+      "hp": 64,
+      "shop": [
+        "纳尔",
+        "泽丽",
+        "卡尔萨斯",
+        "EMPTY",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s34_t1464",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 43907,
+    "timestamp_sec": 1463.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s34_t1464.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 67,
+      "level": 8,
+      "hp": 64,
+      "shop": [
+        "洛克",
+        "赛娜",
+        "卡莎",
+        "德莱文",
+        "弗拉基米尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s35_t1505",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 45150,
+    "timestamp_sec": 1505.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s35_t1505.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-6",
+      "gold": 56,
+      "level": 8,
+      "hp": 64,
+      "shop": [
+        "洛克",
+        "赛娜",
+        "卡莎",
+        "德莱文",
+        "弗拉基米尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s36_t1546",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 46393,
+    "timestamp_sec": 1546.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s36_t1546.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 53,
+      "level": 8,
+      "hp": 64,
+      "shop": [
+        "卢锡安",
+        "烬",
+        "斯维因",
+        "吉格斯",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s37_t1588",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 47636,
+    "timestamp_sec": 1587.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s37_t1588.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 41,
+      "level": 9,
+      "hp": 64,
+      "shop": [
+        "金克丝",
+        "伊莉丝",
+        "烬",
+        "奇亚娜",
+        "约里克"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s38_t1629",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 48879,
+    "timestamp_sec": 1629.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s38_t1629.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 42,
+      "level": 9,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "伊莉丝",
+        "烬",
+        "奇亚娜",
+        "约里克"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s39_t1671",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 50121,
+    "timestamp_sec": 1670.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s39_t1671.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 34,
+      "level": 9,
+      "hp": 64,
+      "shop": [
+        "EMPTY",
+        "德莱文",
+        "阿萝拉",
+        "EMPTY",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s40_t1712",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 51364,
+    "timestamp_sec": 1712.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s40_t1712.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 43,
+      "level": 9,
+      "hp": "UNKNOWN",
+      "shop": [
+        "EMPTY",
+        "德莱文",
+        "阿萝拉",
+        "EMPTY",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s41_t1754",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 52607,
+    "timestamp_sec": 1753.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s41_t1754.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 26,
+      "level": 9,
+      "hp": 64,
+      "shop": [
+        "内瑟斯",
+        "EMPTY",
+        "阿萝拉",
+        "玛尔扎哈",
+        "弗拉基米尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s42_t1795",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 53850,
+    "timestamp_sec": 1795.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s42_t1795.png",
+    "true_hp_row": 0,
+    "note": "carousel",
+    "ground_truth": {
+      "stage": "5-4",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 64,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s43_t1836",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 55093,
+    "timestamp_sec": 1836.43,
+    "image_path": "frames_holdout_v31/tmeng_1_s43_t1836.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 24,
+      "level": 9,
+      "hp": "UNKNOWN",
+      "shop": [
+        "贝蕾亚",
+        "EMPTY",
+        "泽丽",
+        "悠米",
+        "斯维因"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s44_t1878",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 56336,
+    "timestamp_sec": 1877.86,
+    "image_path": "frames_holdout_v31/tmeng_1_s44_t1878.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 26,
+      "level": 9,
+      "hp": 64,
+      "shop": [
+        "贝蕾亚",
+        "EMPTY",
+        "泽丽",
+        "悠米",
+        "斯维因"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s45_t1919",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 57579,
+    "timestamp_sec": 1919.29,
+    "image_path": "frames_holdout_v31/tmeng_1_s45_t1919.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 37,
+      "level": 9,
+      "hp": 64,
+      "shop": [
+        "赛娜",
+        "拉克丝",
+        "阿木木",
+        "弗拉基米尔",
+        "希瓦娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s46_t1961",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 58821,
+    "timestamp_sec": 1960.71,
+    "image_path": "frames_holdout_v31/tmeng_1_s46_t1961.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-7",
+      "gold": 49,
+      "level": 9,
+      "hp": 64,
+      "shop": [
+        "加里奥",
+        "奇亚娜",
+        "瑟提",
+        "格雷福斯",
+        "阿狸"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s47_t2002",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 60064,
+    "timestamp_sec": 2002.14,
+    "image_path": "frames_holdout_v31/tmeng_1_s47_t2002.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 6,
+      "level": 10,
+      "hp": 64,
+      "shop": [
+        "厄运小姐",
+        "德莱文",
+        "奈德丽",
+        "赛娜",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s48_t2044",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 61307,
+    "timestamp_sec": 2043.57,
+    "image_path": "frames_holdout_v31/tmeng_1_s48_t2044.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 6,
+      "level": 10,
+      "hp": 64,
+      "shop": [
+        "布隆",
+        "洛克",
+        "梅尔",
+        "阿萝拉",
+        "蔚"
+      ]
+    }
+  },
+  {
+    "sample_id": "tmeng_1_s49_t2085",
+    "split": "test",
+    "video_id": "BV1GsUUzcEay",
+    "match_tag": "tmeng_1",
+    "author": "T梦加油呀",
+    "frame_index": 62550,
+    "timestamp_sec": 2085.0,
+    "image_path": "frames_holdout_v31/tmeng_1_s49_t2085.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 2,
+      "level": 10,
+      "hp": 64,
+      "shop": [
+        "卡特琳娜",
+        "烬",
+        "李青",
+        "卡尔萨斯",
+        "阿狸"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s00_t0015",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 450,
+    "timestamp_sec": 15.0,
+    "image_path": "frames_holdout_v31/xianggu_1_s00_t0015.png",
+    "true_hp_row": 3,
+    "note": "stage_danmaku;augment_dimmed",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 100,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s01_t0036",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 1068,
+    "timestamp_sec": 35.61,
+    "image_path": "frames_holdout_v31/xianggu_1_s01_t0036.png",
+    "true_hp_row": 2,
+    "note": "gold0",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 0,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "卡特琳娜",
+        "卢锡安",
+        "瑟提",
+        "辛德拉",
+        "芸阿娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s02_t0056",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 1687,
+    "timestamp_sec": 56.22,
+    "image_path": "frames_holdout_v31/xianggu_1_s02_t0056.png",
+    "true_hp_row": 2,
+    "note": "stage_danmaku;gold0",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 0,
+      "level": 4,
+      "hp": 100,
+      "shop": [
+        "EMPTY",
+        "卡特琳娜",
+        "佐伊",
+        "瑟提",
+        "萨勒芬妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s03_t0077",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 2305,
+    "timestamp_sec": 76.84,
+    "image_path": "frames_holdout_v31/xianggu_1_s03_t0077.png",
+    "true_hp_row": 0,
+    "note": "damage_meter;gold0",
+    "ground_truth": {
+      "stage": "2-1",
+      "gold": 0,
+      "level": 4,
+      "hp": 96,
+      "shop": [
+        "EMPTY",
+        "卡特琳娜",
+        "佐伊",
+        "瑟提",
+        "萨勒芬妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s04_t0097",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 2923,
+    "timestamp_sec": 97.45,
+    "image_path": "frames_holdout_v31/xianggu_1_s04_t0097.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "2-3",
+      "gold": 10,
+      "level": 4,
+      "hp": 91,
+      "shop": [
+        "妮蔻",
+        "雷克顿",
+        "韦鲁斯",
+        "佐伊",
+        "安妮"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s05_t0118",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 3542,
+    "timestamp_sec": 118.06,
+    "image_path": "frames_holdout_v31/xianggu_1_s05_t0118.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 9,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "韦鲁斯",
+        "吉格斯",
+        "古拉加斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s06_t0139",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 4160,
+    "timestamp_sec": 138.67,
+    "image_path": "frames_holdout_v31/xianggu_1_s06_t0139.png",
+    "true_hp_row": 4,
+    "note": "stage_danmaku",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 12,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "韦鲁斯",
+        "吉格斯",
+        "古拉加斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s07_t0159",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 4779,
+    "timestamp_sec": 159.29,
+    "image_path": "frames_holdout_v31/xianggu_1_s07_t0159.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "2-5",
+      "gold": 13,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "EMPTY",
+        "EMPTY",
+        "韦鲁斯",
+        "吉格斯",
+        "古拉加斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s08_t0180",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 5397,
+    "timestamp_sec": 179.9,
+    "image_path": "frames_holdout_v31/xianggu_1_s08_t0180.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "2-6",
+      "gold": 20,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "伊莉丝",
+        "妮蔻",
+        "俄洛伊",
+        "巴德",
+        "奎桑提"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s09_t0201",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 6015,
+    "timestamp_sec": 200.51,
+    "image_path": "frames_holdout_v31/xianggu_1_s09_t0201.png",
+    "true_hp_row": 2,
+    "note": "stage_danmaku",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 29,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "贾克斯",
+        "塔里克",
+        "奥拉夫",
+        "塔里克",
+        "伊泽瑞尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s10_t0221",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 6634,
+    "timestamp_sec": 221.12,
+    "image_path": "frames_holdout_v31/xianggu_1_s10_t0221.png",
+    "true_hp_row": 0,
+    "note": "damage_meter_transition",
+    "ground_truth": {
+      "stage": "2-7",
+      "gold": 33,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "贾克斯",
+        "塔里克",
+        "奥拉夫",
+        "塔里克",
+        "伊泽瑞尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s11_t0242",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 7252,
+    "timestamp_sec": 241.73,
+    "image_path": "frames_holdout_v31/xianggu_1_s11_t0242.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-1",
+      "gold": 40,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "莉莉娅",
+        "EMPTY",
+        "贾克斯",
+        "卢锡安",
+        "辛德拉"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s12_t0262",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 7870,
+    "timestamp_sec": 262.35,
+    "image_path": "frames_holdout_v31/xianggu_1_s12_t0262.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 41,
+      "level": 5,
+      "hp": 91,
+      "shop": [
+        "莉莉娅",
+        "EMPTY",
+        "贾克斯",
+        "卢锡安",
+        "辛德拉"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s13_t0283",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 8489,
+    "timestamp_sec": 282.96,
+    "image_path": "frames_holdout_v31/xianggu_1_s13_t0283.png",
+    "true_hp_row": null,
+    "note": "hp_inspect_panel",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 48,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "内瑟斯",
+        "奥拉夫",
+        "莉莉娅",
+        "拉克丝",
+        "莎弥拉"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s14_t0304",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 9107,
+    "timestamp_sec": 303.57,
+    "image_path": "frames_holdout_v31/xianggu_1_s14_t0304.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-2",
+      "gold": 49,
+      "level": 6,
+      "hp": 91,
+      "shop": [
+        "内瑟斯",
+        "奥拉夫",
+        "莉莉娅",
+        "拉克丝",
+        "莎弥拉"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s15_t0324",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 9726,
+    "timestamp_sec": 324.18,
+    "image_path": "frames_holdout_v31/xianggu_1_s15_t0324.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 63,
+      "level": 6,
+      "hp": 91,
+      "shop": [
+        "德莱文",
+        "纳尔",
+        "塔里克",
+        "玛尔扎哈",
+        "俄洛伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s16_t0345",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 10344,
+    "timestamp_sec": 344.8,
+    "image_path": "frames_holdout_v31/xianggu_1_s16_t0345.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-3",
+      "gold": 51,
+      "level": 6,
+      "hp": 91,
+      "shop": [
+        "德莱文",
+        "纳尔",
+        "塔里克",
+        "玛尔扎哈",
+        "俄洛伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s17_t0365",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 10962,
+    "timestamp_sec": 365.41,
+    "image_path": "frames_holdout_v31/xianggu_1_s17_t0365.png",
+    "true_hp_row": null,
+    "note": "stage_danmaku;hp_inspect_panel",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 66,
+      "level": 6,
+      "hp": "UNKNOWN",
+      "shop": [
+        "凯南",
+        "俄洛伊",
+        "卢锡安",
+        "俄洛伊",
+        "卡尔萨斯"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s18_t0386",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 11581,
+    "timestamp_sec": 386.02,
+    "image_path": "frames_holdout_v31/xianggu_1_s18_t0386.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 48,
+      "level": 7,
+      "hp": 91,
+      "shop": [
+        "EMPTY",
+        "卢锡安",
+        "EMPTY",
+        "凯隐",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s19_t0407",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 12199,
+    "timestamp_sec": 406.63,
+    "image_path": "frames_holdout_v31/xianggu_1_s19_t0407.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-5",
+      "gold": 49,
+      "level": 7,
+      "hp": 91,
+      "shop": [
+        "EMPTY",
+        "卢锡安",
+        "EMPTY",
+        "凯隐",
+        "莉莉娅"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s20_t0427",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 12817,
+    "timestamp_sec": 427.24,
+    "image_path": "frames_holdout_v31/xianggu_1_s20_t0427.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 38,
+      "level": 7,
+      "hp": 82,
+      "shop": [
+        "艾克",
+        "布隆",
+        "阿木木",
+        "阿木木",
+        "卡蜜尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s21_t0448",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 13436,
+    "timestamp_sec": 447.86,
+    "image_path": "frames_holdout_v31/xianggu_1_s21_t0448.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 58,
+      "level": 7,
+      "hp": 82,
+      "shop": [
+        "EMPTY",
+        "布隆",
+        "阿木木",
+        "阿木木",
+        "卡蜜尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s22_t0468",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 14054,
+    "timestamp_sec": 468.47,
+    "image_path": "frames_holdout_v31/xianggu_1_s22_t0468.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "3-6",
+      "gold": 61,
+      "level": 7,
+      "hp": 82,
+      "shop": [
+        "EMPTY",
+        "布隆",
+        "阿木木",
+        "阿木木",
+        "卡蜜尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s23_t0489",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 14672,
+    "timestamp_sec": 489.08,
+    "image_path": "frames_holdout_v31/xianggu_1_s23_t0489.png",
+    "true_hp_row": 1,
+    "note": "real_heal_82->84",
+    "ground_truth": {
+      "stage": "3-7",
+      "gold": 69,
+      "level": 7,
+      "hp": 84,
+      "shop": [
+        "加里奥",
+        "EMPTY",
+        "卡莎",
+        "EMPTY",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s24_t0510",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 15291,
+    "timestamp_sec": 509.69,
+    "image_path": "frames_holdout_v31/xianggu_1_s24_t0510.png",
+    "true_hp_row": 1,
+    "note": "stage_danmaku",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 52,
+      "level": 7,
+      "hp": 84,
+      "shop": [
+        "奇亚娜",
+        "奥拉夫",
+        "EMPTY",
+        "EMPTY",
+        "俄洛伊"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s25_t0530",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 15909,
+    "timestamp_sec": 530.31,
+    "image_path": "frames_holdout_v31/xianggu_1_s25_t0530.png",
+    "true_hp_row": 1,
+    "note": "stage_danmaku;augment_dimmed",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 75,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s26_t0551",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 16528,
+    "timestamp_sec": 550.92,
+    "image_path": "frames_holdout_v31/xianggu_1_s26_t0551.png",
+    "true_hp_row": 4,
+    "note": "stage_danmaku;cut_jump_to_4-7",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 50,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "佛耶戈",
+        "烬",
+        "斯维因",
+        "烬",
+        "永恩"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s27_t0572",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 17146,
+    "timestamp_sec": 571.53,
+    "image_path": "frames_holdout_v31/xianggu_1_s27_t0572.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "4-7",
+      "gold": 57,
+      "level": 9,
+      "hp": 31,
+      "shop": [
+        "佛耶戈",
+        "烬",
+        "斯维因",
+        "烬",
+        "永恩"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s28_t0592",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 17764,
+    "timestamp_sec": 592.14,
+    "image_path": "frames_holdout_v31/xianggu_1_s28_t0592.png",
+    "true_hp_row": 4,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 12,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s29_t0613",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 18383,
+    "timestamp_sec": 612.76,
+    "image_path": "frames_holdout_v31/xianggu_1_s29_t0613.png",
+    "true_hp_row": 5,
+    "note": "anvil_popup",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s30_t0633",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 19001,
+    "timestamp_sec": 633.37,
+    "image_path": "frames_holdout_v31/xianggu_1_s30_t0633.png",
+    "true_hp_row": 5,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-1",
+      "gold": 12,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "奈德丽",
+        "希瓦娜",
+        "永恩",
+        "泽丽",
+        "卢锡安"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s31_t0654",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 19619,
+    "timestamp_sec": 653.98,
+    "image_path": "frames_holdout_v31/xianggu_1_s31_t0654.png",
+    "true_hp_row": 4,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 9,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s32_t0675",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 20238,
+    "timestamp_sec": 674.59,
+    "image_path": "frames_holdout_v31/xianggu_1_s32_t0675.png",
+    "true_hp_row": 0,
+    "note": "damage_meter",
+    "ground_truth": {
+      "stage": "5-2",
+      "gold": 10,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "烈娜塔·戈拉斯克",
+        "亚索",
+        "EMPTY",
+        "佐伊",
+        "EMPTY"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s33_t0695",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 20856,
+    "timestamp_sec": 695.2,
+    "image_path": "frames_holdout_v31/xianggu_1_s33_t0695.png",
+    "true_hp_row": 4,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-3",
+      "gold": 22,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "永恩",
+        "卡蜜尔",
+        "巴德",
+        "卡特琳娜",
+        "加里奥"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s34_t0716",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 21474,
+    "timestamp_sec": 715.82,
+    "image_path": "frames_holdout_v31/xianggu_1_s34_t0716.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku;damage_meter",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 23,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "永恩",
+        "卡蜜尔",
+        "巴德",
+        "卡特琳娜",
+        "加里奥"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s35_t0736",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 22093,
+    "timestamp_sec": 736.43,
+    "image_path": "frames_holdout_v31/xianggu_1_s35_t0736.png",
+    "true_hp_row": 2,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 8,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "伊莉丝",
+        "崔斯特",
+        "莎弥拉",
+        "EMPTY",
+        "赛娜"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s36_t0757",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 22711,
+    "timestamp_sec": 757.04,
+    "image_path": "frames_holdout_v31/xianggu_1_s36_t0757.png",
+    "true_hp_row": 2,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "5-5",
+      "gold": 14,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s37_t0778",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 23330,
+    "timestamp_sec": 777.65,
+    "image_path": "frames_holdout_v31/xianggu_1_s37_t0778.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku;damage_meter",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 15,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "约里克",
+        "泽丽",
+        "厄运小姐",
+        "拉露恩",
+        "凯南"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s38_t0798",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 23948,
+    "timestamp_sec": 798.27,
+    "image_path": "frames_holdout_v31/xianggu_1_s38_t0798.png",
+    "true_hp_row": 1,
+    "note": "sell_overlay",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 27,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s39_t0819",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 24566,
+    "timestamp_sec": 818.88,
+    "image_path": "frames_holdout_v31/xianggu_1_s39_t0819.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "5-6",
+      "gold": 5,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "厄运小姐",
+        "EMPTY",
+        "蔚",
+        "希瓦娜",
+        "阿木木"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s40_t0839",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 25185,
+    "timestamp_sec": 839.49,
+    "image_path": "frames_holdout_v31/xianggu_1_s40_t0839.png",
+    "true_hp_row": 1,
+    "note": "stage_danmaku",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 6,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "厄运小姐",
+        "EMPTY",
+        "蔚",
+        "希瓦娜",
+        "阿木木"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s41_t0860",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 25803,
+    "timestamp_sec": 860.1,
+    "image_path": "frames_holdout_v31/xianggu_1_s41_t0860.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 29,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "凯南",
+        "厄运小姐",
+        "阿萝拉",
+        "努努和威朗普",
+        "阿狸"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s42_t0881",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 26421,
+    "timestamp_sec": 880.71,
+    "image_path": "frames_holdout_v31/xianggu_1_s42_t0881.png",
+    "true_hp_row": null,
+    "note": "gold0;hp_inspect_panel",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 0,
+      "level": 10,
+      "hp": "UNKNOWN",
+      "shop": [
+        "纳尔",
+        "梅尔",
+        "雷克顿",
+        "阿卡丽",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s43_t0901",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 27040,
+    "timestamp_sec": 901.33,
+    "image_path": "frames_holdout_v31/xianggu_1_s43_t0901.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-1",
+      "gold": 9,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "纳尔",
+        "梅尔",
+        "雷克顿",
+        "EMPTY",
+        "瑟提"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s44_t0922",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 27658,
+    "timestamp_sec": 921.94,
+    "image_path": "frames_holdout_v31/xianggu_1_s44_t0922.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 4,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "阿萝拉",
+        "梅尔",
+        "蔚",
+        "努努和威朗普",
+        "蒙多医生"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s45_t0943",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 28277,
+    "timestamp_sec": 942.55,
+    "image_path": "frames_holdout_v31/xianggu_1_s45_t0943.png",
+    "true_hp_row": 1,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-2",
+      "gold": 4,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "阿萝拉",
+        "梅尔",
+        "蔚",
+        "努努和威朗普",
+        "蒙多医生"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s46_t0963",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 28895,
+    "timestamp_sec": 963.16,
+    "image_path": "frames_holdout_v31/xianggu_1_s46_t0963.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-3",
+      "gold": 1,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "EMPTY",
+        "拉克丝",
+        "卡尔萨斯",
+        "EMPTY",
+        "约里克"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s47_t0984",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 29513,
+    "timestamp_sec": 983.78,
+    "image_path": "frames_holdout_v31/xianggu_1_s47_t0984.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku;scouting_hud_hidden",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": "UNKNOWN",
+      "level": "UNKNOWN",
+      "hp": 31,
+      "shop": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s48_t1004",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 30132,
+    "timestamp_sec": 1004.39,
+    "image_path": "frames_holdout_v31/xianggu_1_s48_t1004.png",
+    "true_hp_row": 0,
+    "note": "stage_danmaku",
+    "ground_truth": {
+      "stage": "UNKNOWN",
+      "gold": 77,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "永恩",
+        "蔚",
+        "悠米",
+        "泽丽",
+        "芮尔"
+      ]
+    }
+  },
+  {
+    "sample_id": "xianggu_1_s49_t1025",
+    "split": "test",
+    "video_id": "BV1U4UZzSEUM",
+    "match_tag": "xianggu_1",
+    "author": "落希loki",
+    "frame_index": 30750,
+    "timestamp_sec": 1025.0,
+    "image_path": "frames_holdout_v31/xianggu_1_s49_t1025.png",
+    "true_hp_row": 0,
+    "note": "",
+    "ground_truth": {
+      "stage": "6-5",
+      "gold": 17,
+      "level": 10,
+      "hp": 31,
+      "shop": [
+        "盖伦",
+        "俄洛伊",
+        "洛克",
+        "努努和威朗普",
+        "巴德"
+      ]
+    }
+  }
+]

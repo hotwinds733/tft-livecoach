@@ -1,0 +1,6244 @@
+{
+  "split": "test",
+  "num_frames": 100,
+  "per_video_counts": {
+    "BV1G1k9z8Epx": 50,
+    "BV1NBSpzJE2n": 50
+  },
+  "per_author_counts": {
+    "xingcha": 50,
+    "饭塔Fanta": 50
+  },
+  "hardware": {
+    "os": "Linux-6.18.65-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cores": 4,
+    "ram_total_gb": 15.64
+  },
+  "performance": {
+    "timing_stop_point": "single_frame_state_ready (excludes UI render; read_ms reported separately)",
+    "wall_elapsed_sec": 22.18,
+    "throughput_fps": 4.51,
+    "read_mean_ms": 26.59,
+    "latency_mean_ms": 194.92,
+    "latency_p50_ms": 208.42,
+    "latency_p95_ms": 279.97,
+    "latency_p99_ms": 322.47,
+    "read_plus_infer_p95_ms": 306.45,
+    "sub_latencies_mean_ms": {
+      "gate_ms": 2.62,
+      "stage_ms": 25.47,
+      "hp_ms": 27.16,
+      "gold_ms": 21.22,
+      "level_ms": 21.4,
+      "shop_ms": 79.73
+    },
+    "rss_memory_mean_mb": 303.8,
+    "rss_memory_peak_mb": 303.8,
+    "process_cpu_percent": 207.0
+  },
+  "metrics": {
+    "stage": {
+      "name": "stage",
+      "total": 100,
+      "correct": 100,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "gold": {
+      "name": "gold",
+      "total": 100,
+      "correct": 97,
+      "rejected": 3,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 0.97,
+      "rejection_rate": 0.03,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "gt": 28,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:gold_hud_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "gt": 52,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:gold_hud_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "gt": 1,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:gold_hud_hidden"
+        }
+      ]
+    },
+    "level": {
+      "name": "level",
+      "total": 100,
+      "correct": 96,
+      "rejected": 4,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 0.96,
+      "rejection_rate": 0.04,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1G1k9z8Epx",
+          "author": "xingcha",
+          "timestamp_sec": 120.0,
+          "image_path": "frames_holdout_v33/xingcha_1_s00_t0120.png",
+          "gt": 3,
+          "pred": null,
+          "raw": "级 | 级",
+          "reason": "rejected:level_not_readable"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "gt": 5,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:level_hud_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "gt": 7,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:level_hud_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "gt": 9,
+          "pred": null,
+          "raw": "",
+          "reason": "rejected:level_hud_hidden"
+        }
+      ]
+    },
+    "hp": {
+      "name": "hp",
+      "total": 100,
+      "correct": 100,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 0,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_slot": {
+      "name": "shop_slot",
+      "total": 499,
+      "correct": 482,
+      "rejected": 16,
+      "wrong": 1,
+      "excluded": 1,
+      "accuracy": 0.9659,
+      "rejection_rate": 0.0321,
+      "error_rate": 0.002,
+      "precision_on_predicted": 0.9979,
+      "sample_failures": [
+        {
+          "video_id": "BV1G1k9z8Epx",
+          "author": "xingcha",
+          "timestamp_sec": 1374.69,
+          "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+          "slot": 3,
+          "gt": "佛耶戈",
+          "pred": "EMPTY",
+          "ocr": "",
+          "reason": "misrecognized"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 0,
+          "gt": "拉克丝",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 1,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 2,
+          "gt": "卢锡安",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 0,
+          "gt": "奇亚娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 1,
+          "gt": "奥拉夫",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 2,
+          "gt": "加里奥",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 3,
+          "gt": "卡特琳娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 0,
+          "gt": "赛娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 1,
+          "gt": "洛克",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 2,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 4,
+          "gt": "阿狸",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 2079.18,
+          "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+          "slot": 2,
+          "gt": "烬",
+          "pred": "UNKNOWN",
+          "ocr": "烟",
+          "reason": "low_confidence_or_occluded"
+        }
+      ]
+    },
+    "shop_all5": {
+      "name": "shop_all5",
+      "total": 100,
+      "correct": 95,
+      "rejected": 4,
+      "wrong": 1,
+      "excluded": 0,
+      "accuracy": 0.95,
+      "rejection_rate": 0.04,
+      "error_rate": 0.01,
+      "precision_on_predicted": 0.9896,
+      "sample_failures": [
+        {
+          "video_id": "BV1G1k9z8Epx",
+          "author": "xingcha",
+          "timestamp_sec": 1374.69,
+          "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+          "diffs": [
+            {
+              "slot": 3,
+              "gt": "佛耶戈",
+              "pred": "EMPTY",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "拉克丝",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "卢锡安",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "奇亚娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "奥拉夫",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "加里奥",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "赛娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "洛克",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "阿狸",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 2079.18,
+          "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+          "diffs": [
+            {
+              "slot": 2,
+              "gt": "烬",
+              "pred": "UNKNOWN",
+              "ocr": "烟"
+            }
+          ]
+        }
+      ]
+    },
+    "shop_visible_champ": {
+      "name": "shop_visible_champ",
+      "total": 324,
+      "correct": 313,
+      "rejected": 10,
+      "wrong": 1,
+      "excluded": 176,
+      "accuracy": 0.966,
+      "rejection_rate": 0.0309,
+      "error_rate": 0.0031,
+      "precision_on_predicted": 0.9968,
+      "sample_failures": [
+        {
+          "video_id": "BV1G1k9z8Epx",
+          "author": "xingcha",
+          "timestamp_sec": 1374.69,
+          "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+          "slot": 3,
+          "gt": "佛耶戈",
+          "pred": "EMPTY",
+          "ocr": "",
+          "reason": "champ_misrecognized"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 0,
+          "gt": "拉克丝",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 2,
+          "gt": "卢锡安",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 0,
+          "gt": "奇亚娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 1,
+          "gt": "奥拉夫",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 2,
+          "gt": "加里奥",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 3,
+          "gt": "卡特琳娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 0,
+          "gt": "赛娜",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 1,
+          "gt": "洛克",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 4,
+          "gt": "阿狸",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 2079.18,
+          "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+          "slot": 2,
+          "gt": "烬",
+          "pred": "UNKNOWN",
+          "ocr": "烟",
+          "reason": "low_confidence_or_occluded"
+        }
+      ]
+    },
+    "shop_empty": {
+      "name": "shop_empty",
+      "total": 105,
+      "correct": 99,
+      "rejected": 6,
+      "wrong": 0,
+      "excluded": 395,
+      "accuracy": 0.9429,
+      "rejection_rate": 0.0571,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": [
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 1,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "slot": 4,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 2,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "slot": 3,
+          "gt": "EMPTY",
+          "pred": "UNKNOWN",
+          "ocr": "",
+          "reason": "shop_cards_hidden"
+        }
+      ]
+    },
+    "shop_occluded": {
+      "name": "shop_occluded",
+      "total": 70,
+      "correct": 70,
+      "rejected": 0,
+      "wrong": 0,
+      "excluded": 430,
+      "accuracy": 1.0,
+      "rejection_rate": 0.0,
+      "error_rate": 0.0,
+      "precision_on_predicted": 1.0,
+      "sample_failures": []
+    },
+    "shop_all5_strict_visible": {
+      "name": "shop_all5_strict_visible",
+      "total": 85,
+      "correct": 80,
+      "rejected": 4,
+      "wrong": 1,
+      "excluded": 15,
+      "accuracy": 0.9412,
+      "rejection_rate": 0.0471,
+      "error_rate": 0.0118,
+      "precision_on_predicted": 0.9877,
+      "sample_failures": [
+        {
+          "video_id": "BV1G1k9z8Epx",
+          "author": "xingcha",
+          "timestamp_sec": 1374.69,
+          "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+          "diffs": [
+            {
+              "slot": 3,
+              "gt": "佛耶戈",
+              "pred": "EMPTY",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "拉克丝",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "卢锡安",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "奇亚娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "奥拉夫",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "加里奥",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "赛娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "洛克",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "阿狸",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 2079.18,
+          "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+          "diffs": [
+            {
+              "slot": 2,
+              "gt": "烬",
+              "pred": "UNKNOWN",
+              "ocr": "烟"
+            }
+          ]
+        }
+      ]
+    },
+    "shop_all5_all_nonnull": {
+      "name": "shop_all5_all_nonnull",
+      "total": 99,
+      "correct": 94,
+      "rejected": 4,
+      "wrong": 1,
+      "excluded": 1,
+      "accuracy": 0.9495,
+      "rejection_rate": 0.0404,
+      "error_rate": 0.0101,
+      "precision_on_predicted": 0.9895,
+      "sample_failures": [
+        {
+          "video_id": "BV1G1k9z8Epx",
+          "author": "xingcha",
+          "timestamp_sec": 1374.69,
+          "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+          "diffs": [
+            {
+              "slot": 3,
+              "gt": "佛耶戈",
+              "pred": "EMPTY",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 528.16,
+          "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "拉克丝",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "卢锡安",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1017.96,
+          "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "奇亚娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "奥拉夫",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "加里奥",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "卡特琳娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 1671.02,
+          "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+          "diffs": [
+            {
+              "slot": 0,
+              "gt": "赛娜",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 1,
+              "gt": "洛克",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 2,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 3,
+              "gt": "EMPTY",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            },
+            {
+              "slot": 4,
+              "gt": "阿狸",
+              "pred": "UNKNOWN",
+              "ocr": ""
+            }
+          ]
+        },
+        {
+          "video_id": "BV1NBSpzJE2n",
+          "author": "饭塔Fanta",
+          "timestamp_sec": 2079.18,
+          "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+          "diffs": [
+            {
+              "slot": 2,
+              "gt": "烬",
+              "pred": "UNKNOWN",
+              "ocr": "烟"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "per_author_metrics": {
+    "xingcha": {
+      "stage": {
+        "name": "stage",
+        "total": 50,
+        "correct": 50,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "gold": {
+        "name": "gold",
+        "total": 50,
+        "correct": 50,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "level": {
+        "name": "level",
+        "total": 50,
+        "correct": 49,
+        "rejected": 1,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.98,
+        "rejection_rate": 0.02,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1G1k9z8Epx",
+            "author": "xingcha",
+            "timestamp_sec": 120.0,
+            "image_path": "frames_holdout_v33/xingcha_1_s00_t0120.png",
+            "gt": 3,
+            "pred": null,
+            "raw": "级 | 级",
+            "reason": "rejected:level_not_readable"
+          }
+        ]
+      },
+      "hp": {
+        "name": "hp",
+        "total": 50,
+        "correct": 50,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_slot": {
+        "name": "shop_slot",
+        "total": 250,
+        "correct": 249,
+        "rejected": 0,
+        "wrong": 1,
+        "excluded": 0,
+        "accuracy": 0.996,
+        "rejection_rate": 0.0,
+        "error_rate": 0.004,
+        "precision_on_predicted": 0.996,
+        "sample_failures": [
+          {
+            "video_id": "BV1G1k9z8Epx",
+            "author": "xingcha",
+            "timestamp_sec": 1374.69,
+            "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+            "slot": 3,
+            "gt": "佛耶戈",
+            "pred": "EMPTY",
+            "ocr": "",
+            "reason": "misrecognized"
+          }
+        ]
+      },
+      "shop_all5": {
+        "name": "shop_all5",
+        "total": 50,
+        "correct": 49,
+        "rejected": 0,
+        "wrong": 1,
+        "excluded": 0,
+        "accuracy": 0.98,
+        "rejection_rate": 0.0,
+        "error_rate": 0.02,
+        "precision_on_predicted": 0.98,
+        "sample_failures": [
+          {
+            "video_id": "BV1G1k9z8Epx",
+            "author": "xingcha",
+            "timestamp_sec": 1374.69,
+            "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+            "diffs": [
+              {
+                "slot": 3,
+                "gt": "佛耶戈",
+                "pred": "EMPTY",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      },
+      "shop_visible_champ": {
+        "name": "shop_visible_champ",
+        "total": 170,
+        "correct": 169,
+        "rejected": 0,
+        "wrong": 1,
+        "excluded": 80,
+        "accuracy": 0.9941,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0059,
+        "precision_on_predicted": 0.9941,
+        "sample_failures": [
+          {
+            "video_id": "BV1G1k9z8Epx",
+            "author": "xingcha",
+            "timestamp_sec": 1374.69,
+            "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+            "slot": 3,
+            "gt": "佛耶戈",
+            "pred": "EMPTY",
+            "ocr": "",
+            "reason": "champ_misrecognized"
+          }
+        ]
+      },
+      "shop_empty": {
+        "name": "shop_empty",
+        "total": 55,
+        "correct": 55,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 195,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_occluded": {
+        "name": "shop_occluded",
+        "total": 25,
+        "correct": 25,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 225,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_all5_strict_visible": {
+        "name": "shop_all5_strict_visible",
+        "total": 45,
+        "correct": 44,
+        "rejected": 0,
+        "wrong": 1,
+        "excluded": 5,
+        "accuracy": 0.9778,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0222,
+        "precision_on_predicted": 0.9778,
+        "sample_failures": [
+          {
+            "video_id": "BV1G1k9z8Epx",
+            "author": "xingcha",
+            "timestamp_sec": 1374.69,
+            "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+            "diffs": [
+              {
+                "slot": 3,
+                "gt": "佛耶戈",
+                "pred": "EMPTY",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      },
+      "shop_all5_all_nonnull": {
+        "name": "shop_all5_all_nonnull",
+        "total": 50,
+        "correct": 49,
+        "rejected": 0,
+        "wrong": 1,
+        "excluded": 0,
+        "accuracy": 0.98,
+        "rejection_rate": 0.0,
+        "error_rate": 0.02,
+        "precision_on_predicted": 0.98,
+        "sample_failures": [
+          {
+            "video_id": "BV1G1k9z8Epx",
+            "author": "xingcha",
+            "timestamp_sec": 1374.69,
+            "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+            "diffs": [
+              {
+                "slot": 3,
+                "gt": "佛耶戈",
+                "pred": "EMPTY",
+                "ocr": ""
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "饭塔Fanta": {
+      "stage": {
+        "name": "stage",
+        "total": 50,
+        "correct": 50,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "gold": {
+        "name": "gold",
+        "total": 50,
+        "correct": 47,
+        "rejected": 3,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.94,
+        "rejection_rate": 0.06,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "gt": 28,
+            "pred": null,
+            "raw": "",
+            "reason": "rejected:gold_hud_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "gt": 52,
+            "pred": null,
+            "raw": "",
+            "reason": "rejected:gold_hud_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "gt": 1,
+            "pred": null,
+            "raw": "",
+            "reason": "rejected:gold_hud_hidden"
+          }
+        ]
+      },
+      "level": {
+        "name": "level",
+        "total": 50,
+        "correct": 47,
+        "rejected": 3,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.94,
+        "rejection_rate": 0.06,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "gt": 5,
+            "pred": null,
+            "raw": "",
+            "reason": "rejected:level_hud_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "gt": 7,
+            "pred": null,
+            "raw": "",
+            "reason": "rejected:level_hud_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "gt": 9,
+            "pred": null,
+            "raw": "",
+            "reason": "rejected:level_hud_hidden"
+          }
+        ]
+      },
+      "hp": {
+        "name": "hp",
+        "total": 50,
+        "correct": 50,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_slot": {
+        "name": "shop_slot",
+        "total": 249,
+        "correct": 233,
+        "rejected": 16,
+        "wrong": 0,
+        "excluded": 1,
+        "accuracy": 0.9357,
+        "rejection_rate": 0.0643,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 0,
+            "gt": "拉克丝",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 1,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 2,
+            "gt": "卢锡安",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 3,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 4,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 0,
+            "gt": "奇亚娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 1,
+            "gt": "奥拉夫",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 2,
+            "gt": "加里奥",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 3,
+            "gt": "卡特琳娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 4,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 0,
+            "gt": "赛娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 1,
+            "gt": "洛克",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 2,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 3,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 4,
+            "gt": "阿狸",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 2079.18,
+            "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+            "slot": 2,
+            "gt": "烬",
+            "pred": "UNKNOWN",
+            "ocr": "烟",
+            "reason": "low_confidence_or_occluded"
+          }
+        ]
+      },
+      "shop_all5": {
+        "name": "shop_all5",
+        "total": 50,
+        "correct": 46,
+        "rejected": 4,
+        "wrong": 0,
+        "excluded": 0,
+        "accuracy": 0.92,
+        "rejection_rate": 0.08,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "拉克丝",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "卢锡安",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "奇亚娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "奥拉夫",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "加里奥",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "卡特琳娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "赛娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "洛克",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "阿狸",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 2079.18,
+            "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+            "diffs": [
+              {
+                "slot": 2,
+                "gt": "烬",
+                "pred": "UNKNOWN",
+                "ocr": "烟"
+              }
+            ]
+          }
+        ]
+      },
+      "shop_visible_champ": {
+        "name": "shop_visible_champ",
+        "total": 154,
+        "correct": 144,
+        "rejected": 10,
+        "wrong": 0,
+        "excluded": 96,
+        "accuracy": 0.9351,
+        "rejection_rate": 0.0649,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 0,
+            "gt": "拉克丝",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 2,
+            "gt": "卢锡安",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 0,
+            "gt": "奇亚娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 1,
+            "gt": "奥拉夫",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 2,
+            "gt": "加里奥",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 3,
+            "gt": "卡特琳娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 0,
+            "gt": "赛娜",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 1,
+            "gt": "洛克",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 4,
+            "gt": "阿狸",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 2079.18,
+            "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+            "slot": 2,
+            "gt": "烬",
+            "pred": "UNKNOWN",
+            "ocr": "烟",
+            "reason": "low_confidence_or_occluded"
+          }
+        ]
+      },
+      "shop_empty": {
+        "name": "shop_empty",
+        "total": 50,
+        "correct": 44,
+        "rejected": 6,
+        "wrong": 0,
+        "excluded": 200,
+        "accuracy": 0.88,
+        "rejection_rate": 0.12,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 1,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 3,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "slot": 4,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "slot": 4,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 2,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "slot": 3,
+            "gt": "EMPTY",
+            "pred": "UNKNOWN",
+            "ocr": "",
+            "reason": "shop_cards_hidden"
+          }
+        ]
+      },
+      "shop_occluded": {
+        "name": "shop_occluded",
+        "total": 45,
+        "correct": 45,
+        "rejected": 0,
+        "wrong": 0,
+        "excluded": 205,
+        "accuracy": 1.0,
+        "rejection_rate": 0.0,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": []
+      },
+      "shop_all5_strict_visible": {
+        "name": "shop_all5_strict_visible",
+        "total": 40,
+        "correct": 36,
+        "rejected": 4,
+        "wrong": 0,
+        "excluded": 10,
+        "accuracy": 0.9,
+        "rejection_rate": 0.1,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "拉克丝",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "卢锡安",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "奇亚娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "奥拉夫",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "加里奥",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "卡特琳娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "赛娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "洛克",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "阿狸",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 2079.18,
+            "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+            "diffs": [
+              {
+                "slot": 2,
+                "gt": "烬",
+                "pred": "UNKNOWN",
+                "ocr": "烟"
+              }
+            ]
+          }
+        ]
+      },
+      "shop_all5_all_nonnull": {
+        "name": "shop_all5_all_nonnull",
+        "total": 49,
+        "correct": 45,
+        "rejected": 4,
+        "wrong": 0,
+        "excluded": 1,
+        "accuracy": 0.9184,
+        "rejection_rate": 0.0816,
+        "error_rate": 0.0,
+        "precision_on_predicted": 1.0,
+        "sample_failures": [
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 528.16,
+            "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "拉克丝",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "卢锡安",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1017.96,
+            "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "奇亚娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "奥拉夫",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "加里奥",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "卡特琳娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 1671.02,
+            "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+            "diffs": [
+              {
+                "slot": 0,
+                "gt": "赛娜",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 1,
+                "gt": "洛克",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 2,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 3,
+                "gt": "EMPTY",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              },
+              {
+                "slot": 4,
+                "gt": "阿狸",
+                "pred": "UNKNOWN",
+                "ocr": ""
+              }
+            ]
+          },
+          {
+            "video_id": "BV1NBSpzJE2n",
+            "author": "饭塔Fanta",
+            "timestamp_sec": 2079.18,
+            "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+            "diffs": [
+              {
+                "slot": 2,
+                "gt": "烬",
+                "pred": "UNKNOWN",
+                "ocr": "烟"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "frame_predictions": [
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 120.0,
+      "image_path": "frames_holdout_v33/xingcha_1_s00_t0120.png",
+      "read_ms": 24.42,
+      "infer_ms": 322.26,
+      "gt": {
+        "stage": "1-4",
+        "gold": 7,
+        "level": 3,
+        "hp": "UNKNOWN",
+        "shop": [
+          "纳尔",
+          "芸阿娜",
+          "妮蔻",
+          "莉莉娅",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "1-4",
+        "gold": 7,
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "纳尔",
+          "芸阿娜",
+          "妮蔻",
+          "莉莉娅",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "心 | 心 | 忘1 | 1-4",
+        "gold": "7",
+        "level": "级 | 级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 163.27,
+      "image_path": "frames_holdout_v33/xingcha_1_s01_t0163.png",
+      "read_ms": 29.82,
+      "infer_ms": 179.89,
+      "gt": {
+        "stage": "2-1",
+        "gold": 4,
+        "level": 4,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "塔里克",
+          "纳尔",
+          "伊莉丝"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": 4,
+        "level": 4,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "塔里克",
+          "纳尔",
+          "伊莉丝"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "4",
+        "level": "4级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 206.53,
+      "image_path": "frames_holdout_v33/xingcha_1_s02_t0207.png",
+      "read_ms": 25.66,
+      "infer_ms": 169.14,
+      "gt": {
+        "stage": "2-1",
+        "gold": 3,
+        "level": 4,
+        "hp": 96,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "纳尔",
+          "伊莉丝"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": 3,
+        "level": 4,
+        "hp": 96,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "纳尔",
+          "伊莉丝"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "3",
+        "level": "4级",
+        "hp": "dm_r0:96"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 249.8,
+      "image_path": "frames_holdout_v33/xingcha_1_s03_t0250.png",
+      "read_ms": 26.76,
+      "infer_ms": 154.65,
+      "gt": {
+        "stage": "2-2",
+        "gold": 7,
+        "level": 4,
+        "hp": 96,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "2-2",
+        "gold": 7,
+        "level": 4,
+        "hp": 96,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-2",
+        "gold": "7",
+        "level": "4级",
+        "hp": "r5:96"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 293.06,
+      "image_path": "frames_holdout_v33/xingcha_1_s04_t0293.png",
+      "read_ms": 28.69,
+      "infer_ms": 246.0,
+      "gt": {
+        "stage": "2-3",
+        "gold": 17,
+        "level": 4,
+        "hp": 92,
+        "shop": [
+          "内瑟斯",
+          "佐伊",
+          "佛耶戈",
+          "塔里克",
+          "纳尔"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 17,
+        "level": 4,
+        "hp": 92,
+        "shop": [
+          "内瑟斯",
+          "佐伊",
+          "佛耶戈",
+          "塔里克",
+          "纳尔"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "17",
+        "level": "4级",
+        "hp": "r6:92"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 336.33,
+      "image_path": "frames_holdout_v33/xingcha_1_s05_t0336.png",
+      "read_ms": 25.3,
+      "infer_ms": 205.0,
+      "gt": {
+        "stage": "2-3",
+        "gold": 15,
+        "level": 4,
+        "hp": 92,
+        "shop": [
+          "内瑟斯",
+          "EMPTY",
+          "佛耶戈",
+          "EMPTY",
+          "纳尔"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 15,
+        "level": 4,
+        "hp": 92,
+        "shop": [
+          "内瑟斯",
+          "EMPTY",
+          "佛耶戈",
+          "EMPTY",
+          "纳尔"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "15",
+        "level": "4级",
+        "hp": "r6:92"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 379.59,
+      "image_path": "frames_holdout_v33/xingcha_1_s06_t0380.png",
+      "read_ms": 29.3,
+      "infer_ms": 86.81,
+      "gt": {
+        "stage": "2-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 87,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "2-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 87,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-4",
+        "gold": "",
+        "level": "",
+        "hp": "r6:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 422.86,
+      "image_path": "frames_holdout_v33/xingcha_1_s07_t0423.png",
+      "read_ms": 25.23,
+      "infer_ms": 224.13,
+      "gt": {
+        "stage": "2-5",
+        "gold": 17,
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "吉格斯",
+          "妮蔻",
+          "凯隐",
+          "佛耶戈",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-5",
+        "gold": 17,
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "吉格斯",
+          "妮蔻",
+          "凯隐",
+          "佛耶戈",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "2-5",
+        "gold": "17",
+        "level": "5盘",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 466.12,
+      "image_path": "frames_holdout_v33/xingcha_1_s08_t0466.png",
+      "read_ms": 28.13,
+      "infer_ms": 193.9,
+      "gt": {
+        "stage": "2-6",
+        "gold": 20,
+        "level": 5,
+        "hp": "UNKNOWN",
+        "shop": [
+          "巴德",
+          "EMPTY",
+          "吉格斯",
+          "EMPTY",
+          "芸阿娜"
+        ]
+      },
+      "pred": {
+        "stage": "2-6",
+        "gold": 20,
+        "level": 5,
+        "hp": "UNKNOWN",
+        "shop": [
+          "巴德",
+          "EMPTY",
+          "吉格斯",
+          "EMPTY",
+          "芸阿娜"
+        ]
+      },
+      "raw": {
+        "stage": "2-6",
+        "gold": "20",
+        "level": "5级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 509.39,
+      "image_path": "frames_holdout_v33/xingcha_1_s09_t0509.png",
+      "read_ms": 20.58,
+      "infer_ms": 194.14,
+      "gt": {
+        "stage": "2-6",
+        "gold": 21,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "巴德",
+          "EMPTY",
+          "吉格斯",
+          "EMPTY",
+          "芸阿娜"
+        ]
+      },
+      "pred": {
+        "stage": "2-6",
+        "gold": 21,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "巴德",
+          "EMPTY",
+          "吉格斯",
+          "EMPTY",
+          "芸阿娜"
+        ]
+      },
+      "raw": {
+        "stage": "2-6",
+        "gold": "21",
+        "level": "5级",
+        "hp": "dm_r0:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 552.65,
+      "image_path": "frames_holdout_v33/xingcha_1_s10_t0553.png",
+      "read_ms": 27.27,
+      "infer_ms": 227.49,
+      "gt": {
+        "stage": "2-7",
+        "gold": 29,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "卡莎",
+          "塔里克",
+          "EMPTY",
+          "瑟提",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "2-7",
+        "gold": 29,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "卡莎",
+          "塔里克",
+          "EMPTY",
+          "瑟提",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "2-7",
+        "gold": "29",
+        "level": "5级",
+        "hp": "r4:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 595.92,
+      "image_path": "frames_holdout_v33/xingcha_1_s11_t0596.png",
+      "read_ms": 25.42,
+      "infer_ms": 190.15,
+      "gt": {
+        "stage": "3-1",
+        "gold": 40,
+        "level": 5,
+        "hp": "UNKNOWN",
+        "shop": [
+          "古拉加斯",
+          "内瑟斯",
+          "EMPTY",
+          "韦鲁斯",
+          "贾克斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 40,
+        "level": 5,
+        "hp": "UNKNOWN",
+        "shop": [
+          "古拉加斯",
+          "内瑟斯",
+          "EMPTY",
+          "韦鲁斯",
+          "贾克斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "40",
+        "level": "5级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 639.18,
+      "image_path": "frames_holdout_v33/xingcha_1_s12_t0639.png",
+      "read_ms": 24.99,
+      "infer_ms": 208.6,
+      "gt": {
+        "stage": "3-1",
+        "gold": 41,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "古拉加斯",
+          "内瑟斯",
+          "EMPTY",
+          "韦鲁斯",
+          "贾克斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 41,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "古拉加斯",
+          "内瑟斯",
+          "EMPTY",
+          "韦鲁斯",
+          "贾克斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "41",
+        "level": "5级",
+        "hp": "r3:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 682.45,
+      "image_path": "frames_holdout_v33/xingcha_1_s13_t0682.png",
+      "read_ms": 25.1,
+      "infer_ms": 214.74,
+      "gt": {
+        "stage": "3-2",
+        "gold": 48,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "加里奥",
+          "卡特琳娜",
+          "EMPTY",
+          "卡蜜尔",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 48,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "加里奥",
+          "卡特琳娜",
+          "EMPTY",
+          "卡蜜尔",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "48",
+        "level": "5级",
+        "hp": "r3:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 725.71,
+      "image_path": "frames_holdout_v33/xingcha_1_s14_t0726.png",
+      "read_ms": 23.11,
+      "infer_ms": 243.26,
+      "gt": {
+        "stage": "3-2",
+        "gold": 49,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "加里奥",
+          "卡特琳娜",
+          "EMPTY",
+          "卡蜜尔",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 49,
+        "level": 5,
+        "hp": 87,
+        "shop": [
+          "加里奥",
+          "卡特琳娜",
+          "EMPTY",
+          "卡蜜尔",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "49",
+        "level": "5级",
+        "hp": "dm_r0:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 768.98,
+      "image_path": "frames_holdout_v33/xingcha_1_s15_t0769.png",
+      "read_ms": 28.13,
+      "infer_ms": 153.94,
+      "gt": {
+        "stage": "3-3",
+        "gold": 52,
+        "level": 5,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "伊莉丝",
+          "奥拉夫",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "3-3",
+        "gold": 52,
+        "level": 5,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "伊莉丝",
+          "奥拉夫",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "3-3",
+        "gold": "52",
+        "level": "5级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 812.24,
+      "image_path": "frames_holdout_v33/xingcha_1_s16_t0812.png",
+      "read_ms": 29.34,
+      "infer_ms": 86.82,
+      "gt": {
+        "stage": "3-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 87,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "3-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 87,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "3-4",
+        "gold": "",
+        "level": "",
+        "hp": "dm_r0:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 855.51,
+      "image_path": "frames_holdout_v33/xingcha_1_s17_t0856.png",
+      "read_ms": 24.84,
+      "infer_ms": 210.7,
+      "gt": {
+        "stage": "3-5",
+        "gold": 54,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "佛耶戈",
+          "伊泽瑞尔",
+          "EMPTY",
+          "卡莎",
+          "加里奥"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 54,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "佛耶戈",
+          "伊泽瑞尔",
+          "EMPTY",
+          "卡莎",
+          "加里奥"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "54",
+        "level": "6级",
+        "hp": "dm_r0:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 898.78,
+      "image_path": "frames_holdout_v33/xingcha_1_s18_t0899.png",
+      "read_ms": 23.88,
+      "infer_ms": 219.83,
+      "gt": {
+        "stage": "3-5",
+        "gold": 57,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "佛耶戈",
+          "伊泽瑞尔",
+          "EMPTY",
+          "卡莎",
+          "加里奥"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 57,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "佛耶戈",
+          "伊泽瑞尔",
+          "EMPTY",
+          "卡莎",
+          "加里奥"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "57",
+        "level": "6级",
+        "hp": "dm_r0:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 942.04,
+      "image_path": "frames_holdout_v33/xingcha_1_s19_t0942.png",
+      "read_ms": 24.51,
+      "infer_ms": 249.67,
+      "gt": {
+        "stage": "3-6",
+        "gold": 69,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "烈娜塔·戈拉斯克",
+          "塔里克",
+          "布隆",
+          "EMPTY",
+          "巴德"
+        ]
+      },
+      "pred": {
+        "stage": "3-6",
+        "gold": 69,
+        "level": 6,
+        "hp": 87,
+        "shop": [
+          "烈娜塔·戈拉斯克",
+          "塔里克",
+          "布隆",
+          "EMPTY",
+          "巴德"
+        ]
+      },
+      "raw": {
+        "stage": "3-6",
+        "gold": "69",
+        "level": "6级",
+        "hp": "dm_r0:87"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 985.31,
+      "image_path": "frames_holdout_v33/xingcha_1_s20_t0985.png",
+      "read_ms": 27.66,
+      "infer_ms": 234.01,
+      "gt": {
+        "stage": "3-6",
+        "gold": 57,
+        "level": 6,
+        "hp": 79,
+        "shop": [
+          "烈娜塔·戈拉斯克",
+          "塔里克",
+          "布隆",
+          "EMPTY",
+          "巴德"
+        ]
+      },
+      "pred": {
+        "stage": "3-6",
+        "gold": 57,
+        "level": 6,
+        "hp": 79,
+        "shop": [
+          "烈娜塔·戈拉斯克",
+          "塔里克",
+          "布隆",
+          "EMPTY",
+          "巴德"
+        ]
+      },
+      "raw": {
+        "stage": "3-6",
+        "gold": "57",
+        "level": "6级",
+        "hp": "r1:79"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1028.57,
+      "image_path": "frames_holdout_v33/xingcha_1_s21_t1029.png",
+      "read_ms": 25.68,
+      "infer_ms": 184.18,
+      "gt": {
+        "stage": "3-7",
+        "gold": 77,
+        "level": 6,
+        "hp": "UNKNOWN",
+        "shop": [
+          "梅尔",
+          "莉莉娅",
+          "塔里克",
+          "佐伊",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "3-7",
+        "gold": 77,
+        "level": 6,
+        "hp": "UNKNOWN",
+        "shop": [
+          "梅尔",
+          "莉莉娅",
+          "塔里克",
+          "佐伊",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "3-7",
+        "gold": "77",
+        "level": "6级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1071.84,
+      "image_path": "frames_holdout_v33/xingcha_1_s22_t1072.png",
+      "read_ms": 28.47,
+      "infer_ms": 112.22,
+      "gt": {
+        "stage": "4-1",
+        "gold": 54,
+        "level": 7,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": 54,
+        "level": 7,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "54",
+        "level": "7级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1115.1,
+      "image_path": "frames_holdout_v33/xingcha_1_s23_t1115.png",
+      "read_ms": 35.15,
+      "infer_ms": 133.48,
+      "gt": {
+        "stage": "4-1",
+        "gold": 55,
+        "level": 7,
+        "hp": 79,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": 55,
+        "level": 7,
+        "hp": 79,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "55",
+        "level": "7级",
+        "hp": "r0:79"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1158.37,
+      "image_path": "frames_holdout_v33/xingcha_1_s24_t1158.png",
+      "read_ms": 30.99,
+      "infer_ms": 219.85,
+      "gt": {
+        "stage": "4-2",
+        "gold": 76,
+        "level": 7,
+        "hp": 79,
+        "shop": [
+          "巴德",
+          "阿木木",
+          "EMPTY",
+          "卡蜜尔",
+          "巴德"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": 76,
+        "level": 7,
+        "hp": 79,
+        "shop": [
+          "巴德",
+          "阿木木",
+          "EMPTY",
+          "卡蜜尔",
+          "巴德"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "76",
+        "level": "7级",
+        "hp": "r0:79"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1201.63,
+      "image_path": "frames_holdout_v33/xingcha_1_s25_t1202.png",
+      "read_ms": 25.31,
+      "infer_ms": 211.51,
+      "gt": {
+        "stage": "4-2",
+        "gold": 57,
+        "level": 7,
+        "hp": 69,
+        "shop": [
+          "巴德",
+          "阿木木",
+          "EMPTY",
+          "卡蜜尔",
+          "巴德"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": 57,
+        "level": 7,
+        "hp": 69,
+        "shop": [
+          "巴德",
+          "阿木木",
+          "EMPTY",
+          "卡蜜尔",
+          "巴德"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "57",
+        "level": "7级",
+        "hp": "dm_r0:69"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1244.9,
+      "image_path": "frames_holdout_v33/xingcha_1_s26_t1245.png",
+      "read_ms": 23.47,
+      "infer_ms": 197.23,
+      "gt": {
+        "stage": "4-3",
+        "gold": 78,
+        "level": 7,
+        "hp": 69,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "德莱文",
+          "伊莉丝",
+          "斯维因"
+        ]
+      },
+      "pred": {
+        "stage": "4-3",
+        "gold": 78,
+        "level": 7,
+        "hp": 69,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "德莱文",
+          "伊莉丝",
+          "斯维因"
+        ]
+      },
+      "raw": {
+        "stage": "4-3",
+        "gold": "78",
+        "level": "7级",
+        "hp": "dm_r0:69"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1288.16,
+      "image_path": "frames_holdout_v33/xingcha_1_s27_t1288.png",
+      "read_ms": 28.89,
+      "infer_ms": 74.61,
+      "gt": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 69,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 69,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-4",
+        "gold": "",
+        "level": "",
+        "hp": "r0:69"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1331.43,
+      "image_path": "frames_holdout_v33/xingcha_1_s28_t1331.png",
+      "read_ms": 28.05,
+      "infer_ms": 255.98,
+      "gt": {
+        "stage": "4-5",
+        "gold": 57,
+        "level": 8,
+        "hp": 69,
+        "shop": [
+          "约里克",
+          "拉克丝",
+          "阿木木",
+          "佛耶戈",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 57,
+        "level": 8,
+        "hp": 69,
+        "shop": [
+          "约里克",
+          "拉克丝",
+          "阿木木",
+          "佛耶戈",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "57",
+        "level": "8级",
+        "hp": "r0:69"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1374.69,
+      "image_path": "frames_holdout_v33/xingcha_1_s29_t1375.png",
+      "read_ms": 25.67,
+      "infer_ms": 208.25,
+      "gt": {
+        "stage": "4-5",
+        "gold": 54,
+        "level": 8,
+        "hp": 57,
+        "shop": [
+          "约里克",
+          "拉克丝",
+          "阿木木",
+          "佛耶戈",
+          "拉克丝"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 54,
+        "level": 8,
+        "hp": 57,
+        "shop": [
+          "约里克",
+          "拉克丝",
+          "阿木木",
+          "EMPTY",
+          "拉克丝"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "54",
+        "level": "8级",
+        "hp": "r2:57"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1417.96,
+      "image_path": "frames_holdout_v33/xingcha_1_s30_t1418.png",
+      "read_ms": 23.8,
+      "infer_ms": 227.2,
+      "gt": {
+        "stage": "4-6",
+        "gold": 49,
+        "level": 8,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "阿狸",
+          "布隆",
+          "阿萝拉",
+          "梅尔"
+        ]
+      },
+      "pred": {
+        "stage": "4-6",
+        "gold": 49,
+        "level": 8,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "阿狸",
+          "布隆",
+          "阿萝拉",
+          "梅尔"
+        ]
+      },
+      "raw": {
+        "stage": "4-6",
+        "gold": "49",
+        "level": "8级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1461.22,
+      "image_path": "frames_holdout_v33/xingcha_1_s31_t1461.png",
+      "read_ms": 24.29,
+      "infer_ms": 183.88,
+      "gt": {
+        "stage": "4-7",
+        "gold": 52,
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "卡莎",
+          "贝蕾亚",
+          "雷克顿",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-7",
+        "gold": 52,
+        "level": "UNKNOWN",
+        "hp": "UNKNOWN",
+        "shop": [
+          "卡莎",
+          "贝蕾亚",
+          "雷克顿",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-7",
+        "gold": "52",
+        "level": "N",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1504.49,
+      "image_path": "frames_holdout_v33/xingcha_1_s32_t1504.png",
+      "read_ms": 29.64,
+      "infer_ms": 178.13,
+      "gt": {
+        "stage": "5-1",
+        "gold": 49,
+        "level": 8,
+        "hp": 57,
+        "shop": [
+          "EMPTY",
+          "布隆",
+          "EMPTY",
+          "洛克",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "5-1",
+        "gold": 49,
+        "level": 8,
+        "hp": 57,
+        "shop": [
+          "EMPTY",
+          "布隆",
+          "EMPTY",
+          "洛克",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "5-1",
+        "gold": "49",
+        "level": "8级",
+        "hp": "r1:57"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1547.76,
+      "image_path": "frames_holdout_v33/xingcha_1_s33_t1548.png",
+      "read_ms": 28.01,
+      "infer_ms": 140.4,
+      "gt": {
+        "stage": "5-1",
+        "gold": 49,
+        "level": 8,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "布隆",
+          "EMPTY",
+          "洛克",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "5-1",
+        "gold": 49,
+        "level": 8,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "布隆",
+          "EMPTY",
+          "洛克",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "5-1",
+        "gold": "49",
+        "level": "8级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1591.02,
+      "image_path": "frames_holdout_v33/xingcha_1_s34_t1591.png",
+      "read_ms": 28.65,
+      "infer_ms": 176.08,
+      "gt": {
+        "stage": "5-2",
+        "gold": 51,
+        "level": 8,
+        "hp": "UNKNOWN",
+        "shop": [
+          "希瓦娜",
+          "洛克",
+          "卢锡安",
+          "EMPTY",
+          "卢锡安"
+        ]
+      },
+      "pred": {
+        "stage": "5-2",
+        "gold": 51,
+        "level": 8,
+        "hp": "UNKNOWN",
+        "shop": [
+          "希瓦娜",
+          "洛克",
+          "卢锡安",
+          "EMPTY",
+          "卢锡安"
+        ]
+      },
+      "raw": {
+        "stage": "5-2",
+        "gold": "51",
+        "level": "8级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1634.29,
+      "image_path": "frames_holdout_v33/xingcha_1_s35_t1634.png",
+      "read_ms": 26.47,
+      "infer_ms": 241.62,
+      "gt": {
+        "stage": "5-3",
+        "gold": 65,
+        "level": 8,
+        "hp": 46,
+        "shop": [
+          "古拉加斯",
+          "莉莉娅",
+          "玛尔扎哈",
+          "妮蔻",
+          "雷克顿"
+        ]
+      },
+      "pred": {
+        "stage": "5-3",
+        "gold": 65,
+        "level": 8,
+        "hp": 46,
+        "shop": [
+          "古拉加斯",
+          "莉莉娅",
+          "玛尔扎哈",
+          "妮蔻",
+          "雷克顿"
+        ]
+      },
+      "raw": {
+        "stage": "5-3",
+        "gold": "65",
+        "level": "8级",
+        "hp": "r2:46"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1677.55,
+      "image_path": "frames_holdout_v33/xingcha_1_s36_t1678.png",
+      "read_ms": 25.86,
+      "infer_ms": 213.26,
+      "gt": {
+        "stage": "5-3",
+        "gold": 59,
+        "level": 8,
+        "hp": 46,
+        "shop": [
+          "阿木木",
+          "EMPTY",
+          "卡莎",
+          "俄洛伊",
+          "永恩"
+        ]
+      },
+      "pred": {
+        "stage": "5-3",
+        "gold": 59,
+        "level": 8,
+        "hp": 46,
+        "shop": [
+          "阿木木",
+          "EMPTY",
+          "卡莎",
+          "俄洛伊",
+          "永恩"
+        ]
+      },
+      "raw": {
+        "stage": "5-3",
+        "gold": "59",
+        "level": "8级",
+        "hp": "dm_r0:46"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1720.82,
+      "image_path": "frames_holdout_v33/xingcha_1_s37_t1721.png",
+      "read_ms": 28.17,
+      "infer_ms": 211.43,
+      "gt": {
+        "stage": "5-5",
+        "gold": 74,
+        "level": 8,
+        "hp": 35,
+        "shop": [
+          "贾克斯",
+          "蔚",
+          "安妮",
+          "约里克",
+          "奎桑提"
+        ]
+      },
+      "pred": {
+        "stage": "5-5",
+        "gold": 74,
+        "level": 8,
+        "hp": 35,
+        "shop": [
+          "贾克斯",
+          "蔚",
+          "安妮",
+          "约里克",
+          "奎桑提"
+        ]
+      },
+      "raw": {
+        "stage": "5-5",
+        "gold": "74",
+        "level": "8级",
+        "hp": "dm_r0:35"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1764.08,
+      "image_path": "frames_holdout_v33/xingcha_1_s38_t1764.png",
+      "read_ms": 25.29,
+      "infer_ms": 265.63,
+      "gt": {
+        "stage": "5-5",
+        "gold": 9,
+        "level": 9,
+        "hp": 35,
+        "shop": [
+          "卡莎",
+          "卡莎",
+          "妮蔻",
+          "泽丽",
+          "烬"
+        ]
+      },
+      "pred": {
+        "stage": "5-5",
+        "gold": 9,
+        "level": 9,
+        "hp": 35,
+        "shop": [
+          "卡莎",
+          "卡莎",
+          "妮蔻",
+          "泽丽",
+          "烬"
+        ]
+      },
+      "raw": {
+        "stage": "5-5",
+        "gold": "9",
+        "level": "9级",
+        "hp": "dm_r0:35"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1807.35,
+      "image_path": "frames_holdout_v33/xingcha_1_s39_t1807.png",
+      "read_ms": 27.27,
+      "infer_ms": 154.14,
+      "gt": {
+        "stage": "5-6",
+        "gold": 11,
+        "level": 9,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "悠米",
+          "EMPTY",
+          "古拉加斯",
+          "梅尔"
+        ]
+      },
+      "pred": {
+        "stage": "5-6",
+        "gold": 11,
+        "level": 9,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "悠米",
+          "EMPTY",
+          "古拉加斯",
+          "梅尔"
+        ]
+      },
+      "raw": {
+        "stage": "5-6",
+        "gold": "11",
+        "level": "9级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1850.61,
+      "image_path": "frames_holdout_v33/xingcha_1_s40_t1851.png",
+      "read_ms": 25.08,
+      "infer_ms": 206.6,
+      "gt": {
+        "stage": "5-6",
+        "gold": 3,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "加里奥",
+          "安妮",
+          "努努和威朗普",
+          "约里克",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "5-6",
+        "gold": 3,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "加里奥",
+          "安妮",
+          "努努和威朗普",
+          "约里克",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "5-6",
+        "gold": "3",
+        "level": "9级",
+        "hp": "dm_r0:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1893.88,
+      "image_path": "frames_holdout_v33/xingcha_1_s41_t1894.png",
+      "read_ms": 28.39,
+      "infer_ms": 223.8,
+      "gt": {
+        "stage": "5-7",
+        "gold": 28,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "安妮",
+          "布隆",
+          "卡尔萨斯",
+          "卢锡安",
+          "格雷福斯"
+        ]
+      },
+      "pred": {
+        "stage": "5-7",
+        "gold": 28,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "安妮",
+          "布隆",
+          "卡尔萨斯",
+          "卢锡安",
+          "格雷福斯"
+        ]
+      },
+      "raw": {
+        "stage": "5-7",
+        "gold": "28",
+        "level": "9级",
+        "hp": "dm_r0:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1937.14,
+      "image_path": "frames_holdout_v33/xingcha_1_s42_t1937.png",
+      "read_ms": 28.39,
+      "infer_ms": 217.65,
+      "gt": {
+        "stage": "6-1",
+        "gold": 11,
+        "level": 9,
+        "hp": "UNKNOWN",
+        "shop": [
+          "贝蕾亚",
+          "玛尔扎哈",
+          "霞",
+          "赛娜",
+          "赛娜"
+        ]
+      },
+      "pred": {
+        "stage": "6-1",
+        "gold": 11,
+        "level": 9,
+        "hp": "UNKNOWN",
+        "shop": [
+          "贝蕾亚",
+          "玛尔扎哈",
+          "霞",
+          "赛娜",
+          "赛娜"
+        ]
+      },
+      "raw": {
+        "stage": "6-1",
+        "gold": "11",
+        "level": "9级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 1980.41,
+      "image_path": "frames_holdout_v33/xingcha_1_s43_t1980.png",
+      "read_ms": 26.58,
+      "infer_ms": 248.11,
+      "gt": {
+        "stage": "6-2",
+        "gold": 12,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "雷克顿",
+          "悠米",
+          "阿狸",
+          "悠米",
+          "永恩"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 12,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "雷克顿",
+          "悠米",
+          "阿狸",
+          "悠米",
+          "永恩"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "12",
+        "level": "9级",
+        "hp": "r1:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 2023.67,
+      "image_path": "frames_holdout_v33/xingcha_1_s44_t2024.png",
+      "read_ms": 24.7,
+      "infer_ms": 264.58,
+      "gt": {
+        "stage": "6-2",
+        "gold": 1,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "加里奥",
+          "亚索",
+          "安妮",
+          "EMPTY",
+          "卡尔萨斯"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 1,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "加里奥",
+          "亚索",
+          "安妮",
+          "EMPTY",
+          "卡尔萨斯"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "1 | 1 | 1",
+        "level": "9级",
+        "hp": "r1:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 2066.94,
+      "image_path": "frames_holdout_v33/xingcha_1_s45_t2067.png",
+      "read_ms": 26.29,
+      "infer_ms": 343.66,
+      "gt": {
+        "stage": "6-3",
+        "gold": 5,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "奎桑提",
+          "努努和威朗普",
+          "烬",
+          "蕾欧娜",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "6-3",
+        "gold": 5,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "奎桑提",
+          "努努和威朗普",
+          "烬",
+          "蕾欧娜",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "6-3",
+        "gold": "5",
+        "level": "9级",
+        "hp": "r1:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 2110.2,
+      "image_path": "frames_holdout_v33/xingcha_1_s46_t2110.png",
+      "read_ms": 30.46,
+      "infer_ms": 107.09,
+      "gt": {
+        "stage": "6-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 23,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "6-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 23,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "6-4",
+        "gold": "",
+        "level": "",
+        "hp": "dm_r0:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 2153.47,
+      "image_path": "frames_holdout_v33/xingcha_1_s47_t2153.png",
+      "read_ms": 33.58,
+      "infer_ms": 258.83,
+      "gt": {
+        "stage": "6-5",
+        "gold": 24,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "内瑟斯",
+          "阿木木",
+          "拉克丝",
+          "德莱文",
+          "德莱文"
+        ]
+      },
+      "pred": {
+        "stage": "6-5",
+        "gold": 24,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "内瑟斯",
+          "阿木木",
+          "拉克丝",
+          "德莱文",
+          "德莱文"
+        ]
+      },
+      "raw": {
+        "stage": "6-5",
+        "gold": "24",
+        "level": "9级",
+        "hp": "r1:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 2196.73,
+      "image_path": "frames_holdout_v33/xingcha_1_s48_t2197.png",
+      "read_ms": 25.83,
+      "infer_ms": 307.51,
+      "gt": {
+        "stage": "6-6",
+        "gold": 48,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "烬",
+          "佛耶戈",
+          "卡尔萨斯",
+          "贾克斯",
+          "阿狸"
+        ]
+      },
+      "pred": {
+        "stage": "6-6",
+        "gold": 48,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "烬",
+          "佛耶戈",
+          "卡尔萨斯",
+          "贾克斯",
+          "阿狸"
+        ]
+      },
+      "raw": {
+        "stage": "6-6",
+        "gold": "48",
+        "level": "9级",
+        "hp": "r0:23"
+      }
+    },
+    {
+      "video_id": "BV1G1k9z8Epx",
+      "author": "xingcha",
+      "timestamp_sec": 2240.0,
+      "image_path": "frames_holdout_v33/xingcha_1_s49_t2240.png",
+      "read_ms": 25.79,
+      "infer_ms": 287.34,
+      "gt": {
+        "stage": "6-6",
+        "gold": 55,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "烬",
+          "佛耶戈",
+          "卡尔萨斯",
+          "贾克斯",
+          "阿狸"
+        ]
+      },
+      "pred": {
+        "stage": "6-6",
+        "gold": 55,
+        "level": 9,
+        "hp": 23,
+        "shop": [
+          "烬",
+          "佛耶戈",
+          "卡尔萨斯",
+          "贾克斯",
+          "阿狸"
+        ]
+      },
+      "raw": {
+        "stage": "6-6",
+        "gold": "55",
+        "level": "9级",
+        "hp": "dm_r0:23"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 120.0,
+      "image_path": "frames_holdout_v33/fanta_1_s00_t0120.png",
+      "read_ms": 25.3,
+      "infer_ms": 160.53,
+      "gt": {
+        "stage": "1-4",
+        "gold": 0,
+        "level": 3,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "1-4",
+        "gold": 0,
+        "level": 3,
+        "hp": "UNKNOWN",
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "心 | 总 | &1 | 81-4",
+        "gold": "。",
+        "level": "了级",
+        "hp": "unit_inspect_panel"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 160.82,
+      "image_path": "frames_holdout_v33/fanta_1_s01_t0161.png",
+      "read_ms": 29.26,
+      "infer_ms": 282.09,
+      "gt": {
+        "stage": "2-1",
+        "gold": 10,
+        "level": 3,
+        "hp": 103,
+        "shop": [
+          "莉莉娅",
+          "伊莉丝",
+          "凯南",
+          "莉莉娅",
+          "古拉加斯"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": 10,
+        "level": 3,
+        "hp": 103,
+        "shop": [
+          "莉莉娅",
+          "伊莉丝",
+          "凯南",
+          "莉莉娅",
+          "古拉加斯"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "10",
+        "level": "了级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 201.63,
+      "image_path": "frames_holdout_v33/fanta_1_s02_t0202.png",
+      "read_ms": 29.8,
+      "infer_ms": 165.89,
+      "gt": {
+        "stage": "2-1",
+        "gold": 2,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "莉莉娅",
+          "伊莉丝",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-1",
+        "gold": 2,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "莉莉娅",
+          "伊莉丝",
+          "EMPTY",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "2-1",
+        "gold": "2",
+        "level": "4级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 242.45,
+      "image_path": "frames_holdout_v33/fanta_1_s03_t0242.png",
+      "read_ms": 27.22,
+      "infer_ms": 118.61,
+      "gt": {
+        "stage": "2-2",
+        "gold": 2,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "2-2",
+        "gold": 2,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-2",
+        "gold": "2",
+        "level": "4级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 283.27,
+      "image_path": "frames_holdout_v33/fanta_1_s04_t0283.png",
+      "read_ms": 24.64,
+      "infer_ms": 161.46,
+      "gt": {
+        "stage": "2-2",
+        "gold": 2,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "妮蔻",
+          "塔里克"
+        ]
+      },
+      "pred": {
+        "stage": "2-2",
+        "gold": 2,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "EMPTY",
+          "妮蔻",
+          "塔里克"
+        ]
+      },
+      "raw": {
+        "stage": "2-2",
+        "gold": "2",
+        "level": "4级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 324.08,
+      "image_path": "frames_holdout_v33/fanta_1_s05_t0324.png",
+      "read_ms": 23.71,
+      "infer_ms": 117.65,
+      "gt": {
+        "stage": "2-3",
+        "gold": 10,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 10,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "10",
+        "level": "4级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 364.9,
+      "image_path": "frames_holdout_v33/fanta_1_s06_t0365.png",
+      "read_ms": 24.28,
+      "infer_ms": 179.54,
+      "gt": {
+        "stage": "2-3",
+        "gold": 9,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "奥拉夫",
+          "卡特琳娜",
+          "妮蔻",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-3",
+        "gold": 9,
+        "level": 4,
+        "hp": 103,
+        "shop": [
+          "奥拉夫",
+          "卡特琳娜",
+          "妮蔻",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "2-3",
+        "gold": "9",
+        "level": "4级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 405.71,
+      "image_path": "frames_holdout_v33/fanta_1_s07_t0406.png",
+      "read_ms": 27.62,
+      "infer_ms": 69.29,
+      "gt": {
+        "stage": "2-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "2-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-4",
+        "gold": "",
+        "level": "",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 446.53,
+      "image_path": "frames_holdout_v33/fanta_1_s08_t0447.png",
+      "read_ms": 24.15,
+      "infer_ms": 203.41,
+      "gt": {
+        "stage": "2-5",
+        "gold": 10,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "卡蜜尔",
+          "凯隐",
+          "布隆",
+          "EMPTY",
+          "吉格斯"
+        ]
+      },
+      "pred": {
+        "stage": "2-5",
+        "gold": 10,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "卡蜜尔",
+          "凯隐",
+          "布隆",
+          "EMPTY",
+          "吉格斯"
+        ]
+      },
+      "raw": {
+        "stage": "2-5",
+        "gold": "10",
+        "level": "5级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 487.35,
+      "image_path": "frames_holdout_v33/fanta_1_s09_t0487.png",
+      "read_ms": 24.27,
+      "infer_ms": 173.78,
+      "gt": {
+        "stage": "2-5",
+        "gold": 20,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "凯隐",
+          "EMPTY",
+          "EMPTY",
+          "吉格斯"
+        ]
+      },
+      "pred": {
+        "stage": "2-5",
+        "gold": 20,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "凯隐",
+          "EMPTY",
+          "EMPTY",
+          "吉格斯"
+        ]
+      },
+      "raw": {
+        "stage": "2-5",
+        "gold": "20",
+        "level": "5级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 528.16,
+      "image_path": "frames_holdout_v33/fanta_1_s10_t0528.png",
+      "read_ms": 24.91,
+      "infer_ms": 75.51,
+      "gt": {
+        "stage": "2-6",
+        "gold": 28,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "拉克丝",
+          "EMPTY",
+          "卢锡安",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "2-6",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 103,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "2-6",
+        "gold": "",
+        "level": "",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 568.98,
+      "image_path": "frames_holdout_v33/fanta_1_s11_t0569.png",
+      "read_ms": 25.75,
+      "infer_ms": 215.37,
+      "gt": {
+        "stage": "2-7",
+        "gold": 36,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "巴德",
+          "辛德拉",
+          "EMPTY",
+          "莉莉娅",
+          "伊莉丝"
+        ]
+      },
+      "pred": {
+        "stage": "2-7",
+        "gold": 36,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "巴德",
+          "辛德拉",
+          "EMPTY",
+          "莉莉娅",
+          "伊莉丝"
+        ]
+      },
+      "raw": {
+        "stage": "2-7",
+        "gold": "36",
+        "level": "5级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 609.8,
+      "image_path": "frames_holdout_v33/fanta_1_s12_t0610.png",
+      "read_ms": 24.76,
+      "infer_ms": 214.81,
+      "gt": {
+        "stage": "3-1",
+        "gold": 50,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "霞",
+          "烈娜塔·戈拉斯克",
+          "伊泽瑞尔",
+          "瑟提"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 50,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "霞",
+          "烈娜塔·戈拉斯克",
+          "伊泽瑞尔",
+          "瑟提"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "50",
+        "level": "5级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 650.61,
+      "image_path": "frames_holdout_v33/fanta_1_s13_t0651.png",
+      "read_ms": 24.95,
+      "infer_ms": 200.33,
+      "gt": {
+        "stage": "3-1",
+        "gold": 52,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "烈娜塔·戈拉斯克",
+          "伊泽瑞尔",
+          "瑟提"
+        ]
+      },
+      "pred": {
+        "stage": "3-1",
+        "gold": 52,
+        "level": 5,
+        "hp": 103,
+        "shop": [
+          "EMPTY",
+          "EMPTY",
+          "烈娜塔·戈拉斯克",
+          "伊泽瑞尔",
+          "瑟提"
+        ]
+      },
+      "raw": {
+        "stage": "3-1",
+        "gold": "52",
+        "level": "5级",
+        "hp": "r0:103"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 691.43,
+      "image_path": "frames_holdout_v33/fanta_1_s14_t0691.png",
+      "read_ms": 25.25,
+      "infer_ms": 75.48,
+      "gt": {
+        "stage": "3-2",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 94,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 94,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "",
+        "level": "",
+        "hp": "r0:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 732.24,
+      "image_path": "frames_holdout_v33/fanta_1_s15_t0732.png",
+      "read_ms": 29.53,
+      "infer_ms": 216.76,
+      "gt": {
+        "stage": "3-2",
+        "gold": 56,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "EMPTY",
+          "贾克斯",
+          "奥拉夫",
+          "贝蕾亚",
+          "凯南"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 56,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "EMPTY",
+          "贾克斯",
+          "奥拉夫",
+          "贝蕾亚",
+          "凯南"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "56",
+        "level": "6级",
+        "hp": "r0:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 773.06,
+      "image_path": "frames_holdout_v33/fanta_1_s16_t0773.png",
+      "read_ms": 26.51,
+      "infer_ms": 218.65,
+      "gt": {
+        "stage": "3-2",
+        "gold": 57,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "EMPTY",
+          "贾克斯",
+          "奥拉夫",
+          "贝蕾亚",
+          "凯南"
+        ]
+      },
+      "pred": {
+        "stage": "3-2",
+        "gold": 57,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "EMPTY",
+          "贾克斯",
+          "奥拉夫",
+          "贝蕾亚",
+          "凯南"
+        ]
+      },
+      "raw": {
+        "stage": "3-2",
+        "gold": "57",
+        "level": "6级",
+        "hp": "r2:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 813.88,
+      "image_path": "frames_holdout_v33/fanta_1_s17_t0814.png",
+      "read_ms": 25.87,
+      "infer_ms": 198.11,
+      "gt": {
+        "stage": "3-3",
+        "gold": 50,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "卡尔萨斯",
+          "EMPTY",
+          "EMPTY",
+          "贾克斯",
+          "韦鲁斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-3",
+        "gold": 50,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "卡尔萨斯",
+          "EMPTY",
+          "EMPTY",
+          "贾克斯",
+          "韦鲁斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-3",
+        "gold": "50",
+        "level": "6级",
+        "hp": "r1:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 854.69,
+      "image_path": "frames_holdout_v33/fanta_1_s18_t0855.png",
+      "read_ms": 22.69,
+      "infer_ms": 186.84,
+      "gt": {
+        "stage": "3-3",
+        "gold": 51,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "卡尔萨斯",
+          "EMPTY",
+          "EMPTY",
+          "贾克斯",
+          "韦鲁斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-3",
+        "gold": 51,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "卡尔萨斯",
+          "EMPTY",
+          "EMPTY",
+          "贾克斯",
+          "韦鲁斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-3",
+        "gold": "51",
+        "level": "6级",
+        "hp": "dm_r0:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 895.51,
+      "image_path": "frames_holdout_v33/fanta_1_s19_t0896.png",
+      "read_ms": 25.0,
+      "infer_ms": 76.24,
+      "gt": {
+        "stage": "3-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 94,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "3-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 94,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "3-4",
+        "gold": "",
+        "level": "",
+        "hp": "r0:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 936.33,
+      "image_path": "frames_holdout_v33/fanta_1_s20_t0936.png",
+      "read_ms": 26.53,
+      "infer_ms": 218.9,
+      "gt": {
+        "stage": "3-5",
+        "gold": 50,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "赛娜",
+          "佐伊",
+          "EMPTY",
+          "安妮",
+          "卡尔萨斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 50,
+        "level": 6,
+        "hp": 94,
+        "shop": [
+          "赛娜",
+          "佐伊",
+          "EMPTY",
+          "安妮",
+          "卡尔萨斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "50",
+        "level": "6级",
+        "hp": "r0:94"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 977.14,
+      "image_path": "frames_holdout_v33/fanta_1_s21_t0977.png",
+      "read_ms": 32.56,
+      "infer_ms": 211.12,
+      "gt": {
+        "stage": "3-5",
+        "gold": 50,
+        "level": 6,
+        "hp": 86,
+        "shop": [
+          "赛娜",
+          "佐伊",
+          "EMPTY",
+          "安妮",
+          "卡尔萨斯"
+        ]
+      },
+      "pred": {
+        "stage": "3-5",
+        "gold": 50,
+        "level": 6,
+        "hp": 86,
+        "shop": [
+          "赛娜",
+          "佐伊",
+          "EMPTY",
+          "安妮",
+          "卡尔萨斯"
+        ]
+      },
+      "raw": {
+        "stage": "3-5",
+        "gold": "50",
+        "level": "6级",
+        "hp": "r0:86"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1017.96,
+      "image_path": "frames_holdout_v33/fanta_1_s22_t1018.png",
+      "read_ms": 25.47,
+      "infer_ms": 70.55,
+      "gt": {
+        "stage": "3-6",
+        "gold": 52,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          "奇亚娜",
+          "奥拉夫",
+          "加里奥",
+          "卡特琳娜",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "3-6",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 86,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "3-6",
+        "gold": "",
+        "level": "",
+        "hp": "r0:86"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1058.78,
+      "image_path": "frames_holdout_v33/fanta_1_s23_t1059.png",
+      "read_ms": 25.39,
+      "infer_ms": 211.26,
+      "gt": {
+        "stage": "3-7",
+        "gold": 55,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          "赛娜",
+          "卡莎",
+          "俄洛伊",
+          "安妮",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "3-7",
+        "gold": 55,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          "赛娜",
+          "卡莎",
+          "俄洛伊",
+          "安妮",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "3-7",
+        "gold": "55",
+        "level": "7级",
+        "hp": "r0:86"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1099.59,
+      "image_path": "frames_holdout_v33/fanta_1_s24_t1100.png",
+      "read_ms": 28.31,
+      "infer_ms": 247.26,
+      "gt": {
+        "stage": "4-1",
+        "gold": 78,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          null,
+          "古拉加斯",
+          "德莱文",
+          "布隆",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": 78,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          "UNKNOWN",
+          "古拉加斯",
+          "德莱文",
+          "布隆",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "78",
+        "level": "7级",
+        "hp": "r0:86"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1140.41,
+      "image_path": "frames_holdout_v33/fanta_1_s25_t1140.png",
+      "read_ms": 29.38,
+      "infer_ms": 212.39,
+      "gt": {
+        "stage": "4-1",
+        "gold": 66,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          "凯南",
+          "古拉加斯",
+          "德莱文",
+          "布隆",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-1",
+        "gold": 66,
+        "level": 7,
+        "hp": 86,
+        "shop": [
+          "凯南",
+          "古拉加斯",
+          "德莱文",
+          "布隆",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-1",
+        "gold": "66",
+        "level": "7级",
+        "hp": "r0:86"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1181.22,
+      "image_path": "frames_holdout_v33/fanta_1_s26_t1181.png",
+      "read_ms": 29.83,
+      "infer_ms": 241.19,
+      "gt": {
+        "stage": "4-2",
+        "gold": 62,
+        "level": 7,
+        "hp": 72,
+        "shop": [
+          "德莱文",
+          "斯维因",
+          "纳尔",
+          "贝蕾亚",
+          "纳尔"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": 62,
+        "level": 7,
+        "hp": 72,
+        "shop": [
+          "德莱文",
+          "斯维因",
+          "纳尔",
+          "贝蕾亚",
+          "纳尔"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "62",
+        "level": "7级",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1222.04,
+      "image_path": "frames_holdout_v33/fanta_1_s27_t1222.png",
+      "read_ms": 26.13,
+      "infer_ms": 206.02,
+      "gt": {
+        "stage": "4-2",
+        "gold": 8,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "EMPTY",
+          "雷克顿",
+          "卡莎",
+          "孙悟空",
+          "贝蕾亚"
+        ]
+      },
+      "pred": {
+        "stage": "4-2",
+        "gold": 8,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "EMPTY",
+          "雷克顿",
+          "卡莎",
+          "孙悟空",
+          "贝蕾亚"
+        ]
+      },
+      "raw": {
+        "stage": "4-2",
+        "gold": "8",
+        "level": "8级",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1262.86,
+      "image_path": "frames_holdout_v33/fanta_1_s28_t1263.png",
+      "read_ms": 26.31,
+      "infer_ms": 257.24,
+      "gt": {
+        "stage": "4-3",
+        "gold": 14,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "芸阿娜",
+          "佛耶戈",
+          "EMPTY",
+          "金克丝",
+          "弗拉基米尔"
+        ]
+      },
+      "pred": {
+        "stage": "4-3",
+        "gold": 14,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "芸阿娜",
+          "佛耶戈",
+          "EMPTY",
+          "金克丝",
+          "弗拉基米尔"
+        ]
+      },
+      "raw": {
+        "stage": "4-3",
+        "gold": "14",
+        "level": "8级",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1303.67,
+      "image_path": "frames_holdout_v33/fanta_1_s29_t1304.png",
+      "read_ms": 25.97,
+      "infer_ms": 182.57,
+      "gt": {
+        "stage": "4-3",
+        "gold": 10,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "芸阿娜",
+          "佛耶戈",
+          "EMPTY",
+          "EMPTY",
+          "弗拉基米尔"
+        ]
+      },
+      "pred": {
+        "stage": "4-3",
+        "gold": 10,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "芸阿娜",
+          "佛耶戈",
+          "EMPTY",
+          "EMPTY",
+          "弗拉基米尔"
+        ]
+      },
+      "raw": {
+        "stage": "4-3",
+        "gold": "10",
+        "level": "8级",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1344.49,
+      "image_path": "frames_holdout_v33/fanta_1_s30_t1344.png",
+      "read_ms": 29.56,
+      "infer_ms": 72.55,
+      "gt": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 72,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 72,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-4",
+        "gold": "",
+        "level": "",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1385.31,
+      "image_path": "frames_holdout_v33/fanta_1_s31_t1385.png",
+      "read_ms": 27.71,
+      "infer_ms": 116.16,
+      "gt": {
+        "stage": "4-5",
+        "gold": 30,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 30,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "30",
+        "level": "8级",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1426.12,
+      "image_path": "frames_holdout_v33/fanta_1_s32_t1426.png",
+      "read_ms": 24.34,
+      "infer_ms": 213.13,
+      "gt": {
+        "stage": "4-5",
+        "gold": 31,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "卡蜜尔",
+          "加里奥",
+          "约里克",
+          "梅尔",
+          "奇亚娜"
+        ]
+      },
+      "pred": {
+        "stage": "4-5",
+        "gold": 31,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "卡蜜尔",
+          "加里奥",
+          "约里克",
+          "梅尔",
+          "奇亚娜"
+        ]
+      },
+      "raw": {
+        "stage": "4-5",
+        "gold": "31",
+        "level": "8级",
+        "hp": "dm_r0:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1466.94,
+      "image_path": "frames_holdout_v33/fanta_1_s33_t1467.png",
+      "read_ms": 25.23,
+      "infer_ms": 183.08,
+      "gt": {
+        "stage": "4-6",
+        "gold": 32,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "佐伊",
+          "洛克",
+          "贝蕾亚",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-6",
+        "gold": 32,
+        "level": 8,
+        "hp": 72,
+        "shop": [
+          "佐伊",
+          "洛克",
+          "贝蕾亚",
+          "EMPTY",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-6",
+        "gold": "32",
+        "level": "8级",
+        "hp": "r2:72"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1507.76,
+      "image_path": "frames_holdout_v33/fanta_1_s34_t1508.png",
+      "read_ms": 28.19,
+      "infer_ms": 203.77,
+      "gt": {
+        "stage": "4-7",
+        "gold": 36,
+        "level": 8,
+        "hp": 64,
+        "shop": [
+          "塔里克",
+          "玛尔扎哈",
+          "布隆",
+          "伊泽瑞尔",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "4-7",
+        "gold": 36,
+        "level": 8,
+        "hp": 64,
+        "shop": [
+          "塔里克",
+          "玛尔扎哈",
+          "布隆",
+          "伊泽瑞尔",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "4-7",
+        "gold": "36",
+        "level": "8级",
+        "hp": "r2:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1548.57,
+      "image_path": "frames_holdout_v33/fanta_1_s35_t1549.png",
+      "read_ms": 26.79,
+      "infer_ms": 68.27,
+      "gt": {
+        "stage": "4-7",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 64,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "4-7",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 64,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "4-7",
+        "gold": "",
+        "level": "",
+        "hp": "r2:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1589.39,
+      "image_path": "frames_holdout_v33/fanta_1_s36_t1589.png",
+      "read_ms": 25.49,
+      "infer_ms": 201.4,
+      "gt": {
+        "stage": "5-1",
+        "gold": 58,
+        "level": 8,
+        "hp": 64,
+        "shop": [
+          "EMPTY",
+          "韦鲁斯",
+          "烈娜塔·戈拉斯克",
+          "烈娜塔·戈拉斯克",
+          "妮蔻"
+        ]
+      },
+      "pred": {
+        "stage": "5-1",
+        "gold": 58,
+        "level": 8,
+        "hp": 64,
+        "shop": [
+          "EMPTY",
+          "韦鲁斯",
+          "烈娜塔·戈拉斯克",
+          "烈娜塔·戈拉斯克",
+          "妮蔻"
+        ]
+      },
+      "raw": {
+        "stage": "5-1",
+        "gold": "58",
+        "level": "8级",
+        "hp": "r2:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1630.2,
+      "image_path": "frames_holdout_v33/fanta_1_s37_t1630.png",
+      "read_ms": 16.09,
+      "infer_ms": 199.18,
+      "gt": {
+        "stage": "5-1",
+        "gold": 59,
+        "level": 8,
+        "hp": 64,
+        "shop": [
+          "EMPTY",
+          "韦鲁斯",
+          "烈娜塔·戈拉斯克",
+          "烈娜塔·戈拉斯克",
+          "妮蔻"
+        ]
+      },
+      "pred": {
+        "stage": "5-1",
+        "gold": 59,
+        "level": 8,
+        "hp": 64,
+        "shop": [
+          "EMPTY",
+          "韦鲁斯",
+          "烈娜塔·戈拉斯克",
+          "烈娜塔·戈拉斯克",
+          "妮蔻"
+        ]
+      },
+      "raw": {
+        "stage": "5-1",
+        "gold": "59",
+        "level": "8级",
+        "hp": "r1:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1671.02,
+      "image_path": "frames_holdout_v33/fanta_1_s38_t1671.png",
+      "read_ms": 25.1,
+      "infer_ms": 71.92,
+      "gt": {
+        "stage": "5-2",
+        "gold": 1,
+        "level": 9,
+        "hp": 64,
+        "shop": [
+          "赛娜",
+          "洛克",
+          "EMPTY",
+          "EMPTY",
+          "阿狸"
+        ]
+      },
+      "pred": {
+        "stage": "5-2",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 64,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "5-2",
+        "gold": "",
+        "level": "",
+        "hp": "r1:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1711.84,
+      "image_path": "frames_holdout_v33/fanta_1_s39_t1712.png",
+      "read_ms": 26.74,
+      "infer_ms": 260.05,
+      "gt": {
+        "stage": "5-3",
+        "gold": 2,
+        "level": 9,
+        "hp": 64,
+        "shop": [
+          "金克丝",
+          "贝蕾亚",
+          "加里奥",
+          "玛尔扎哈",
+          "艾克"
+        ]
+      },
+      "pred": {
+        "stage": "5-3",
+        "gold": 2,
+        "level": 9,
+        "hp": 64,
+        "shop": [
+          "金克丝",
+          "贝蕾亚",
+          "加里奥",
+          "玛尔扎哈",
+          "艾克"
+        ]
+      },
+      "raw": {
+        "stage": "5-3",
+        "gold": "2",
+        "level": "9级",
+        "hp": "r0:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1752.65,
+      "image_path": "frames_holdout_v33/fanta_1_s40_t1753.png",
+      "read_ms": 26.33,
+      "infer_ms": 262.3,
+      "gt": {
+        "stage": "5-3",
+        "gold": 0,
+        "level": 9,
+        "hp": 64,
+        "shop": [
+          "纳尔",
+          "李青",
+          "孙悟空",
+          "奥拉夫",
+          "莉莉娅"
+        ]
+      },
+      "pred": {
+        "stage": "5-3",
+        "gold": 0,
+        "level": 9,
+        "hp": 64,
+        "shop": [
+          "纳尔",
+          "李青",
+          "孙悟空",
+          "奥拉夫",
+          "莉莉娅"
+        ]
+      },
+      "raw": {
+        "stage": "5-3",
+        "gold": "。",
+        "level": "9级",
+        "hp": "dm_r0:64"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1793.47,
+      "image_path": "frames_holdout_v33/fanta_1_s41_t1793.png",
+      "read_ms": 26.18,
+      "infer_ms": 76.43,
+      "gt": {
+        "stage": "5-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 53,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "pred": {
+        "stage": "5-4",
+        "gold": "UNKNOWN",
+        "level": "UNKNOWN",
+        "hp": 53,
+        "shop": [
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN",
+          "UNKNOWN"
+        ]
+      },
+      "raw": {
+        "stage": "5-4",
+        "gold": "",
+        "level": "",
+        "hp": "r1:53"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1834.29,
+      "image_path": "frames_holdout_v33/fanta_1_s42_t1834.png",
+      "read_ms": 26.23,
+      "infer_ms": 244.89,
+      "gt": {
+        "stage": "5-5",
+        "gold": 3,
+        "level": 9,
+        "hp": 53,
+        "shop": [
+          "艾克",
+          "斯维因",
+          "霞",
+          "永恩",
+          "巴德"
+        ]
+      },
+      "pred": {
+        "stage": "5-5",
+        "gold": 3,
+        "level": 9,
+        "hp": 53,
+        "shop": [
+          "艾克",
+          "斯维因",
+          "霞",
+          "永恩",
+          "巴德"
+        ]
+      },
+      "raw": {
+        "stage": "5-5",
+        "gold": "3",
+        "level": "9级",
+        "hp": "r1:53"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1875.1,
+      "image_path": "frames_holdout_v33/fanta_1_s43_t1875.png",
+      "read_ms": 29.23,
+      "infer_ms": 242.73,
+      "gt": {
+        "stage": "5-6",
+        "gold": 3,
+        "level": 9,
+        "hp": 53,
+        "shop": [
+          "卢锡安",
+          "卡莎",
+          "盖伦",
+          "努努和威朗普",
+          "厄运小姐"
+        ]
+      },
+      "pred": {
+        "stage": "5-6",
+        "gold": 3,
+        "level": 9,
+        "hp": 53,
+        "shop": [
+          "卢锡安",
+          "卡莎",
+          "盖伦",
+          "努努和威朗普",
+          "厄运小姐"
+        ]
+      },
+      "raw": {
+        "stage": "5-6",
+        "gold": "3",
+        "level": "9级",
+        "hp": "r0:53"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1915.92,
+      "image_path": "frames_holdout_v33/fanta_1_s44_t1916.png",
+      "read_ms": 26.59,
+      "infer_ms": 211.8,
+      "gt": {
+        "stage": "5-6",
+        "gold": 2,
+        "level": 9,
+        "hp": 53,
+        "shop": [
+          "卢锡安",
+          "卡莎",
+          "盖伦",
+          "努努和威朗普",
+          "EMPTY"
+        ]
+      },
+      "pred": {
+        "stage": "5-6",
+        "gold": 2,
+        "level": 9,
+        "hp": 53,
+        "shop": [
+          "卢锡安",
+          "卡莎",
+          "盖伦",
+          "努努和威朗普",
+          "EMPTY"
+        ]
+      },
+      "raw": {
+        "stage": "5-6",
+        "gold": "2",
+        "level": "9级",
+        "hp": "r0:53"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1956.73,
+      "image_path": "frames_holdout_v33/fanta_1_s45_t1957.png",
+      "read_ms": 30.09,
+      "infer_ms": 217.28,
+      "gt": {
+        "stage": "5-7",
+        "gold": 3,
+        "level": 9,
+        "hp": 38,
+        "shop": [
+          "EMPTY",
+          "洛克",
+          "拉克丝",
+          "斯维因",
+          "玛尔扎哈"
+        ]
+      },
+      "pred": {
+        "stage": "5-7",
+        "gold": 3,
+        "level": 9,
+        "hp": 38,
+        "shop": [
+          "EMPTY",
+          "洛克",
+          "拉克丝",
+          "斯维因",
+          "玛尔扎哈"
+        ]
+      },
+      "raw": {
+        "stage": "5-7",
+        "gold": "3",
+        "level": "9级",
+        "hp": "r0:38"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 1997.55,
+      "image_path": "frames_holdout_v33/fanta_1_s46_t1998.png",
+      "read_ms": 25.51,
+      "infer_ms": 255.19,
+      "gt": {
+        "stage": "6-1",
+        "gold": 3,
+        "level": 9,
+        "hp": 38,
+        "shop": [
+          "卢锡安",
+          "贝蕾亚",
+          "EMPTY",
+          "芮尔",
+          "吉格斯"
+        ]
+      },
+      "pred": {
+        "stage": "6-1",
+        "gold": 3,
+        "level": 9,
+        "hp": 38,
+        "shop": [
+          "卢锡安",
+          "贝蕾亚",
+          "EMPTY",
+          "芮尔",
+          "吉格斯"
+        ]
+      },
+      "raw": {
+        "stage": "6-1",
+        "gold": "3",
+        "level": "9级",
+        "hp": "r0:38"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 2038.37,
+      "image_path": "frames_holdout_v33/fanta_1_s47_t2038.png",
+      "read_ms": 25.85,
+      "infer_ms": 245.16,
+      "gt": {
+        "stage": "6-2",
+        "gold": 7,
+        "level": 9,
+        "hp": 24,
+        "shop": [
+          "梅尔",
+          "努努和威朗普",
+          "永恩",
+          "阿木木",
+          "斯维因"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 7,
+        "level": 9,
+        "hp": 24,
+        "shop": [
+          "梅尔",
+          "努努和威朗普",
+          "永恩",
+          "阿木木",
+          "斯维因"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "7",
+        "level": "9级",
+        "hp": "r1:24"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 2079.18,
+      "image_path": "frames_holdout_v33/fanta_1_s48_t2079.png",
+      "read_ms": 26.33,
+      "infer_ms": 279.86,
+      "gt": {
+        "stage": "6-2",
+        "gold": 1,
+        "level": 9,
+        "hp": 24,
+        "shop": [
+          "奈德丽",
+          "蔚",
+          "烬",
+          "辛德拉",
+          "金克丝"
+        ]
+      },
+      "pred": {
+        "stage": "6-2",
+        "gold": 1,
+        "level": 9,
+        "hp": 24,
+        "shop": [
+          "奈德丽",
+          "蔚",
+          "UNKNOWN",
+          "辛德拉",
+          "金克丝"
+        ]
+      },
+      "raw": {
+        "stage": "6-2",
+        "gold": "1",
+        "level": "9级",
+        "hp": "r1:24"
+      }
+    },
+    {
+      "video_id": "BV1NBSpzJE2n",
+      "author": "饭塔Fanta",
+      "timestamp_sec": 2120.0,
+      "image_path": "frames_holdout_v33/fanta_1_s49_t2120.png",
+      "read_ms": 27.53,
+      "infer_ms": 228.96,
+      "gt": {
+        "stage": "6-3",
+        "gold": 1,
+        "level": 9,
+        "hp": 24,
+        "shop": [
+          "斯维因",
+          "塔里克",
+          "阿木木",
+          "伊泽瑞尔",
+          "永恩"
+        ]
+      },
+      "pred": {
+        "stage": "6-3",
+        "gold": 1,
+        "level": 9,
+        "hp": 24,
+        "shop": [
+          "斯维因",
+          "塔里克",
+          "阿木木",
+          "伊泽瑞尔",
+          "永恩"
+        ]
+      },
+      "raw": {
+        "stage": "6-3",
+        "gold": "1",
+        "level": "9级",
+        "hp": "r0:24"
+      }
+    }
+  ],
+  "recognizer_sha256": "1319ffbc4074c6fd646537ea04d6029435d3325d998ae17e5ba5dab2d1cce02d",
+  "recognizer_version": "v33_frozen"
+}
