@@ -129,7 +129,7 @@ class P2BoardRecognizer:
         self.unit_3d_onnx = _ONNXIconModel(
             self.models_dir / "p2_unit_3d.onnx",
             self.models_dir / "p2_unit_3d_labels.json",
-            input_size=96,
+            input_size=112,
             threads=ocr_threads,
         )
 
@@ -210,10 +210,10 @@ class P2BoardRecognizer:
                 sprite = self.crop_3d_sprite(frame_bgr, cx_n, cy_n, vw, vh, vx, vy)
                 if sprite is not None:
                     pred_cid, p1_prob, ratio = self.unit_3d_onnx.predict_with_margin(sprite)
-                    if pred_cid and pred_cid in self.catalog.champions and p1_prob >= 0.55 and ratio >= 4.0:
+                    if pred_cid and pred_cid in self.catalog.champions and p1_prob >= 0.45 and ratio >= 3.0:
                         champ_id = pred_cid
                         champ_name = self.catalog.champions[pred_cid].name
-                        id_status = ObservationStatus.OBSERVED if p1_prob >= 0.70 else ObservationStatus.INFERRED
+                        id_status = ObservationStatus.OBSERVED if p1_prob >= 0.60 else ObservationStatus.INFERRED
                         id_source = "p2_unit_3d_onnx"
                         id_conf = p1_prob
 
