@@ -14,6 +14,7 @@ Grounded strictly in real CN PC TFT Set 19 (16:9) pixels:
 from __future__ import annotations
 
 import time
+from pathlib import Path
 from typing import Literal, Optional
 
 import cv2
@@ -24,7 +25,7 @@ from rapidocr_onnxruntime import RapidOCR
 from tft_livecoach.capture.roi import ROIProfile
 from tft_livecoach.core.catalog import TFTCatalog
 from tft_livecoach.core.schemas import ObservationStatus
-from tft_livecoach.vision.p1_recognizer import P1Recognizer
+from tft_livecoach.vision.p1_recognizer import P1Recognizer, _ONNXIconModel
 
 
 class EquippedItemObservation(BaseModel):
@@ -115,14 +116,39 @@ class P2BoardRecognizer:
         catalog: TFTCatalog,
         p1_recognizer: Optional[P1Recognizer] = None,
         ocr: Optional[RapidOCR] = None,
+        models_dir: str | Path = "models/p2",
         ocr_threads: int = 2,
     ) -> None:
         self.roi_profile = roi_profile
         self.catalog = catalog
         self.p1_recognizer = p1_recognizer
+        self.models_dir = Path(models_dir)
         self.ocr = ocr or (p1_recognizer.ocr if p1_recognizer is not None else RapidOCR(
             intra_op_num_threads=ocr_threads, inter_op_num_threads=1
         ))
+        self.unit_3d_onnx = _ONNXIconModel(
+            self.models_dir / "p2_unit_3d.onnx",
+            self.models_dir / "p2_unit_3d_labels.json",
+            input_size=96,
+            threads=ocr_threads,
+        )
+
+    @staticmethod
+    def crop_3d_sprite(
+        frame_bgr: np.ndarray, cx_n: float, cy_n: float, vw: int, vh: int, vx: int = 0, vy: int = 0
+    ) -> Optional[np.ndarray]:
+        """Crop centered 3D champion body patch (head to feet) directly below the unit's HP bar."""
+        fh, fw = frame_bgr.shape[:2]
+        half_w = int(round(0.038 * vw))
+        cx = vx + int(round(cx_n * vw))
+        cy = vy + int(round(cy_n * vh))
+        x1 = max(0, cx - half_w)
+        x2 = min(fw, cx + half_w)
+        y1 = max(0, cy + int(round(0.004 * vh)))
+        y2 = min(fh, cy + int(round(0.118 * vh)))
+        if (x2 - x1) < 20 or (y2 - y1) < 24:
+            return None
+        return frame_bgr[y1:y2, x1:x2]
 
     def recognize(
         self,
@@ -162,7 +188,7 @@ class P2BoardRecognizer:
         ally_bars = self._find_ally_bars(frame_bgr, vx, vy, vw, vh)
         sub_ms["ally_bars"] = round((time.perf_counter() - t0) * 1000.0, 2)
 
-        # 3. Star level, hex/bench mapping, equipped items, and sprite appearance
+        # 3. Star level, hex/bench mapping, equipped items, 3D ONNX classification, and sprite appearance
         t0 = time.perf_counter()
         board_units: list[UnitObservation] = []
         bench_units: list[UnitObservation] = []
@@ -175,6 +201,24 @@ class P2BoardRecognizer:
             equipped = self._detect_equipped_items(frame_bgr, gx, gy, bw, bh, vw, vh)
             feat = self._extract_sprite_feat(frame_bgr, gx, gy, bw, bh, vh) if extract_appearance else []
 
+            champ_id: Optional[str] = None
+            champ_name: Optional[str] = None
+            id_status = ObservationStatus.UNKNOWN
+            id_source = "unidentified_3d_sprite"
+            id_conf = 0.0
+            if self.unit_3d_onnx.available and phase == "prep":
+                sprite = self.crop_3d_sprite(frame_bgr, cx_n, cy_n, vw, vh, vx, vy)
+                if sprite is not None:
+                    pred_cid, p1_prob, ratio = self.unit_3d_onnx.predict_with_margin(sprite)
+                    if pred_cid and pred_cid in self.catalog.champions and (
+                        p1_prob >= 0.55 or (p1_prob >= 0.30 and ratio >= 2.8)
+                    ):
+                        champ_id = pred_cid
+                        champ_name = self.catalog.champions[pred_cid].name
+                        id_status = ObservationStatus.OBSERVED if p1_prob >= 0.65 else ObservationStatus.INFERRED
+                        id_source = "p2_unit_3d_onnx"
+                        id_conf = p1_prob
+
             unit = UnitObservation(
                 unit_uid=f"u_{frame_index}_{idx}",
                 zone=zone,
@@ -185,6 +229,11 @@ class P2BoardRecognizer:
                 cy_norm=round(cy_n, 4),
                 star_level=star,
                 star_status=star_status,
+                champion_id=champ_id,
+                champion_name=champ_name,
+                identity_status=id_status,
+                identity_source=id_source,
+                identity_confidence=id_conf,
                 equipped_items=equipped,
                 appearance_feat=feat,
             )

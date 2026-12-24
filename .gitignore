@@ -22,6 +22,8 @@ data/static/ddragon/icons*/
 data/exports/*.zip
 data/exports/p1_real_val_crops_tmp/
 
-# Trained binary model weights (put locally under models/p1/)
+# Trained binary model weights & harvested 3D sprite crops (distributed via Release zips)
 models/
+data/p2_3d_dataset/
+data/p2_3d_pilot/
 configs/user_calibration.json

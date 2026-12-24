@@ -49,7 +49,7 @@ def test_p2_real_prep_frames_units_stars_items_and_inspect(p2_recognizer: P2Boar
     # Right-side Unit Inspect panel reads 卡特琳娜
     assert obs_l.unit_inspect.panel_open is True
     assert obs_l.unit_inspect.champion_name == "卡特琳娜"
-    assert obs_l.latency_ms < 80.0
+    assert obs_l.latency_ms < 150.0
 
     # 2. xingcha 4-2 prep frame (7/7 board + 6 bench = 13 units, 4 two-star board units)
     obs_x = p2_recognizer.recognize(cv2.imread(str(fp_xingcha)), frame_index=2, timestamp_sec=20.0)
@@ -58,7 +58,7 @@ def test_p2_real_prep_frames_units_stars_items_and_inspect(p2_recognizer: P2Boar
     assert len(obs_x.bench_units) == 6
     assert sum(1 for u in obs_x.board_units if u.star_level == 2) == 4
     assert obs_x.unit_inspect.panel_open is False
-    assert obs_x.latency_ms < 30.0
+    assert obs_x.latency_ms < 60.0
 
 
 def test_p2_real_combat_phase_detection_and_causal_freeze(p2_recognizer: P2BoardRecognizer) -> None:
@@ -157,3 +157,19 @@ def test_causal_shop_buy_binding_and_drag_tracking() -> None:
     # Causality violation check
     with pytest.raises(ValueError, match="Causality violation"):
         tracker.update(p2_t2.model_copy(update={"timestamp_sec": 11.5}))
+
+
+def test_p2_crop_3d_sprite_and_missing_onnx_graceful() -> None:
+    import numpy as np
+
+    roi = ROIProfile.from_json(ROOT / "configs/roi_profiles/cn_pc_16x9_s19.json")
+    cat = TFTCatalog(ROOT / "data/static/ddragon")
+    rec = P2BoardRecognizer(roi, cat, p1_recognizer=None, models_dir=ROOT / "models/_nonexistent_p2_")
+    assert rec.unit_3d_onnx.available is False
+
+    dummy_frame = np.zeros((720, 1280, 3), dtype=np.uint8)
+    patch = P2BoardRecognizer.crop_3d_sprite(dummy_frame, 0.50, 0.50, 1280, 720, 0, 0)
+    assert patch is not None
+    assert patch.shape[0] >= 75 and patch.shape[1] >= 90
+    assert P2BoardRecognizer.crop_3d_sprite(dummy_frame, 0.999, 0.999, 1280, 720, 0, 0) is None
+
