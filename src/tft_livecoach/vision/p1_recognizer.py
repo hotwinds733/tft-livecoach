@@ -326,9 +326,9 @@ class _ONNXIconModel:
     def available(self) -> bool:
         return self.session is not None and len(self.labels) > 0
 
-    def predict(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float]:
+    def predict_with_margin(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float, float]:
         if not self.available or crop_bgr.size == 0:
-            return None, 0.0
+            return None, 0.0, 0.0
         rgb = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2RGB)
         resized = cv2.resize(rgb, (self.input_size, self.input_size), interpolation=cv2.INTER_AREA)
         x = resized.astype(np.float32) / 255.0
@@ -339,8 +339,15 @@ class _ONNXIconModel:
         logits = self.session.run(None, {self.input_name: tensor})[0][0]
         logits = logits - float(np.max(logits))
         probs = np.exp(logits) / float(np.sum(np.exp(logits)) + 1e-8)
-        idx = int(np.argmax(probs))
-        return self.labels[idx], round(float(probs[idx]), 4)
+        top2 = np.argsort(-probs)[:2]
+        p1 = float(probs[int(top2[0])])
+        p2 = float(probs[int(top2[1])]) if len(top2) > 1 else 0.0
+        ratio = p1 / max(p2, 1e-6)
+        return self.labels[int(top2[0])], round(p1, 4), round(ratio, 2)
+
+    def predict(self, crop_bgr: np.ndarray) -> tuple[Optional[str], float]:
+        pred, p1, _ = self.predict_with_margin(crop_bgr)
+        return pred, p1
 
 
 class _ItemIconClassifier:
@@ -514,8 +521,11 @@ class _AugmentIconClassifier:
         self, crop_bgr: np.ndarray, tier_hint: str = "unknown"
     ) -> tuple[Optional[str], float, Literal["onnx", "template", "none"], list[str]]:
         if self.onnx.available:
-            rep_id, conf = self.onnx.predict(crop_bgr)
+            rep_id, conf, ratio = self.onnx.predict_with_margin(crop_bgr)
             resolved, members = self.resolve_group(rep_id, tier_hint=tier_hint)
+            # With 295 classes + label smoothing, a clear top1/top2 ratio (>=3.0x) at p1>=0.25 is high certainty
+            if conf >= 0.25 and ratio >= 3.0:
+                conf = round(min(0.95, max(conf, 0.52 + 0.04 * min(ratio, 10.0))), 4)
             return resolved, conf, "onnx", members
         if self.feats is None or crop_bgr.size == 0:
             return None, 0.0, "none", []
