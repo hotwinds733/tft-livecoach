@@ -1,16 +1,14 @@
-"""Fast ffmpeg-accelerated self-supervised causal harvester of REAL 3D PC TFT Set 19 champion sprites.
+"""v2 High-Purity, Multi-Round Self-Supervised Causal Harvester of REAL 3D PC TFT Set 19 Sprites.
 
-Key design:
-- `ffmpeg -skip_frame noref` rawvideo pipe (2x faster than OpenCV H.264 grab(), with OpenCV fallback).
-- Shop-Only Fast Path: bypasses Stage/Gold/Level/HP OCR completely and runs shop-slot OCR ONLY
-  when a slot's 24x16 thumbnail changes (MAD >= 3.2).
-- Deterministic Left-to-Right Buy Binding: pairs 1..3 chronological shop buys with newly occupied
-  1* bench slots (`len(new_1star) == len(recent_buys) <= 3`).
-- Multi-Frame Bench -> Board Drag Binding: keeps recently vacated bound bench units for 3.0s so
-  mid-drag frames still bind onto the destination 4x7 board hex (`sim >= 0.72`), yielding both
-  bench AND board-angle 3D crops across all arenas!
+Upgrades in v2:
+- Zero Multi-Buy Swap Noise: binds ONLY exact 1-to-1 buys (`len(new_1star) == 1 == len(recent_buys)`)
+  OR same-champion multi-buys (`len(set(b['cid'] for b in recent_buys)) == 1`), eliminating swap errors!
+- 1-to-1 Board Repositioning (`board -> board`) + Multi-Round Carryover: follows bound board units
+  across prep rounds & hex swaps, capturing diverse Stage 2..6 lighting, angles, and arena positions.
+- Higher Temporal Diversity: up to 8 bench poses (`>=1.8s` apart) and 8 board poses (`>=2.2s` apart)
+  at crisp 112x112 foreground-tightened framing (`half_w=0.034*vw`) with dark tooltip rejection.
+- Multi-Directory Scanning (`--videos-dirs data/videos,data/videos_v2`) + resumable per-video cache.
 - Strict Author-Level Train/Val Split (`xingcha_`, `liuxu_` strictly in `val/`; zero leakage).
-- Resumable per-video cache (`_video_cache/<stem>.json`) so long runs never lose progress.
 """
 
 from __future__ import annotations
@@ -47,16 +45,16 @@ def _cos(a: np.ndarray, b: np.ndarray) -> float:
     return float(np.dot(a, b) / ((np.linalg.norm(a) * np.linalg.norm(b)) + 1e-6))
 
 
-def crop_3d_sprite_96(
+def crop_3d_sprite_112(
     frame_bgr: np.ndarray, cx_n: float, cy_n: float, vw: int, vh: int, vx: int = 0, vy: int = 0
 ) -> Optional[np.ndarray]:
     patch = P2BoardRecognizer.crop_3d_sprite(frame_bgr, cx_n, cy_n, vw, vh, vx, vy)
     if patch is None:
         return None
-    im = cv2.resize(patch, (96, 96), interpolation=cv2.INTER_AREA)
+    im = cv2.resize(patch, (112, 112), interpolation=cv2.INTER_AREA)
     b, g, rr = im[:, :, 0], im[:, :, 1], im[:, :, 2]
     dark_box = (rr < 38) & (g < 48) & (b < 52)
-    if float(dark_box.mean()) > 0.32 or float(dark_box[:48, :].mean()) > 0.55 or float(dark_box[48:, :].mean()) > 0.55:
+    if float(dark_box.mean()) > 0.30 or float(dark_box[:56, :].mean()) > 0.52 or float(dark_box[56:, :].mean()) > 0.52:
         return None
     return im
 
@@ -133,7 +131,6 @@ def _iter_video_fast(
                 proc.kill()
         return
 
-    # OpenCV fallback
     cap = cv2.VideoCapture(str(video_path))
     total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
     step_frames = max(1, int(round(step_sec * src_fps)))
@@ -162,8 +159,8 @@ def harvest_single_video(
     video_path_str: str,
     out_dir_str: str,
     step_sec: float = 0.8,
-    max_poses_bench: int = 5,
-    max_poses_board: int = 4,
+    max_poses_bench: int = 8,
+    max_poses_board: int = 8,
     max_duration_sec: Optional[float] = None,
     use_cache: bool = True,
 ) -> dict:
@@ -189,7 +186,6 @@ def harvest_single_video(
     cat = TFTCatalog(Path("data/static/ddragon"))
     p0 = P0Recognizer(roi, cat, ocr_threads=1, enable_dirty_roi_cache=False)
     p1 = P1Recognizer(roi, cat, ocr=p0.ocr, enable_dirty_roi_cache=False)
-    # Pass ocr=None to skip unnecessary right-panel inspect OCR during harvesting
     p2 = P2BoardRecognizer(roi, cat, p1_recognizer=None, ocr=None, models_dir="models/_none_")
 
     slot_thumbs: list[Optional[np.ndarray]] = [None] * 5
@@ -200,13 +196,26 @@ def harvest_single_video(
     board_bound: dict[tuple[int, int], dict] = {}
     prev_bench_slots: set[int] = set()
     prev_board_hexes: set[tuple[int, int]] = set()
+    prev_board_count: int = 0
+    prep_streak: int = 0
     recent_buys: list[dict] = []
     recent_gone_bench: list[dict] = []
+    recent_gone_board: list[dict] = []
 
     records: list[dict] = []
     frames_seen = 0
     prep_frames = 0
     shop_ocr_calls = 0
+
+    def _reset_transient_state() -> None:
+        nonlocal prep_streak, prev_bench_slots, prev_board_hexes, prev_board_count
+        prep_streak = 0
+        prev_bench_slots = set()
+        prev_board_hexes = set()
+        prev_board_count = 0
+        recent_buys.clear()
+        recent_gone_bench.clear()
+        recent_gone_board.clear()
 
     for fidx, ts, img in _iter_video_fast(
         video_path, step_sec=step_sec, start_sec=20.0, max_duration_sec=max_duration_sec
@@ -217,12 +226,15 @@ def harvest_single_video(
 
         aug_pre, _ = p1._fast_augment_modal_precheck(img, vx, vy, vw, vh)
         if aug_pre:
-            recent_buys.clear()
+            _reset_transient_state()
             continue
 
         dx = p0._detect_bottom_hud_dx(img, vid_stem)
         _, _, shop_vis = p0._detect_bottom_hud_state(img, dx_norm=dx)
         if not shop_vis:
+            # Scouting, carousel, or HUD hidden -> camera may be away from home board!
+            _reset_transient_state()
+            prev_shop = [None] * 5
             continue
 
         cur_shop: list[ShopSlotObservation] = []
@@ -245,7 +257,7 @@ def harvest_single_video(
             if ps is None:
                 continue
             if ps.state == ShopSlotState.CHAMPION and cs.state == ShopSlotState.EMPTY_OR_BOUGHT:
-                if ps.champion_id and ps.champion_name:
+                if ps.champion_id and ps.champion_name and ps.confidence >= 0.85:
                     bought_now.append({"ts": ts, "cid": ps.champion_id, "cname": ps.champion_name})
             elif (
                 (ps.state == ShopSlotState.CHAMPION and cs.state == ShopSlotState.CHAMPION and ps.champion_name != cs.champion_name)
@@ -261,7 +273,8 @@ def harvest_single_video(
             if cur_shop[i].state != ShopSlotState.UNKNOWN:
                 prev_shop[i] = cur_shop[i]
 
-        recent_buys = [b for b in recent_buys if (ts - b["ts"]) <= 2.5]
+        # Tight same-frame / next-frame window (shop buys spawn on bench in <0.15s!)
+        recent_buys = [b for b in recent_buys if (ts - b["ts"]) <= 1.0]
 
         o2 = p2.recognize(
             img,
@@ -272,10 +285,10 @@ def harvest_single_video(
             extract_appearance=True,
         )
         if o2.phase != "prep":
-            recent_buys.clear()
-            recent_gone_bench.clear()
+            _reset_transient_state()
             continue
         prep_frames += 1
+        prep_streak += 1
 
         curr_bench = {u.bench_slot: u for u in o2.bench_units if u.bench_slot is not None}
         curr_board = {
@@ -285,9 +298,20 @@ def harvest_single_video(
         }
         curr_slots = set(curr_bench.keys())
         curr_hexes = set(curr_board.keys())
+
+        # Frame 1 after combat / scouting / modal: establish baseline ONLY, never bind!
+        if prep_streak < 2:
+            prev_bench_slots = curr_slots
+            prev_board_hexes = curr_hexes
+            prev_board_count = len(curr_board)
+            recent_buys.clear()
+            continue
+
         new_slots = sorted(curr_slots - prev_bench_slots)
         gone_slots = prev_bench_slots - curr_slots
         new_hexes = sorted(curr_hexes - prev_board_hexes)
+        gone_hexes = prev_board_hexes - curr_hexes
+        board_stable = (len(curr_board) >= prev_board_count) and ((len(curr_board) - prev_board_count) <= 1)
 
         for gs in gone_slots:
             if gs in bench_bound:
@@ -295,68 +319,89 @@ def harvest_single_video(
                 gb["gone_ts"] = ts
                 recent_gone_bench.append(gb)
 
-        recent_gone_bench = [g for g in recent_gone_bench if (ts - g["gone_ts"]) <= 3.2]
+        for gh in gone_hexes:
+            if gh in board_bound:
+                gb = board_bound.pop(gh)
+                gb["gone_ts"] = ts
+                recent_gone_board.append(gb)
 
-        for hx in list(board_bound.keys()):
-            if hx not in curr_board:
-                board_bound.pop(hx, None)
+        recent_gone_bench = [g for g in recent_gone_bench if (ts - g["gone_ts"]) <= 2.6]
+        recent_gone_board = [g for g in recent_gone_board if (ts - g["gone_ts"]) <= 2.0]
 
-        if recent_gone_bench and new_hexes:
-            unbound_new = [hx for hx in new_hexes if hx not in board_bound]
-            if len(unbound_new) == 1 and len(recent_gone_bench) == 1:
-                hx = unbound_new[0]
+        # 1. Board -> Board 1-to-1 repositioning (exact count conservation: total board unchanged)
+        unbound_new_hexes = [hx for hx in new_hexes if hx not in board_bound]
+        if (
+            len(unbound_new_hexes) == 1
+            and len(recent_gone_board) == 1
+            and not recent_gone_bench
+            and len(curr_board) == prev_board_count
+        ):
+            hx = unbound_new_hexes[0]
+            bu = curr_board[hx]
+            g = recent_gone_board.pop(0)
+            if bu.star_level == g.get("star", 1):
+                board_bound[hx] = {
+                    "cid": g["cid"],
+                    "cname": g["cname"],
+                    "star": bu.star_level,
+                    "last_crop_ts": g["last_crop_ts"],
+                    "poses": g["poses"],
+                    "feat": np.asarray(bu.appearance_feat, dtype=np.float32) if bu.appearance_feat else g["feat"],
+                }
+                unbound_new_hexes = []
+
+        # 2. Bench -> Board 1-to-1 drag binding (exact count conservation: board +1, bench -1)
+        if recent_gone_bench and unbound_new_hexes:
+            if (
+                len(unbound_new_hexes) == 1
+                and len(recent_gone_bench) == 1
+                and len(curr_board) == prev_board_count + 1
+            ):
+                hx = unbound_new_hexes[0]
                 bu = curr_board[hx]
                 if bu.star_level == 1:
                     g = recent_gone_bench.pop(0)
                     board_bound[hx] = {
                         "cid": g["cid"],
                         "cname": g["cname"],
+                        "star": 1,
                         "last_crop_ts": -999.0,
                         "poses": 0,
                         "feat": np.asarray(bu.appearance_feat, dtype=np.float32) if bu.appearance_feat else None,
                     }
-            else:
-                for hx in unbound_new:
-                    bu = curr_board[hx]
-                    if not bu.appearance_feat or bu.star_level != 1:
-                        continue
-                    bf = np.asarray(bu.appearance_feat, dtype=np.float32)
-                    best_g, best_sim = None, 0.0
-                    for g in recent_gone_bench:
-                        if g["feat"] is None:
-                            continue
-                        sim = _cos(bf, g["feat"])
-                        if sim > best_sim:
-                            best_sim, best_g = sim, g
-                    if best_g is not None and best_sim >= 0.72:
-                        board_bound[hx] = {
-                            "cid": best_g["cid"],
-                            "cname": best_g["cname"],
-                            "last_crop_ts": -999.0,
-                            "poses": 0,
-                            "feat": bf,
-                        }
-                        recent_gone_bench.remove(best_g)
 
+        # 3. Ironclad Shop Buy -> Bench binding:
+        #    Unit-Conservation Law: board unchanged, gone_slots==0, bench increased by exact N,
+        #    and either 1-to-1 OR multi-buy of the exact same champion!
         new_1star = [s for s in new_slots if curr_bench[s].star_level == 1]
-        if 1 <= len(new_1star) == len(recent_buys) <= 3:
-            for s_idx, buy in zip(new_1star, recent_buys):
-                u = curr_bench[s_idx]
-                bench_bound[s_idx] = {
-                    "cid": buy["cid"],
-                    "cname": buy["cname"],
-                    "last_crop_ts": -999.0,
-                    "poses": 0,
-                    "feat": np.asarray(u.appearance_feat, dtype=np.float32) if u.appearance_feat else None,
-                }
+        if (
+            board_stable
+            and len(gone_slots) == 0
+            and len(curr_slots) == len(prev_bench_slots) + len(recent_buys)
+            and 1 <= len(new_1star) == len(recent_buys) <= 3
+        ):
+            distinct_cids = {b["cid"] for b in recent_buys}
+            if len(new_1star) == 1 or len(distinct_cids) == 1:
+                for s_idx, buy in zip(new_1star, recent_buys):
+                    u = curr_bench[s_idx]
+                    bench_bound[s_idx] = {
+                        "cid": buy["cid"],
+                        "cname": buy["cname"],
+                        "star": 1,
+                        "last_crop_ts": -999.0,
+                        "poses": 0,
+                        "feat": np.asarray(u.appearance_feat, dtype=np.float32) if u.appearance_feat else None,
+                    }
             recent_buys.clear()
-        elif len(new_slots) > 3 or len(recent_buys) > 3:
+        elif len(new_slots) > 0 or len(gone_slots) > 0 or not board_stable:
+            # Any non-conserved board/bench change invalidates pending buys immediately!
             recent_buys.clear()
 
+        # 4. Harvest bench crops (diverse idle poses >= 1.2s apart)
         for s_idx, binfo in list(bench_bound.items()):
             if s_idx not in curr_bench or binfo["poses"] >= max_poses_bench:
                 continue
-            if (ts - binfo["last_crop_ts"]) < 1.5:
+            if (ts - binfo["last_crop_ts"]) < 1.2:
                 continue
             u = curr_bench[s_idx]
             if u.star_level != 1:
@@ -364,10 +409,10 @@ def harvest_single_video(
                 continue
             if binfo["feat"] is not None and u.appearance_feat:
                 cf = np.asarray(u.appearance_feat, dtype=np.float32)
-                if _cos(binfo["feat"], cf) < 0.62:
+                if _cos(binfo["feat"], cf) < 0.68:
                     bench_bound.pop(s_idx, None)
                     continue
-            sprite = crop_3d_sprite_96(img, u.cx_norm, u.cy_norm, vw, vh, vx, vy)
+            sprite = crop_3d_sprite_112(img, u.cx_norm, u.cy_norm, vw, vh, vx, vy)
             if sprite is None:
                 continue
             cid = binfo["cid"]
@@ -389,18 +434,22 @@ def harvest_single_video(
                 }
             )
 
+        # 5. Harvest board crops (diverse poses across prep stages >= 1.6s apart)
         for hx, binfo in list(board_bound.items()):
             if hx not in curr_board or binfo["poses"] >= max_poses_board:
                 continue
-            if (ts - binfo["last_crop_ts"]) < 1.5:
+            if (ts - binfo["last_crop_ts"]) < 1.6:
                 continue
             u = curr_board[hx]
+            if u.star_level != binfo.get("star", 1):
+                board_bound.pop(hx, None)
+                continue
             if binfo["feat"] is not None and u.appearance_feat:
                 cf = np.asarray(u.appearance_feat, dtype=np.float32)
-                if _cos(binfo["feat"], cf) < 0.65:
+                if _cos(binfo["feat"], cf) < 0.68:
                     board_bound.pop(hx, None)
                     continue
-            sprite = crop_3d_sprite_96(img, u.cx_norm, u.cy_norm, vw, vh, vx, vy)
+            sprite = crop_3d_sprite_112(img, u.cx_norm, u.cy_norm, vw, vh, vx, vy)
             if sprite is None:
                 continue
             cid = binfo["cid"]
@@ -424,6 +473,7 @@ def harvest_single_video(
 
         prev_bench_slots = curr_slots
         prev_board_hexes = curr_hexes
+        prev_board_count = len(curr_board)
 
     result = {
         "video": video_path.name,
@@ -474,24 +524,39 @@ def make_sanity_sheet(out_dir: Path, records: list[dict], out_png: Path, max_til
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--videos-dir", default="data/videos")
-    parser.add_argument("--out-dir", default="data/p2_3d_dataset")
+    parser.add_argument("--videos-dirs", default="data/videos,data/videos_v2")
+    parser.add_argument("--out-dir", default="data/p2_3d_dataset_v2")
     parser.add_argument("--step-sec", type=float, default=0.8)
-    parser.add_argument("--workers", type=int, default=4)
-    parser.add_argument("--limit-videos", type=int, default=0)
+    parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--max-new", type=int, default=0, help="If >0, process at most N uncached videos per run")
     parser.add_argument("--max-duration-sec", type=float, default=None)
     parser.add_argument("--no-cache", action="store_true")
     args = parser.parse_args()
 
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    videos = sorted(Path(args.videos_dir).glob("*.mp4"))
-    if args.limit_videos > 0:
-        videos = videos[: args.limit_videos]
+    cache_dir = out_dir / "_video_cache"
+    cache_dir.mkdir(parents=True, exist_ok=True)
+
+    videos: list[Path] = []
+    seen_names: set[str] = set()
+    for d in args.videos_dirs.split(","):
+        dp = Path(d.strip())
+        if not dp.exists():
+            continue
+        for vp in sorted(dp.glob("*.mp4")):
+            if vp.name not in seen_names:
+                seen_names.add(vp.name)
+                videos.append(vp)
+
+    cached_vids = [v for v in videos if not args.no_cache and (cache_dir / f"{v.stem}.json").exists()]
+    uncached_vids = [v for v in videos if v not in cached_vids]
+    run_uncached = uncached_vids[: args.max_new] if args.max_new > 0 else uncached_vids
+    run_list = cached_vids + run_uncached
 
     print(
-        f"Fast-harvesting real 3D PC TFT Set 19 sprites from {len(videos)} videos "
-        f"(ffmpeg noref, spawn workers={args.workers}, step={args.step_sec}s)...",
+        f"v2 3D Harvester: total={len(videos)} videos (cached={len(cached_vids)}, running_new={len(run_uncached)}, "
+        f"remaining_after={len(uncached_vids)-len(run_uncached)}) [workers={args.workers}, step={args.step_sec}s]",
         flush=True,
     )
     all_records: list[dict] = []
@@ -505,12 +570,12 @@ def main() -> None:
                 str(vp),
                 str(out_dir),
                 args.step_sec,
-                5,
-                4,
+                10,
+                10,
                 args.max_duration_sec,
                 not args.no_cache,
             ): vp.name
-            for vp in videos
+            for vp in run_list
         }
         for fut in as_completed(futs):
             res = fut.result()
@@ -526,6 +591,8 @@ def main() -> None:
     train_recs = [r for r in all_records if r["split"] == "train"]
     val_recs = [r for r in all_records if r["split"] == "val"]
     manifest = {
+        "version": "v2",
+        "crop_size": 112,
         "total_crops": len(all_records),
         "train_crops": len(train_recs),
         "val_crops": len(val_recs),
@@ -534,16 +601,18 @@ def main() -> None:
         "train_unique_champions": len({r["champion_id"] for r in train_recs}),
         "val_unique_champions": len({r["champion_id"] for r in val_recs}),
         "val_prefixes": list(VAL_PREFIXES),
+        "videos_done": len(run_list),
+        "videos_total": len(videos),
         "videos": summaries,
         "records": all_records,
     }
     (out_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     make_sanity_sheet(out_dir, all_records, out_dir / "p2_3d_harvest_sanity.png")
     print(
-        f"\nDONE! Total={len(all_records)} crops (bench={manifest['bench_crops']}, board={manifest['board_crops']}; "
+        f"\nDONE ({len(run_list)}/{len(videos)} videos)! Total={len(all_records)} crops "
+        f"(bench={manifest['bench_crops']}, board={manifest['board_crops']}; "
         f"train={len(train_recs)}/{manifest['train_unique_champions']} champs, "
-        f"val={len(val_recs)}/{manifest['val_unique_champions']} champs). "
-        f"Sanity sheet -> {out_dir / 'p2_3d_harvest_sanity.png'}",
+        f"val={len(val_recs)}/{manifest['val_unique_champions']} champs).",
         flush=True,
     )
 

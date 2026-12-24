@@ -139,13 +139,13 @@ class P2BoardRecognizer:
     ) -> Optional[np.ndarray]:
         """Crop centered 3D champion body patch (head to feet) directly below the unit's HP bar."""
         fh, fw = frame_bgr.shape[:2]
-        half_w = int(round(0.038 * vw))
+        half_w = int(round(0.034 * vw))
         cx = vx + int(round(cx_n * vw))
         cy = vy + int(round(cy_n * vh))
         x1 = max(0, cx - half_w)
         x2 = min(fw, cx + half_w)
         y1 = max(0, cy + int(round(0.004 * vh)))
-        y2 = min(fh, cy + int(round(0.118 * vh)))
+        y2 = min(fh, cy + int(round(0.114 * vh)))
         if (x2 - x1) < 20 or (y2 - y1) < 24:
             return None
         return frame_bgr[y1:y2, x1:x2]

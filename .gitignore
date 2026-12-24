@@ -9,7 +9,8 @@ build/
 .DS_Store
 
 # Raw videos, extracted Bilibili frames, and visual contact sheets (never commit copyrighted media)
-data/videos/*.mp4
+data/videos*/*.mp4
+data/videos/v2_candidates.json
 data/annotations/frames*/
 data/annotations/sheets*/
 data/preview_frames/
@@ -24,6 +25,6 @@ data/exports/p1_real_val_crops_tmp/
 
 # Trained binary model weights & harvested 3D sprite crops (distributed via Release zips)
 models/
-data/p2_3d_dataset/
+data/p2_3d_dataset*/
 data/p2_3d_pilot/
 configs/user_calibration.json

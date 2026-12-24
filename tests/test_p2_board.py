@@ -170,6 +170,6 @@ def test_p2_crop_3d_sprite_and_missing_onnx_graceful() -> None:
     dummy_frame = np.zeros((720, 1280, 3), dtype=np.uint8)
     patch = P2BoardRecognizer.crop_3d_sprite(dummy_frame, 0.50, 0.50, 1280, 720, 0, 0)
     assert patch is not None
-    assert patch.shape[0] >= 75 and patch.shape[1] >= 90
+    assert patch.shape[0] >= 75 and patch.shape[1] >= 80
     assert P2BoardRecognizer.crop_3d_sprite(dummy_frame, 0.999, 0.999, 1280, 720, 0, 0) is None
 
