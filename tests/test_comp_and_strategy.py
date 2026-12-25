@@ -78,7 +78,8 @@ def test_comp_recommender_dynamic_routing_and_shop_highlights() -> None:
 
 
 def test_strategic_text_advisor_key_round_dedup_cooldown_and_fallback(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    for k in ("DASHSCOPE_API_KEY", "DEEPSEEK_API_KEY", "LLM_BASE_URL", "LLM_API_KEY", "LLM_MODEL", "GEMINI_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
     advisor = StrategicTextAdvisor(min_interval_sec=30.0, max_calls_per_match=2)
 
     adv_42 = TacticalAdvice(
@@ -98,20 +99,23 @@ def test_strategic_text_advisor_key_round_dedup_cooldown_and_fallback(monkeypatc
     assert len(res_local.bullets) >= 1
     assert advisor.should_auto_trigger("4-2") is False
 
-    # Now test Gemini REST call + cooldown cache + max_calls_per_match cap with mocked network
-    monkeypatch.setenv("GEMINI_API_KEY", "dummy-test-key")
+    # 1. Test DashScope / Qwen auto-detection + cooldown cache + per-match safety cap
+    monkeypatch.setenv("DASHSCOPE_API_KEY", "dummy-qwen-key")
     advisor.reset_match()
-    fake_gemini = {
+    fake_llm = {
         "summary": "4-2 上8大D锁血转K/DA阿狸",
         "bullets": ["立刻拉8留20金D二星阿狸与蕾欧娜", "备战席先合蓝霸符稳血", "别留无关高费卡吃利息"],
         "risk_alert": None,
     }
-    with patch.object(advisor, "_call_gemini_rest", return_value=fake_gemini) as mock_call:
+    with patch.object(advisor, "_call_openai_compat_rest", return_value=fake_llm) as mock_call:
         r1 = advisor.advise(adv_42, manual=True)
-        assert r1.source == "gemini"
+        assert r1.source == "qwen"
+        assert r1.model == "qwen-plus"
         assert r1.calls_used_this_match == 1
         assert len(r1.bullets) == 3
         assert mock_call.call_count == 1
+        assert mock_call.call_args.kwargs["source"] == "qwen"
+        assert "dashscope.aliyuncs.com" in mock_call.call_args.kwargs["base_url"]
 
         # Immediate second trigger hits cooldown cache (ZERO extra API call!)
         r2 = advisor.advise(adv_42, manual=True)
@@ -126,6 +130,27 @@ def test_strategic_text_advisor_key_round_dedup_cooldown_and_fallback(monkeypatc
         assert r3.source == "local_fallback"
         assert "安全上限" in r3.note
         assert mock_call.call_count == 1
+
+    # 2. Test DeepSeek official API auto-detection when only DEEPSEEK_API_KEY is set
+    monkeypatch.delenv("DASHSCOPE_API_KEY", raising=False)
+    monkeypatch.setenv("DEEPSEEK_API_KEY", "dummy-ds-key")
+    advisor.reset_match()
+    with patch.object(advisor, "_call_openai_compat_rest", return_value=fake_llm) as mock_ds:
+        rds = advisor.advise(adv_42, manual=True)
+        assert rds.source == "deepseek"
+        assert rds.model == "deepseek-flash"
+        assert mock_ds.call_count == 1
+        assert mock_ds.call_args.kwargs["base_url"] == "https://api.deepseek.com"
+
+    # 3. Test backward-compatible Gemini fallback when only GEMINI_API_KEY is set
+    monkeypatch.delenv("DEEPSEEK_API_KEY", raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy-gem-key")
+    advisor.reset_match()
+    with patch.object(advisor, "_call_gemini_rest", return_value=fake_llm) as mock_gem:
+        rgem = advisor.advise(adv_42, manual=True)
+        assert rgem.source == "gemini"
+        assert mock_gem.call_count == 1
+
 
 
 def test_real_pc_frames_end_to_end_comp_routes_and_strategic_text() -> None:

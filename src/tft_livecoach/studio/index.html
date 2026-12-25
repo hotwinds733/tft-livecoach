@@ -288,7 +288,11 @@
       const box = document.getElementById('strategicBox');
       if (!st) { box.style.display = 'none'; return; }
       box.style.display = 'block';
-      const srcTag = st.source === 'gemini' ? `Gemini (${st.model})` : (st.source === 'cache' ? '缓存冷却中' : '本地战略兜底');
+      const srcTag = st.source === 'qwen' ? `千问 (${st.model})`
+        : st.source === 'deepseek' ? `DeepSeek (${st.model})`
+        : st.source === 'openai_compat' ? `LLM (${st.model})`
+        : st.source === 'gemini' ? `Gemini (${st.model})`
+        : (st.source === 'cache' ? '缓存冷却中' : '本地战略兜底');
       const bullets = (st.bullets || []).map(b => `<li style="margin:2px 0;">${b}</li>`).join('');
       const risk = st.risk_alert ? `<div style="color:var(--red);margin-top:4px;font-weight:600;">⚠ ${st.risk_alert}</div>` : '';
       box.innerHTML = `

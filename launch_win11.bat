@@ -27,7 +27,7 @@ echo [2/3] 校验并自动同步 P1/P2 ONNX 视觉模型与官方图标...
 .venv\Scripts\python.exe scripts\sync_models.py
 
 echo [3/3] 启动独立置顶伴随窗（请将国服云顶之弈设为 1920x1080 窗口或无边框模式）...
-echo       快捷键：按 G 触发关键回合文字战略复盘（配置 GEMINI_API_KEY 启用 Gemini 2.5 Flash）
+echo       快捷键：按 G 触发关键回合文字战略复盘（配置 DASHSCOPE_API_KEY 或 DEEPSEEK_API_KEY 启用大模型，不配默认走免费本地引擎）
 echo.
 .venv\Scripts\tft-livecoach.exe live --fps 2.5 --port 8788
 

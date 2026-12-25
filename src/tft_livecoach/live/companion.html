@@ -316,11 +316,21 @@
         document.getElementById('traitsMini').textContent = trs.join(' · ');
       }
 
+      const strategicLabel = (s) => {
+        if (!s) return '本地战略';
+        if (s.source === 'qwen') return `千问 · ${s.model || 'qwen-plus'}`;
+        if (s.source === 'deepseek') return `DeepSeek · ${s.model || 'deepseek-flash'}`;
+        if (s.source === 'openai_compat') return `LLM · ${s.model || 'custom'}`;
+        if (s.source === 'gemini') return `Gemini · ${s.model || '2.5'}`;
+        if (s.source === 'cache') return '冷却缓存';
+        return '本地战略';
+      };
+
       // Strategic text card
       const sc = document.getElementById('strategicCard');
       if (strat && strat.summary) {
         sc.style.display = 'block';
-        const src = strat.source === 'gemini' ? 'Gemini 2.5' : (strat.source === 'cache' ? '冷却缓存' : '本地战略');
+        const src = strategicLabel(strat);
         sc.innerHTML = `
           <div class="card-title"><span style="color:var(--purple);">⚡ ${strat.summary}</span><span class="chip chip-purple">${src}</span></div>
           <ul class="tips">${(strat.bullets || []).map(b => `<li>${b}</li>`).join('')}</ul>
@@ -357,7 +367,11 @@
       if (res) {
         const sc = document.getElementById('strategicCard');
         sc.style.display = 'block';
-        const src = res.source === 'gemini' ? 'Gemini 2.5' : (res.source === 'cache' ? '冷却缓存' : '本地战略');
+        const src = res.source === 'qwen' ? `千问 · ${res.model || 'qwen-plus'}`
+          : res.source === 'deepseek' ? `DeepSeek · ${res.model || 'deepseek-flash'}`
+          : res.source === 'openai_compat' ? `LLM · ${res.model || 'custom'}`
+          : res.source === 'gemini' ? `Gemini · ${res.model || '2.5'}`
+          : (res.source === 'cache' ? '冷却缓存' : '本地战略');
         sc.innerHTML = `
           <div class="card-title"><span style="color:var(--purple);">⚡ ${res.summary || '战略建议'}</span><span class="chip chip-purple">${src}</span></div>
           <ul class="tips">${(res.bullets || []).map(b => `<li>${b}</li>`).join('')}</ul>

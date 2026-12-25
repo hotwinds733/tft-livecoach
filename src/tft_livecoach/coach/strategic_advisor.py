@@ -1,14 +1,19 @@
-"""Phase 4 Text-Only Strategic Advisor (Gemini 2.5 Flash on key rounds / hotkey + Local Deterministic Fallback).
+"""Phase 4 Text-Only Strategic Advisor (Qwen / DeepSeek / OpenAI-Compatible / Gemini + Local Fallback).
 
 Strictly adheres to user requirements & cost/safety guardrails:
 - Text-only prompts (NO TTS / voice audio): outputs 1 concise headline + 2~3 razor-sharp Chinese bullets.
+- Automatic provider selection via environment variables (never stored in files or git):
+  1. `DASHSCOPE_API_KEY` -> Aliyun Bailian / Qwen (`qwen-plus` by default, non-thinking fast JSON mode;
+     override model via `LLM_MODEL`, e.g. `qwen3.8-flash` or Bailian-hosted `deepseek-v4.1-flash-1214`).
+  2. `DEEPSEEK_API_KEY` -> DeepSeek official API (`deepseek-flash` by default, `reasoning_effort="none"`).
+  3. `LLM_BASE_URL` (+ optional `LLM_API_KEY` & `LLM_MODEL`) -> Any OpenAI-compatible server (Ollama / LM Studio / custom gateway).
+  4. `GEMINI_API_KEY` -> Google Gemini REST API (`gemini-2.5-flash`).
 - Hard rate-limiting & cost caps:
-  - Minimum cooldown (`min_interval_sec=25.0s`) between Gemini API calls.
+  - Minimum cooldown (`min_interval_sec=25.0s`) between LLM API calls.
   - Key-round auto-trigger (`2-1`, `3-2`, `4-2`, `5-1`) fires at most ONCE per key round per match.
   - Hard per-match API cap (`max_calls_per_match=12`) so quota can never run away.
-- API key strictly via `os.environ["GEMINI_API_KEY"]` (never stored in files or git).
-- Seamless deterministic local fallback (`source="local_fallback"`) when `GEMINI_API_KEY` is unset
-  or unreachable, so the strategic text overlay always works immediately at `< 1 ms`.
+- Seamless deterministic local fallback (`source="local_fallback"`) when no API key is configured
+  or network is unreachable, so the strategic text overlay always works immediately at `< 1 ms`.
 """
 
 from __future__ import annotations
@@ -26,13 +31,16 @@ from tft_livecoach.coach.tactical_coach import TacticalAdvice
 
 KEY_STRATEGIC_STAGES: frozenset[str] = frozenset({"2-1", "3-2", "4-2", "5-1"})
 
+StrategicSource = Literal["qwen", "deepseek", "openai_compat", "gemini", "local_fallback", "cache"]
+_REMOTE_SOURCES: frozenset[str] = frozenset({"qwen", "deepseek", "openai_compat", "gemini"})
+
 
 class StrategicTextAdvice(BaseModel):
     """Glanceable 2~3 bullet Chinese strategic text prompt (zero TTS)."""
 
     stage: Optional[str] = None
     trigger_reason: Literal["key_round_auto", "manual_hotkey", "cooldown_cache"] = "manual_hotkey"
-    source: Literal["gemini", "local_fallback", "cache"] = "local_fallback"
+    source: StrategicSource = "local_fallback"
     model: str = "local_deterministic_v1"
 
     summary: str = ""
@@ -47,7 +55,7 @@ class StrategicTextAdvice(BaseModel):
 
 
 def _build_compact_state_payload(advice: TacticalAdvice, p1: Optional[object] = None, p2: Optional[object] = None) -> dict:
-    """Distill P0+P1+P2+Local Advice into a tiny (~350-token) structured JSON for Gemini."""
+    """Distill P0+P1+P2+Local Advice into a tiny (~350-token) structured JSON for the LLM."""
     active_traits = []
     items = []
     augs = []
@@ -122,6 +130,27 @@ def _build_compact_state_payload(advice: TacticalAdvice, p1: Optional[object] = 
     }
 
 
+def _build_prompt(state_payload: dict) -> tuple[str, str]:
+    system_prompt = (
+        "你是国服《云顶之弈》S19（棱彩音乐盛典）王者局实时文字军师。"
+        "请仅根据用户提供的结构化局势 JSON，给出极其简短、一眼看完的实战决策文字（绝不废话、绝不虚构未观测数据）。"
+        "严格只返回 JSON 对象（不要 markdown 代码块），字段如下：\n"
+        '{"summary":"25字以内的一句话核心结论","bullets":["运营/经济建议(<=32字)","阵容/拿牌/转阵建议(<=32字)","装备/海克斯/站位建议(<=32字)"],"risk_alert":"可选1句风险预警或null"}'
+    )
+    user_prompt = f"当前局势 JSON:\n{json.dumps(state_payload, ensure_ascii=False)}"
+    return system_prompt, user_prompt
+
+
+def _parse_json_response(text: str) -> dict:
+    clean = text.strip()
+    if clean.startswith("```"):
+        clean = clean.strip("`")
+        if clean.lower().startswith("json"):
+            clean = clean[4:]
+        clean = clean.strip()
+    return json.loads(clean)
+
+
 def _build_local_strategic_fallback(
     advice: TacticalAdvice,
     trigger_reason: Literal["key_round_auto", "manual_hotkey", "cooldown_cache"],
@@ -173,20 +202,20 @@ def _build_local_strategic_fallback(
         recommended_comp=top_comp.comp_name if top_comp else None,
         latency_ms=0.2,
         calls_used_this_match=calls_used,
-        note=note or "本地结构化战略建议（配置环境变量 GEMINI_API_KEY 后自动启用 Gemini 2.5 Flash 深度复盘）",
+        note=note or "本地结构化战略建议（配置 DASHSCOPE_API_KEY 或 DEEPSEEK_API_KEY 自动启用大模型深度复盘）",
     )
 
 
 class StrategicTextAdvisor:
-    """Rate-limited, text-only strategic advisor backed by Gemini 2.5 Flash with local fallback."""
+    """Rate-limited, text-only strategic advisor supporting Qwen, DeepSeek, OpenAI-compat, Gemini & local fallback."""
 
     def __init__(
         self,
-        model_name: str = "gemini-2.5-flash",
+        model_name: Optional[str] = None,
         min_interval_sec: float = 25.0,
         max_calls_per_match: int = 12,
-        timeout_sec: float = 8.0,
-        api_key_env: str = "GEMINI_API_KEY",
+        timeout_sec: float = 10.0,
+        api_key_env: Optional[str] = None,
     ) -> None:
         self.model_name = model_name
         self.min_interval_sec = min_interval_sec
@@ -211,18 +240,131 @@ class StrategicTextAdvisor:
             return False
         return stage not in self._triggered_key_stages
 
-    def _call_gemini_rest(self, api_key: str, state_payload: dict) -> dict:
-        prompt = (
-            "你是国服《云顶之弈》S19（棱彩音乐盛典）王者局实时文字军师。"
-            "请仅根据下方结构化局势 JSON，给出极其简短、一眼看完的实战决策文字（绝不废话、绝不虚构未观测数据）。\n"
-            "严格返回 JSON 对象（不要 markdown 代码块），字段如下：\n"
-            '{"summary":"25字以内的一句话核心结论","bullets":["运营/经济建议(<=32字)","阵容/拿牌/转阵建议(<=32字)","装备/海克斯建议(<=32字)"],"risk_alert":"可选1句风险预警或null"}\n\n'
-            f"当前局势 JSON:\n{json.dumps(state_payload, ensure_ascii=False)}"
+    def _resolve_provider(self) -> Optional[dict[str, str]]:
+        """Resolve active LLM provider from environment variables in priority order."""
+        env_model = os.environ.get("LLM_MODEL", "").strip()
+
+        if self.api_key_env:
+            key = os.environ.get(self.api_key_env, "").strip()
+            if not key:
+                return None
+            if self.api_key_env == "DASHSCOPE_API_KEY":
+                return {
+                    "source": "qwen",
+                    "label": "千问",
+                    "api_key": key,
+                    "base_url": os.environ.get("DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1").strip(),
+                    "model": self.model_name or env_model or "qwen-plus",
+                }
+            if self.api_key_env == "DEEPSEEK_API_KEY":
+                return {
+                    "source": "deepseek",
+                    "label": "DeepSeek",
+                    "api_key": key,
+                    "base_url": os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com").strip(),
+                    "model": self.model_name or env_model or "deepseek-flash",
+                }
+            if self.api_key_env == "GEMINI_API_KEY":
+                return {
+                    "source": "gemini",
+                    "label": "Gemini",
+                    "api_key": key,
+                    "base_url": "",
+                    "model": self.model_name or env_model or "gemini-2.5-flash",
+                }
+
+        dashscope_key = os.environ.get("DASHSCOPE_API_KEY", "").strip()
+        if dashscope_key:
+            return {
+                "source": "qwen",
+                "label": "千问",
+                "api_key": dashscope_key,
+                "base_url": os.environ.get("DASHSCOPE_BASE_URL", "https://dashscope.aliyuncs.com/compatible-mode/v1").strip(),
+                "model": self.model_name or env_model or "qwen-plus",
+            }
+
+        deepseek_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
+        if deepseek_key:
+            return {
+                "source": "deepseek",
+                "label": "DeepSeek",
+                "api_key": deepseek_key,
+                "base_url": os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com").strip(),
+                "model": self.model_name or env_model or "deepseek-flash",
+            }
+
+        custom_base = os.environ.get("LLM_BASE_URL", "").strip()
+        if custom_base:
+            return {
+                "source": "openai_compat",
+                "label": "自定义模型",
+                "api_key": os.environ.get("LLM_API_KEY", "local").strip() or "local",
+                "base_url": custom_base,
+                "model": self.model_name or env_model or "qwen-plus",
+            }
+
+        gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+        if gemini_key:
+            return {
+                "source": "gemini",
+                "label": "Gemini",
+                "api_key": gemini_key,
+                "base_url": "",
+                "model": self.model_name or env_model or "gemini-2.5-flash",
+            }
+
+        return None
+
+    def _call_openai_compat_rest(
+        self,
+        *,
+        source: str,
+        base_url: str,
+        api_key: str,
+        model: str,
+        state_payload: dict,
+    ) -> dict:
+        """Call OpenAI-compatible `/chat/completions` (DashScope Qwen, DeepSeek, Ollama, LM Studio)."""
+        system_prompt, user_prompt = _build_prompt(state_payload)
+        endpoint = base_url.rstrip("/")
+        if not endpoint.endswith("/chat/completions"):
+            endpoint = f"{endpoint}/chat/completions"
+
+        body: dict[str, object] = {
+            "model": model,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            "temperature": 0.25,
+            "max_tokens": 320,
+            "response_format": {"type": "json_object"},
+        }
+        # Disable slow/costly chain-of-thought for sub-2s real-time coaching
+        if source == "qwen":
+            body["enable_thinking"] = False
+        elif source == "deepseek":
+            body["reasoning_effort"] = "none"
+
+        req = urllib.request.Request(
+            endpoint,
+            data=json.dumps(body).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {api_key}",
+            },
+            method="POST",
         )
-        url = (
-            f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{self.model_name}:generateContent?key={api_key}"
-        )
+        with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
+            raw = json.loads(resp.read().decode("utf-8"))
+        text = raw["choices"][0]["message"]["content"]
+        return _parse_json_response(text)
+
+    def _call_gemini_rest(self, api_key: str, state_payload: dict, model: Optional[str] = None) -> dict:
+        system_prompt, user_prompt = _build_prompt(state_payload)
+        prompt = f"{system_prompt}\n\n{user_prompt}"
+        mdl = model or self.model_name or "gemini-2.5-flash"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{mdl}:generateContent?key={api_key}"
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
@@ -239,10 +381,8 @@ class StrategicTextAdvisor:
         )
         with urllib.request.urlopen(req, timeout=self.timeout_sec) as resp:
             raw = json.loads(resp.read().decode("utf-8"))
-        text = raw["candidates"][0]["content"]["parts"][0]["text"].strip()
-        if text.startswith("```"):
-            text = text.strip("`").lstrip("json").strip()
-        return json.loads(text)
+        text = raw["candidates"][0]["content"]["parts"][0]["text"]
+        return _parse_json_response(text)
 
     def advise(
         self,
@@ -265,21 +405,26 @@ class StrategicTextAdvisor:
 
         now = time.monotonic()
         elapsed = now - self._last_call_mono
-        api_key = "" if force_local else os.environ.get(self.api_key_env, "").strip()
+        provider = None if force_local else self._resolve_provider()
 
-        # Respect cooldown if we already have a recent Gemini response
-        if api_key and self._last_advice is not None and self._last_advice.source == "gemini" and elapsed < self.min_interval_sec:
+        # Respect cooldown if we already have a recent remote LLM response
+        if (
+            provider is not None
+            and self._last_advice is not None
+            and self._last_advice.source in _REMOTE_SOURCES
+            and elapsed < self.min_interval_sec
+        ):
             rem = round(self.min_interval_sec - elapsed, 1)
             return self._last_advice.model_copy(
                 update={
                     "trigger_reason": "cooldown_cache",
                     "source": "cache",
                     "cooldown_remaining_sec": rem,
-                    "note": f"防抖冷却中（剩余 {rem}s），展示上一条 Gemini 战略建议。",
+                    "note": f"防抖冷却中（剩余 {rem}s），展示上一条 {provider['label']} 战略建议。",
                 }
             )
 
-        if not api_key:
+        if provider is None:
             res = _build_local_strategic_fallback(tactical_advice, trigger_reason, self._calls_used)
             self._last_advice = res
             return res
@@ -289,14 +434,23 @@ class StrategicTextAdvisor:
                 tactical_advice,
                 trigger_reason,
                 self._calls_used,
-                note=f"已达单局 Gemini 调用安全上限（{self.max_calls_per_match} 次），自动切回本地零成本建议。",
+                note=f"已达单局 {provider['label']} 调用安全上限（{self.max_calls_per_match} 次），自动切回本地零成本建议。",
             )
             self._last_advice = res
             return res
 
         payload = _build_compact_state_payload(tactical_advice, p1=p1, p2=p2)
         try:
-            parsed = self._call_gemini_rest(api_key, payload)
+            if provider["source"] == "gemini":
+                parsed = self._call_gemini_rest(provider["api_key"], payload, model=provider["model"])
+            else:
+                parsed = self._call_openai_compat_rest(
+                    source=provider["source"],
+                    base_url=provider["base_url"],
+                    api_key=provider["api_key"],
+                    model=provider["model"],
+                    state_payload=payload,
+                )
             self._last_call_mono = time.monotonic()
             self._calls_used += 1
             bullets = [str(b).strip() for b in (parsed.get("bullets") or []) if str(b).strip()][:3]
@@ -304,15 +458,15 @@ class StrategicTextAdvisor:
             res = StrategicTextAdvice(
                 stage=stage,
                 trigger_reason=trigger_reason,
-                source="gemini",
-                model=self.model_name,
+                source=provider["source"],  # type: ignore[arg-type]
+                model=provider["model"],
                 summary=str(parsed.get("summary") or tactical_advice.headline).strip(),
                 bullets=bullets or [tactical_advice.economy_summary],
                 risk_alert=(str(parsed["risk_alert"]).strip() if parsed.get("risk_alert") else None),
                 recommended_comp=top_comp,
                 latency_ms=round((time.perf_counter() - t0) * 1000.0, 1),
                 calls_used_this_match=self._calls_used,
-                note=f"Gemini ({self.model_name}) 实时战略文字建议（本局已用 {self._calls_used}/{self.max_calls_per_match} 次）",
+                note=f"{provider['label']} ({provider['model']}) 实时战略建议（本局已用 {self._calls_used}/{self.max_calls_per_match} 次）",
             )
             self._last_advice = res
             return res
@@ -321,8 +475,9 @@ class StrategicTextAdvisor:
                 tactical_advice,
                 trigger_reason,
                 self._calls_used,
-                note=f"Gemini 暂不可用（{type(exc).__name__}），已无缝降级为本地战略文字建议。",
+                note=f"{provider['label']} 暂不可用（{type(exc).__name__}），已无缝降级为本地战略文字建议。",
             )
             res.latency_ms = round((time.perf_counter() - t0) * 1000.0, 1)
             self._last_advice = res
             return res
+
