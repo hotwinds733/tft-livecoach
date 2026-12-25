@@ -203,6 +203,32 @@ class TacticalCoach:
                     if w not in warnings:
                         warnings.append(w)
 
+        # 3b. Pure-Python LightGBM + Ridge Expected Placement Prediction (<0.5ms)
+        exp_pl: Optional[float] = None
+        top4_prob: Optional[float] = None
+        meta_patch: Optional[str] = None
+        prov = "local_tactical_rules_v1"
+        board_context: Optional[dict] = None
+        if self.meta_brain.loaded:
+            prov = self.meta_brain.provenance_tag
+            meta_patch = str(self.meta_brain.meta.get("patch") or "V19.2")
+            pred = self.meta_brain.predict_board_placement(
+                level=level,
+                active_trait_counts=active_trait_counts,
+                board_units=board_units_list,
+                observed_item_ids=observed_items,
+            )
+            if pred is not None:
+                exp_pl = pred.expected_placement
+                top4_prob = pred.top4_prob_pct
+                board_context = {
+                    "base_pred": exp_pl,
+                    "level": level,
+                    "active_trait_counts": active_trait_counts,
+                    "board_units": board_units_list,
+                    "observed_item_ids": observed_items,
+                }
+
         item_slams = recommend_item_slams(
             observed_items,
             active_traits,
@@ -211,6 +237,7 @@ class TacticalCoach:
             top_k=3,
             meta_brain=self.meta_brain,
             candidate_holders=sorted(owned_champions),
+            board_context=board_context,
         )
         comp_count = sum(1 for iid in observed_items if iid in BASE_COMPONENTS)
         if comp_count >= 4:
@@ -273,24 +300,6 @@ class TacticalCoach:
             for al in positioning_advice.alerts:
                 if al not in warnings:
                     warnings.append(al)
-
-        # 3e. Pure-NumPy Expected Placement Prediction from V19.2 Challenger Ridge Model (<0.2ms)
-        exp_pl: Optional[float] = None
-        top4_prob: Optional[float] = None
-        meta_patch: Optional[str] = None
-        prov = "local_tactical_rules_v1"
-        if self.meta_brain.loaded:
-            prov = self.meta_brain.provenance_tag
-            meta_patch = str(self.meta_brain.meta.get("patch") or "V19.2")
-            pred = self.meta_brain.predict_board_placement(
-                level=level,
-                active_trait_counts=active_trait_counts,
-                board_units=board_units_list,
-                observed_item_ids=observed_items,
-            )
-            if pred is not None:
-                exp_pl = pred.expected_placement
-                top4_prob = pred.top4_prob_pct
 
         # 4. Augment 3-Choice Modal Advice (from P1, only when open)
         augment_advice: Optional[AugmentModalAdvice] = None

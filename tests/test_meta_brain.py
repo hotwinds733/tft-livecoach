@@ -23,20 +23,22 @@ def test_meta_brain_bundle_and_cv_beats_baseline() -> None:
         pytest.skip("meta_s19_high_elo.json not generated yet")
 
     raw = json.loads(META_PATH.read_text(encoding="utf-8"))
-    assert raw["meta"]["total_matches"] >= 300
-    assert raw["meta"]["total_boards"] >= 2400
+    assert raw["meta"]["total_matches"] >= 2500
+    assert raw["meta"]["total_boards"] >= 20000
     assert "V19.2" in raw["meta"]["patch"]
 
     cv = raw["placement_model"]["cv_metrics"]
     assert cv["cv_rmse"] < cv["baseline_rmse"]
     assert cv["cv_mae"] < cv["baseline_mae"]
-    assert cv["cv_spearman"] > 0.35
-    assert cv["cv_top4_accuracy"] > 0.65
+    assert cv["cv_spearman"] > 0.70
+    assert cv["cv_top4_accuracy"] > 0.78
+    assert "lgbm_cv" in cv
 
     brain = HighEloMetaBrain(META_PATH)
     assert brain.loaded is True
+    assert brain.lgbm_loaded is True
     assert len(brain.items) >= 34
-    assert len(brain.champions) >= 70
+    assert len(brain.champions) >= 80
 
 
 def test_tactical_coach_uses_v19_2_meta_delta_and_expected_placement() -> None:
@@ -45,6 +47,7 @@ def test_tactical_coach_uses_v19_2_meta_delta_and_expected_placement() -> None:
 
     coach = TacticalCoach(ddragon_dir=ROOT / "data/static/ddragon", meta_stats_path=META_PATH)
     assert coach.meta_brain.loaded is True
+    assert coach.meta_brain.lgbm_loaded is True
 
     p0 = P0Observation(
         frame_index=1,
@@ -82,7 +85,7 @@ def test_tactical_coach_uses_v19_2_meta_delta_and_expected_placement() -> None:
     assert adv.expected_placement is not None
     assert 1.5 <= adv.expected_placement <= 7.5
     assert adv.top4_prob_pct is not None
-    assert "riot_v19_2_challenger" in adv.provenance
+    assert "riot_v19_2_lgbm" in adv.provenance
     assert adv.item_slams
     assert adv.item_slams[0].expected_delta is not None
     assert adv.item_slams[0].meta_avp is not None

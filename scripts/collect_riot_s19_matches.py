@@ -167,7 +167,7 @@ def collect_region(
     limiter = RegionRateLimiter(per_sec=15, per_2min=92)
     puuids: list[str] = []
 
-    for tier in ("challenger", "grandmaster"):
+    for tier in ("challenger", "grandmaster", "master"):
         data = riot_get(f"https://{platform}.api.riotgames.com/tft/league/v1/{tier}", api_key, limiter)
         if not data:
             continue
@@ -176,10 +176,10 @@ def collect_region(
             p = e.get("puuid")
             if p and p not in puuids:
                 puuids.append(p)
-        if len(puuids) >= 180:
+        if len(puuids) >= 350:
             break
 
-    print(f"[{platform.upper()}] Loaded {len(puuids)} Challenger/GM PUUIDs", flush=True)
+    print(f"[{platform.upper()}] Loaded {len(puuids)} Challenger/GM/Master PUUIDs", flush=True)
 
     # Gather unique match IDs first (in small batches of players so we don't burn requests unnecessarily)
     candidate_mids: deque[str] = deque()
