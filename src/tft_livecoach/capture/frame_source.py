@@ -255,15 +255,45 @@ class ImageSource(FrameSource):
 
 
 class WindowsCaptureSource(FrameSource):
-    """Interface stub for future Windows 11 live pure-pixel capture (deferred in Phase 1)."""
+    """Pure-pixel read-only Windows 11 game-window capture via Win32 geometry + mss.
 
-    def __init__(self, window_title: str = "League of Legends (TM) Client", target_fps: float = 10.0) -> None:
+    Strict compliance guarantees:
+    - Uses ONLY standard OS desktop capture (`mss`) and read-only window geometry (`user32`).
+    - NEVER calls `OpenProcess`, `ReadProcessMemory`, DirectX hooks, or mouse/keyboard APIs.
+    - Automatically sets Per-Monitor-V2 DPI awareness on Windows 11 so 125%/150% scaling
+      never shifts 16:9 ROI coordinates.
+    """
+
+    DEFAULT_TITLE_KEYWORDS: tuple[str, ...] = (
+        "League of Legends (TM) Client",
+        "英雄联盟",
+        "League of Legends",
+    )
+
+    def __init__(
+        self,
+        window_title: str = "League of Legends (TM) Client",
+        target_fps: float = 3.0,
+        monitor_index: int = 1,
+        fallback_to_monitor: bool = True,
+        grab_fn: Optional[object] = None,
+    ) -> None:
         self._window_title = window_title
-        self._fps = target_fps
+        self._fps = max(0.5, float(target_fps))
+        self._monitor_index = max(1, int(monitor_index))
+        self._fallback_to_monitor = fallback_to_monitor
+        self._grab_fn = grab_fn  # Optional callable() -> Optional[np.ndarray] for cross-platform testing
+        self._sct = None
+        self._frame_index = 0
+        self._start_mono = time.monotonic()
+        self._last_window_rect: Optional[dict[str, int]] = None
+        self._window_found: bool = False
+        self._matched_title: str = ""
+        self._dpi_initialized: bool = False
 
     @property
     def source_id(self) -> str:
-        return f"win32:{self._window_title}"
+        return f"win32:{self._matched_title or self._window_title}"
 
     @property
     def fps(self) -> float:
@@ -273,8 +303,164 @@ class WindowsCaptureSource(FrameSource):
     def total_frames(self) -> Optional[int]:
         return None
 
+    @property
+    def window_found(self) -> bool:
+        return self._window_found
+
+    @property
+    def last_window_rect(self) -> Optional[dict[str, int]]:
+        return dict(self._last_window_rect) if self._last_window_rect else None
+
+    def _init_win32_dpi(self) -> None:
+        if self._dpi_initialized:
+            return
+        self._dpi_initialized = True
+        import sys
+
+        if sys.platform != "win32":
+            return
+        try:
+            import ctypes
+
+            # DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2 = -4
+            ctypes.windll.user32.SetProcessDpiAwarenessContext(ctypes.c_void_p(-4))
+        except Exception:
+            try:
+                import ctypes
+
+                ctypes.windll.user32.SetProcessDPIAware()
+            except Exception:
+                pass
+
+    def _locate_win32_client_rect(self) -> Optional[dict[str, int]]:
+        """Read-only lookup of the CN/Global LoL/TFT game client area in physical screen pixels."""
+        import sys
+
+        if sys.platform != "win32":
+            return None
+        self._init_win32_dpi()
+
+        import ctypes
+        from ctypes import wintypes
+
+        user32 = ctypes.windll.user32
+        keywords = [self._window_title] + [k for k in self.DEFAULT_TITLE_KEYWORDS if k != self._window_title]
+        found_hwnd: list[tuple[int, str]] = []
+
+        @ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+        def _enum_cb(hwnd, _lparam):
+            if not user32.IsWindowVisible(hwnd) or user32.IsIconic(hwnd):
+                return True
+            length = user32.GetWindowTextLengthW(hwnd)
+            if length <= 0:
+                return True
+            buf = ctypes.create_unicode_buffer(length + 1)
+            user32.GetWindowTextW(hwnd, buf, length + 1)
+            title = buf.value
+            for kw in keywords:
+                if kw and kw.lower() in title.lower():
+                    found_hwnd.append((hwnd, title))
+                    return False
+            return True
+
+        user32.EnumWindows(_enum_cb, 0)
+        if not found_hwnd:
+            self._window_found = False
+            return None
+
+        hwnd, matched_title = found_hwnd[0]
+        rect = wintypes.RECT()
+        if not user32.GetClientRect(hwnd, ctypes.byref(rect)):
+            self._window_found = False
+            return None
+        width = int(rect.right - rect.left)
+        height = int(rect.bottom - rect.top)
+        if width < 640 or height < 360:
+            self._window_found = False
+            return None
+
+        pt = wintypes.POINT(0, 0)
+        user32.ClientToScreen(hwnd, ctypes.byref(pt))
+        self._window_found = True
+        self._matched_title = matched_title
+        return {"left": int(pt.x), "top": int(pt.y), "width": width, "height": height}
+
+    def _ensure_mss(self):
+        if self._sct is None:
+            import sys
+
+            if sys.platform != "win32":
+                raise RuntimeError(
+                    "WindowsCaptureSource requires Windows 11 (win32) with `mss` installed. "
+                    "On Mac/Linux, use VideoSource (`--demo-video`) or pass a custom `grab_fn`."
+                )
+            try:
+                import mss
+            except ImportError as exc:
+                raise RuntimeError(
+                    "Missing `mss` package for Windows screen capture. Install with `pip install mss`."
+                ) from exc
+            self._sct = mss.mss()
+        return self._sct
+
     def read_next(self) -> Optional[FramePacket]:
-        raise NotImplementedError(
-            "WindowsCaptureSource is intentionally deferred in Phase 1. "
-            "Use VideoSource or ImageSource for Mac/Linux video-driven development."
+        if self._grab_fn is not None:
+            img_bgr = self._grab_fn()
+            if img_bgr is None:
+                return None
+            self._window_found = True
+        else:
+            sct = self._ensure_mss()
+            rect = self._locate_win32_client_rect()
+            if rect is None:
+                if not self._fallback_to_monitor:
+                    return None
+                monitors = sct.monitors
+                mon_idx = min(self._monitor_index, len(monitors) - 1)
+                rect = dict(monitors[mon_idx])
+            self._last_window_rect = rect
+            raw = sct.grab(rect)
+            # mss returns BGRA -> strip alpha to BGR (zero-copy view -> contiguous copy)
+            img_bgr = np.ascontiguousarray(np.asarray(raw, dtype=np.uint8)[:, :, :3])
+
+        h, w = img_bgr.shape[:2]
+        idx = self._frame_index
+        self._frame_index += 1
+        ts = round(time.monotonic() - self._start_mono, 4)
+        return FramePacket(
+            image_bgr=img_bgr,
+            frame_index=idx,
+            timestamp_sec=ts,
+            source_id=self.source_id,
+            width=w,
+            height=h,
         )
+
+    def iter_frames(
+        self,
+        step_sec: Optional[float] = None,
+        start_sec: float = 0.0,
+        end_sec: Optional[float] = None,
+        realtime_pace: bool = True,
+    ) -> Iterator[FramePacket]:
+        interval = step_sec if (step_sec is not None and step_sec > 0) else (1.0 / self._fps)
+        while True:
+            t0 = time.monotonic()
+            pkt = self.read_next()
+            if pkt is not None:
+                if end_sec is not None and pkt.timestamp_sec > end_sec:
+                    break
+                yield pkt
+            if realtime_pace:
+                rem = interval - (time.monotonic() - t0)
+                if rem > 0:
+                    time.sleep(rem)
+
+    def close(self) -> None:
+        if self._sct is not None:
+            try:
+                self._sct.close()
+            except Exception:
+                pass
+            self._sct = None
+

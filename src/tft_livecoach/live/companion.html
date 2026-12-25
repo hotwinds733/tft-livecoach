@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TFT-LiveCoach · 国服云顶实时军师</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #131926;
+      --panel-hi: #192234;
+      --border: #253047;
+      --text: #e6ecf5;
+      --muted: #8b9bb4;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --red: #f87171;
+      --purple: #c4b5fd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Microsoft YaHei", "Segoe UI", sans-serif;
+      font-size: 12px;
+      line-height: 1.4;
+      user-select: none;
+    }
+    .wrap { max-width: 460px; margin: 0 auto; padding: 8px; display: flex; flex-direction: column; gap: 8px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; margin-right: 5px; }
+    .dot-ok { background: var(--green); box-shadow: 0 0 6px var(--green); }
+    .dot-wait { background: var(--amber); }
+    .btn {
+      background: #1f293d; color: var(--text); border: 1px solid var(--border);
+      border-radius: 6px; padding: 4px 8px; font-size: 11px; cursor: pointer;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary { background: #0284c7; border-color: #38bdf8; color: #fff; font-weight: 600; }
+    .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+    .kpi {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px; text-align: center; cursor: pointer;
+    }
+    .kpi:hover { border-color: var(--accent); }
+    .kpi-label { font-size: 10px; color: var(--muted); }
+    .kpi-val { font-size: 17px; font-weight: 800; color: #fff; margin-top: 1px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px;
+    }
+    .card-title {
+      font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase;
+      letter-spacing: .04em; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center;
+    }
+    .headline-card {
+      background: linear-gradient(135deg, rgba(56,189,248,.16), rgba(52,211,153,.09));
+      border-color: rgba(56,189,248,.5);
+    }
+    .headline-text { font-size: 14px; font-weight: 800; color: #f8fafc; }
+    .sub-text { font-size: 11px; color: #cbd5e1; margin-top: 3px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+    .chip {
+      font-size: 10px; padding: 2px 6px; border-radius: 999px;
+      background: #1b2436; border: 1px solid var(--border); color: var(--text);
+    }
+    .chip-warn { border-color: rgba(248,113,113,.7); color: var(--red); background: rgba(248,113,113,.1); }
+    .chip-gold { border-color: rgba(251,191,36,.7); color: var(--amber); background: rgba(251,191,36,.1); }
+    .chip-green { border-color: rgba(52,211,153,.7); color: var(--green); background: rgba(52,211,153,.1); }
+    .chip-purple { border-color: rgba(196,181,253,.7); color: var(--purple); background: rgba(196,181,253,.1); }
+    .shop-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+    .shop-slot {
+      background: #0e1420; border: 1px solid var(--border); border-radius: 6px;
+      padding: 5px 3px; text-align: center; min-height: 52px; display: flex; flex-direction: column; justify-content: center;
+    }
+    .shop-slot.hi-core { border-color: var(--green); background: rgba(52,211,153,.13); }
+    .shop-slot.hi-pair { border-color: var(--amber); background: rgba(251,191,36,.13); }
+    .shop-slot.hi-carry { border-color: var(--accent); background: rgba(56,189,248,.12); }
+    .shop-name { font-weight: 700; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .shop-tag { font-size: 9px; margin-top: 2px; color: var(--muted); }
+    .comp-item { padding: 5px 0; border-bottom: 1px solid var(--border); }
+    .comp-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .aug-card {
+      background: linear-gradient(135deg, rgba(167,139,250,.18), rgba(52,211,153,.10));
+      border-color: var(--purple);
+    }
+    .board-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+    .bench-grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; margin-top: 4px; }
+    .cell {
+      background: #0e1420; border: 1px solid #1f293d; border-radius: 4px;
+      min-height: 28px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+      font-size: 9px; padding: 1px; overflow: hidden;
+    }
+    .cell.occ { border-color: rgba(56,189,248,.65); background: rgba(56,189,248,.12); }
+    .cell.s2 { border-color: #cbd5e1; }
+    .cell.s3 { border-color: var(--amber); background: rgba(251,191,36,.15); }
+    .cell-name { font-weight: 700; color: #f8fafc; white-space: nowrap; }
+    .cell-star { font-size: 8px; color: var(--amber); }
+    ul.tips { margin: 3px 0 0 15px; padding: 0; color: #dbeafe; }
+    ul.tips li { margin: 2px 0; }
+    .footer-note { text-align: center; font-size: 10px; color: var(--muted); padding: 2px 0 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div style="display:flex;align-items:center;">
+        <span id="connDot" class="dot dot-wait"></span>
+        <strong id="connText" style="font-size:12px;">连接中...</strong>
+        <span id="latBadge" style="margin-left:6px;color:var(--green);font-size:10px;">--ms</span>
+      </div>
+      <div style="display:flex;gap:4px;">
+        <button class="btn btn-primary" onclick="triggerStrategic()" title="快捷键 G">⚡ 战略(G)</button>
+        <button class="btn" id="pauseBtn" onclick="togglePause()">⏸</button>
+        <button class="btn" onclick="resetMatch()" title="新开一局时清空状态">🔄 新局</button>
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi" onclick="overrideField('stage')" title="点击手动纠错">
+        <div class="kpi-label">回合 Stage</div>
+        <div class="kpi-val" id="vStage">-</div>
+      </div>
+      <div class="kpi" onclick="overrideField('gold')" title="点击手动纠错">
+        <div class="kpi-label">金币 Gold</div>
+        <div class="kpi-val" id="vGold" style="color:var(--amber);">-</div>
+      </div>
+      <div class="kpi" onclick="overrideField('level')" title="点击手动纠错">
+        <div class="kpi-label">人口 Lv</div>
+        <div class="kpi-val" id="vLevel" style="color:var(--accent);">-</div>
+      </div>
+      <div class="kpi" onclick="overrideField('hp')" title="点击手动纠错">
+        <div class="kpi-label">血量 HP</div>
+        <div class="kpi-val" id="vHp" style="color:var(--green);">-</div>
+      </div>
+    </div>
+
+    <div id="augCard" class="card aug-card" style="display:none;"></div>
+
+    <div class="card headline-card">
+      <div class="headline-text" id="headline">等待游戏画面进入对局...</div>
+      <div class="sub-text" id="econSub">纯像素只读 · 绝不读内存 · 绝不接管键鼠</div>
+      <div class="chip-row" id="alertRow"></div>
+    </div>
+
+    <div id="strategicCard" class="card" style="display:none;border-color:rgba(196,181,253,.55);"></div>
+
+    <div class="card">
+      <div class="card-title"><span>商店 5 卡高亮建议</span><span id="shopHint" style="color:var(--green);"></span></div>
+      <div class="shop-grid" id="shopGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>装备立刻合成 Top 3 & 散件</span><span id="removerBadge"></span></div>
+      <div id="itemSlamsBox" style="color:var(--muted);">等待识别备战区散件...</div>
+      <div class="chip-row" id="benchItemsRow"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>动态 Top 3 阵容路线（Set 19）</span><span id="traitsMini" style="color:var(--accent);font-weight:500;"></span></div>
+      <div id="compList" style="color:var(--muted);">等待对局数据...</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>对手侦察与站位文字提示</span><span id="posBasis" class="chip">-</span></div>
+      <div id="posSummary" style="color:var(--muted);font-size:11px;"></div>
+      <div id="posAlerts"></div>
+      <ul class="tips" id="posTips"></ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>棋盘 4×7 & 备战席 9 槽</span><span id="phaseBadge"></span></div>
+      <div class="board-grid" id="boardGrid"></div>
+      <div class="bench-grid" id="benchGrid"></div>
+    </div>
+
+    <div class="footer-note">TFT-LiveCoach · 仅像素只读辅助 · 按 G 触发文字战略复盘 · 点击顶部数值可手动纠错</div>
+  </div>
+
+  <script>
+    let paused = false;
+
+    async function poll() {
+      try {
+        const resp = await fetch('/api/live/state');
+        if (!resp.ok) return;
+        const data = await resp.json();
+        render(data);
+      } catch (e) {
+        document.getElementById('connDot').className = 'dot dot-wait';
+        document.getElementById('connText').textContent = '重连本地服务...';
+      }
+    }
+
+    function render(data) {
+      const st = data.status || {};
+      const p0 = data.p0;
+      const p1 = data.p1;
+      const p2 = data.p2;
+      const adv = data.advice;
+      const strat = data.strategic;
+
+      paused = !!st.paused;
+      document.getElementById('pauseBtn').textContent = paused ? '▶' : '⏸';
+      const dot = document.getElementById('connDot');
+      const txt = document.getElementById('connText');
+      if (st.error) {
+        dot.className = 'dot dot-wait';
+        txt.textContent = '捕获等待: ' + st.error.slice(0, 22);
+      } else if (st.window_found && st.ticks > 0) {
+        dot.className = 'dot dot-ok';
+        txt.textContent = st.is_windows_live ? '已锁定国服端游窗口' : '实时演示流运行中';
+      } else {
+        dot.className = 'dot dot-wait';
+        txt.textContent = '等待国服端游窗口...';
+      }
+      document.getElementById('latBadge').textContent = `${(st.total_ms || 0).toFixed(0)}ms`;
+
+      if (p0) {
+        document.getElementById('vStage').textContent = p0.stage?.value ?? '-';
+        document.getElementById('vGold').textContent = p0.gold?.value ?? '-';
+        document.getElementById('vLevel').textContent = p0.level?.value ?? '-';
+        const hpv = p0.hp?.value;
+        const hpEl = document.getElementById('vHp');
+        hpEl.textContent = hpv ?? '-';
+        hpEl.style.color = (hpv !== null && hpv !== undefined && hpv <= 30) ? 'var(--red)' : 'var(--green)';
+      }
+
+      // Augment modal card
+      const augCard = document.getElementById('augCard');
+      if (adv && adv.augment_advice && adv.augment_advice.cards && adv.augment_advice.cards.length) {
+        augCard.style.display = 'block';
+        const cards = adv.augment_advice.cards.slice().sort((a, b) => a.rank - b.rank);
+        augCard.innerHTML = `
+          <div class="card-title"><span style="color:var(--purple);">✨ 海克斯 3 选 1 实时推荐</span><span>优先 #1</span></div>
+          ${cards.map(c => `
+            <div style="margin:3px 0;padding:4px 6px;border-radius:6px;background:${c.rank === 1 ? 'rgba(52,211,153,.14)' : 'rgba(15,23,42,.5)'};border:1px solid ${c.rank === 1 ? 'var(--green)' : 'var(--border)'};">
+              <strong>#${c.rank} ${c.augment_name}</strong> <span class="chip">${c.category}</span>
+              <div style="font-size:10px;color:var(--muted);margin-top:2px;">${(c.reasons || []).join(' · ')}</div>
+            </div>
+          `).join('')}
+        `;
+      } else {
+        augCard.style.display = 'none';
+      }
+
+      if (adv) {
+        document.getElementById('headline').textContent = adv.headline || '分析中...';
+        document.getElementById('econSub').textContent = adv.economy_summary || '';
+        const alerts = (adv.warnings || []).map(w => `<span class="chip chip-warn">⚠ ${w}</span>`);
+        if (adv.is_key_round) alerts.unshift(`<span class="chip chip-purple">关键回合 ${adv.stage}</span>`);
+        document.getElementById('alertRow').innerHTML = alerts.join('');
+
+        // Shop 5-slot highlight strip
+        const hlMap = {};
+        for (const h of (adv.shop_highlights || [])) hlMap[h.slot_index] = h;
+        const shop = (p0 && p0.shop) ? p0.shop : [];
+        const tagCn = { comp_core: '首选核心', shop_pair: '商店对子', high_cost_carry: '高费核心', affordable_flex: '可拿' };
+        document.getElementById('shopHint').textContent = (adv.shop_highlights || []).length ? `推荐拿 ${(adv.shop_highlights || []).length} 张` : '';
+        document.getElementById('shopGrid').innerHTML = shop.map(s => {
+          const hl = hlMap[s.slot_index];
+          const cls = hl ? (hl.tag === 'comp_core' ? 'hi-core' : (hl.tag === 'shop_pair' ? 'hi-pair' : 'hi-carry')) : '';
+          const nm = s.state === 'empty_or_bought' ? '已买/空' : (s.champion_name || '?');
+          const sub = hl ? (tagCn[hl.tag] || '推荐') : (s.cost ? `${s.cost}费` : '-');
+          return `<div class="shop-slot ${cls}" title="${hl ? hl.reason : ''}"><div class="shop-name">${nm}</div><div class="shop-tag">${sub}</div></div>`;
+        }).join('');
+
+        // Item slams
+        document.getElementById('removerBadge').innerHTML = adv.has_remover ? '<span class="chip chip-green">有拆卸器</span>' : '';
+        const slams = adv.item_slams || [];
+        document.getElementById('itemSlamsBox').innerHTML = slams.length ? slams.map((s, i) => `
+          <div style="margin:3px 0;">
+            <strong style="color:${i === 0 ? 'var(--amber)' : '#e2e8f0'};">#${i + 1} ${s.item_name}</strong>
+            <span style="color:var(--muted);">(${s.component_names.join(' + ')})</span>
+            <div style="font-size:10px;color:#cbd5e1;">${s.reason}</div>
+          </div>
+        `).join('') : '<span style="color:var(--muted);">当前暂无建议立刻合成的成装</span>';
+
+        // Comp routes Top-3
+        const routes = adv.comp_routes || [];
+        document.getElementById('compList').innerHTML = routes.map(r => `
+          <div class="comp-item">
+            <div style="display:flex;justify-content:space-between;">
+              <strong style="color:${r.rank === 1 ? 'var(--accent)' : '#e2e8f0'};">#${r.rank} ${r.comp_name}</strong>
+              <span style="color:var(--green);font-weight:700;">${r.fit_score}</span>
+            </div>
+            <div style="font-size:10px;color:var(--muted);margin-top:2px;">${r.tempo_plan}</div>
+            <div class="chip-row">
+              ${(r.shop_hits || []).length ? `<span class="chip chip-green">商店必拿: ${r.shop_hits.join('、')}</span>` : ''}
+              <span class="chip">缺口: ${(r.missing_units || []).slice(0, 3).join('、') || '已齐'}</span>
+              <span class="chip chip-gold">${(r.recommended_items || []).slice(0, 2).join('/')}</span>
+            </div>
+          </div>
+        `).join('');
+
+        // Positioning & Scout
+        const pos = adv.positioning_advice;
+        if (pos) {
+          const bMap = { scout_board: '实时侦察', combat_snapshot: '上波交战', own_board_geometry_only: '己方阵型' };
+          document.getElementById('posBasis').textContent = bMap[pos.scout_basis] || '站位';
+          document.getElementById('posSummary').textContent = `前排 ${pos.own_frontline_count} · 后排 ${pos.own_backline_count} | ${pos.opponent_summary}`;
+          document.getElementById('posAlerts').innerHTML = (pos.alerts || []).map(a => `<div style="color:var(--red);font-weight:700;margin-top:3px;">⚠ ${a}</div>`).join('');
+          document.getElementById('posTips').innerHTML = (pos.tips || []).map(t => `<li>${t}</li>`).join('');
+        }
+      }
+
+      // Bench items & traits mini
+      if (p1) {
+        const items = (p1.items || []).filter(x => x.state === 'item').map(x => `<span class="chip">${x.item_name}</span>`);
+        document.getElementById('benchItemsRow').innerHTML = items.join('');
+        const trs = (p1.traits || []).filter(t => t.active && t.trait_name).slice(0, 4).map(t => `${t.trait_name}${t.count || ''}`);
+        document.getElementById('traitsMini').textContent = trs.join(' · ');
+      }
+
+      // Strategic text card
+      const sc = document.getElementById('strategicCard');
+      if (strat && strat.summary) {
+        sc.style.display = 'block';
+        const src = strat.source === 'gemini' ? 'Gemini 2.5' : (strat.source === 'cache' ? '冷却缓存' : '本地战略');
+        sc.innerHTML = `
+          <div class="card-title"><span style="color:var(--purple);">⚡ ${strat.summary}</span><span class="chip chip-purple">${src}</span></div>
+          <ul class="tips">${(strat.bullets || []).map(b => `<li>${b}</li>`).join('')}</ul>
+          ${strat.risk_alert ? `<div style="color:var(--red);margin-top:3px;font-weight:700;">⚠ ${strat.risk_alert}</div>` : ''}
+        `;
+      } else {
+        sc.style.display = 'none';
+      }
+
+      // Mini 4x7 board + 9 bench
+      if (p2) {
+        document.getElementById('phaseBadge').innerHTML = p2.phase === 'prep'
+          ? '<span class="chip chip-green">备战期</span>'
+          : '<span class="chip chip-gold">战斗冻结</span>';
+        const bm = {}, bnm = {};
+        for (const u of (p2.board_units || [])) if (u.hex_row !== null && u.hex_col !== null) bm[`${u.hex_row}_${u.hex_col}`] = u;
+        for (const u of (p2.bench_units || [])) if (u.bench_slot !== null) bnm[u.bench_slot] = u;
+        const cell = (u) => {
+          if (!u) return '<div class="cell"></div>';
+          const cls = `cell occ ${u.star_level >= 3 ? 's3' : (u.star_level === 2 ? 's2' : '')}`;
+          return `<div class="${cls}" title="${u.champion_name || '?'} (${u.identity_source})"><div class="cell-name">${(u.champion_name || '?').slice(0, 3)}</div><div class="cell-star">${'★'.repeat(u.star_level || 1)}</div></div>`;
+        };
+        let bh = '';
+        for (let r = 0; r < 4; r++) for (let c = 0; c < 7; c++) bh += cell(bm[`${r}_${c}`]);
+        let bnh = '';
+        for (let s = 0; s < 9; s++) bnh += cell(bnm[s]);
+        document.getElementById('boardGrid').innerHTML = bh;
+        document.getElementById('benchGrid').innerHTML = bnh;
+      }
+    }
+
+    async function triggerStrategic() {
+      const res = await (await fetch('/api/live/strategic', { method: 'POST' })).json();
+      if (res) {
+        const sc = document.getElementById('strategicCard');
+        sc.style.display = 'block';
+        const src = res.source === 'gemini' ? 'Gemini 2.5' : (res.source === 'cache' ? '冷却缓存' : '本地战略');
+        sc.innerHTML = `
+          <div class="card-title"><span style="color:var(--purple);">⚡ ${res.summary || '战略建议'}</span><span class="chip chip-purple">${src}</span></div>
+          <ul class="tips">${(res.bullets || []).map(b => `<li>${b}</li>`).join('')}</ul>
+          ${res.risk_alert ? `<div style="color:var(--red);margin-top:3px;font-weight:700;">⚠ ${res.risk_alert}</div>` : ''}
+        `;
+      }
+    }
+
+    async function resetMatch() {
+      await fetch('/api/live/reset', { method: 'POST' });
+      poll();
+    }
+
+    async function togglePause() {
+      await fetch('/api/live/pause', { method: 'POST' });
+      poll();
+    }
+
+    async function overrideField(field) {
+      const val = prompt(`手动纠错 ${field}（留空清除覆盖）:`, '');
+      if (val === null) return;
+      await fetch('/api/live/override', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ field, value: val.trim() === '' ? null : val.trim() })
+      });
+      poll();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'KeyG') { e.preventDefault(); triggerStrategic(); }
+    });
+
+    poll();
+    setInterval(poll, 450);
+  </script>
+</body>
+</html>

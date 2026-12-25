@@ -127,9 +127,54 @@ def cmd_eval(args: argparse.Namespace) -> None:
         )
 
 
+def cmd_live(args: argparse.Namespace) -> None:
+    from tft_livecoach.capture.frame_source import WindowsCaptureSource
+    from tft_livecoach.live.desktop_window import launch_companion
+    from tft_livecoach.live.engine import LiveCoachEngine
+
+    roi_profile = ROIProfile.from_json(Path(args.roi))
+    catalog = TFTCatalog(Path(args.catalog_dir))
+    if args.demo_video:
+        source = VideoSource(args.demo_video)
+    else:
+        source = WindowsCaptureSource(
+            window_title=args.window_title,
+            target_fps=args.fps,
+            monitor_index=args.monitor,
+        )
+    engine = LiveCoachEngine(
+        source=source,
+        roi_profile=roi_profile,
+        catalog=catalog,
+        target_hz=args.fps,
+        ocr_threads=args.ocr_threads,
+    )
+    launch_companion(
+        engine,
+        host=args.host,
+        port=args.port,
+        on_top=not args.no_on_top,
+        open_window=not args.no_window,
+    )
+
+
 def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="tft-livecoach", description="TFT-LiveCoach Phase 1 CLI")
+    p = argparse.ArgumentParser(prog="tft-livecoach", description="TFT-LiveCoach CLI (Live Win11 Companion & Studio)")
     sub = p.add_subparsers(dest="command", required=True)
+
+    p_live = sub.add_parser("live", help="Launch Windows 11 live capture + standalone always-on-top Companion")
+    p_live.add_argument("--window-title", default="League of Legends (TM) Client", help="Target game window title")
+    p_live.add_argument("--monitor", type=int, default=1, help="Fallback monitor index (1=primary)")
+    p_live.add_argument("--fps", type=float, default=2.5, help="Live perception rate in Hz (default: 2.5)")
+    p_live.add_argument("--ocr-threads", type=int, default=2)
+    p_live.add_argument("--roi", default=str(DEFAULT_ROI_PROFILE))
+    p_live.add_argument("--catalog-dir", default=str(DEFAULT_DDRAGON_DIR))
+    p_live.add_argument("--demo-video", default=None, help="Optional local MP4 replay for testing Companion UI without LoL")
+    p_live.add_argument("--host", default="127.0.0.1")
+    p_live.add_argument("--port", type=int, default=8788)
+    p_live.add_argument("--no-on-top", action="store_true", help="Disable always-on-top window flag")
+    p_live.add_argument("--no-window", action="store_true", help="Run HTTP server only without opening desktop window")
+    p_live.set_defaults(func=cmd_live)
 
     p_sync = sub.add_parser("sync-catalog", help="Sync latest Riot Data Dragon zh_CN catalog")
     p_sync.add_argument("--output-dir", default=str(DEFAULT_DDRAGON_DIR))

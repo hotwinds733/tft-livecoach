@@ -47,10 +47,21 @@ def test_roi_crop_and_overlay():
     assert overlay.shape == frame.shape
 
 
-def test_windows_capture_stub_deferred():
+def test_windows_capture_guard_and_injected_grab():
+    import sys
+
     src = WindowsCaptureSource()
-    with pytest.raises(NotImplementedError):
-        src.read_next()
+    if sys.platform != "win32":
+        with pytest.raises(RuntimeError, match="Windows 11"):
+            src.read_next()
+
+    frame = np.zeros((720, 1280, 3), dtype=np.uint8)
+    mock_src = WindowsCaptureSource(grab_fn=lambda: frame)
+    pkt = mock_src.read_next()
+    assert pkt is not None
+    assert pkt.width == 1280 and pkt.height == 720
+    assert pkt.frame_index == 0
+    assert mock_src.window_found is True
 
 
 def test_causal_tracker_monotonicity_and_unknown():
