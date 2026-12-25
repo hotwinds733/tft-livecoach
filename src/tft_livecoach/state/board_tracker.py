@@ -34,7 +34,11 @@ from tft_livecoach.core.schemas import (
     ObservationStatus,
 )
 from tft_livecoach.vision.p1_recognizer import P1Observation
-from tft_livecoach.vision.p2_recognizer import P2BoardObservation, UnitObservation
+from tft_livecoach.vision.p2_recognizer import (
+    OpponentScoutSummary,
+    P2BoardObservation,
+    UnitObservation,
+)
 
 
 @dataclass
@@ -73,10 +77,12 @@ class CausalBoardTracker:
         buy_bind_window_sec: float = 3.0,
         catalog: Optional[TFTCatalog] = None,
         vote_decay: float = 0.72,
+        scout_ttl_sec: float = 60.0,
     ) -> None:
         self.buy_bind_window_sec = buy_bind_window_sec
         self.catalog = catalog
         self.vote_decay = vote_decay
+        self.scout_ttl_sec = scout_ttl_sec
         self._last_ts: float = -1.0
         self._pending_buys: deque[_PendingBuy] = deque(maxlen=16)
 
@@ -85,6 +91,7 @@ class CausalBoardTracker:
         self._confirmed_bench: list[UnitObservation] = []
         self._confirmed_ts: Optional[float] = None
         self._next_track_id: int = 1
+        self._latest_scout: Optional[OpponentScoutSummary] = None
 
         # Causal per-track multi-frame 3D probability accumulator
         self._vote_scores: dict[str, dict[str, float]] = {}
@@ -96,6 +103,7 @@ class CausalBoardTracker:
             buy_bind_window_sec=self.buy_bind_window_sec,
             catalog=self.catalog,
             vote_decay=self.vote_decay,
+            scout_ttl_sec=self.scout_ttl_sec,
         )
 
     def _enqueue_buys(self, actions: list[InferredAction], now_ts: float) -> None:
@@ -220,6 +228,12 @@ class CausalBoardTracker:
         if p0_snap is not None:
             self._enqueue_buys(p0_snap.inferred_actions, p2_obs.timestamp_sec)
 
+        # Capture latest observed opponent layout (scouting or combat) strictly causally
+        if p2_obs.scout_summary is not None and p2_obs.scout_summary.total_enemies >= 2:
+            self._latest_scout = p2_obs.scout_summary.model_copy()
+        elif self._latest_scout is not None and (p2_obs.timestamp_sec - self._latest_scout.observed_at_ts) > self.scout_ttl_sec:
+            self._latest_scout = None
+
         # Codex Decision #4: Combat or occluded frames NEVER overwrite confirmed prep board!
         if p2_obs.phase != "prep":
             if self._confirmed_board or self._confirmed_bench:
@@ -229,6 +243,7 @@ class CausalBoardTracker:
                     update={
                         "board_units": carried_board,
                         "bench_units": carried_bench,
+                        "scout_summary": self._latest_scout,
                         "confirmed_at_ts": self._confirmed_ts,
                         "roster_status": ObservationStatus.INFERRED,
                         "roster_source": f"prep_board_carry_forward(from_{self._confirmed_ts:.1f}s)",
@@ -236,6 +251,7 @@ class CausalBoardTracker:
                 )
             return p2_obs.model_copy(
                 update={
+                    "scout_summary": self._latest_scout,
                     "roster_status": ObservationStatus.UNKNOWN,
                     "roster_source": "no_confirmed_prep_board_yet",
                 }
@@ -366,6 +382,7 @@ class CausalBoardTracker:
             update={
                 "board_units": new_board,
                 "bench_units": new_bench,
+                "scout_summary": self._latest_scout,
                 "confirmed_at_ts": p2_obs.timestamp_sec,
                 "roster_status": ObservationStatus.OBSERVED,
                 "roster_source": "prep_frame_confirmed",

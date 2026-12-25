@@ -154,3 +154,112 @@ def test_real_pc_frames_end_to_end_comp_routes_and_strategic_text() -> None:
     assert adv.latency_ms < 10.0
     assert st.source == "local_fallback"
     assert len(st.bullets) >= 2
+
+
+def test_positioning_advisor_structural_alerts_and_scout_counter_swap() -> None:
+    from tft_livecoach.coach.positioning_advisor import analyze_positioning
+    from tft_livecoach.state.board_tracker import CausalBoardTracker
+    from tft_livecoach.vision.p2_recognizer import (
+        EnemyUnitObservation,
+        EquippedItemObservation,
+        OpponentScoutSummary,
+        P2BoardObservation,
+        UnitObservation,
+    )
+
+    tracker = CausalBoardTracker()
+    # 1. Prep frame: Ahri carry on bottom-left (3,0), Leona with 离子火花 on (0,3)
+    prep1 = P2BoardObservation(
+        frame_index=1,
+        timestamp_sec=100.0,
+        phase="prep",
+        board_units=[
+            UnitObservation(
+                zone="board", hex_row=0, hex_col=3, cx_norm=0.50, cy_norm=0.35, star_level=2,
+                champion_name="蕾欧娜",
+                equipped_items=[EquippedItemObservation(slot_index=0, status=ObservationStatus.OBSERVED, item_name="离子火花", confidence=0.9)],
+            ),
+            UnitObservation(zone="board", hex_row=0, hex_col=2, cx_norm=0.42, cy_norm=0.35, star_level=2, champion_name="孙悟空"),
+            UnitObservation(zone="board", hex_row=3, hex_col=0, cx_norm=0.28, cy_norm=0.54, star_level=2, champion_name="阿狸"),
+        ],
+    )
+    t1 = tracker.update(prep1)
+    pos1 = analyze_positioning(t1, stage="4-2")
+    assert pos1 is not None
+    assert pos1.scout_basis == "own_board_geometry_only"
+    assert any("离子火花" in tip for tip in pos1.tips)
+
+    # 2. Player scouts opponent board (4 enemies heavily stacked on LEFT, 0 ally units visible)
+    scout_frame = P2BoardObservation(
+        frame_index=2,
+        timestamp_sec=105.0,
+        phase="combat",
+        enemy_unit_count=5,
+        enemy_units=[
+            EnemyUnitObservation(cx_norm=0.30, cy_norm=0.22, side="left", depth="back"),
+            EnemyUnitObservation(cx_norm=0.34, cy_norm=0.28, side="left", depth="front"),
+            EnemyUnitObservation(cx_norm=0.38, cy_norm=0.29, side="left", depth="front"),
+            EnemyUnitObservation(cx_norm=0.41, cy_norm=0.24, side="left", depth="back"),
+            EnemyUnitObservation(cx_norm=0.62, cy_norm=0.28, side="right", depth="front"),
+        ],
+        scout_summary=OpponentScoutSummary(
+            observed_at_ts=105.0, source="scout_board", total_enemies=5,
+            left_count=4, center_count=0, right_count=1, back_left_count=2, back_right_count=0, heavy_side="left",
+        ),
+    )
+    t2 = tracker.update(scout_frame)
+    # Own board is preserved via freeze AND scout_summary is attached!
+    assert len(t2.board_units) == 3
+    assert t2.scout_summary is not None and t2.scout_summary.source == "scout_board"
+
+    # 3. Return to own prep board -> scout_summary carries forward and advises swapping Ahri to bottom-right (3,6)!
+    t3 = tracker.update(prep1.model_copy(update={"frame_index": 3, "timestamp_sec": 108.0}))
+    pos3 = analyze_positioning(t3, stage="4-2")
+    assert pos3 is not None
+    assert pos3.scout_basis == "scout_board"
+    assert pos3.opponent_heavy_side == "left"
+    assert pos3.recommended_carry_corner == "bottom_right(3,6)"
+    assert any("(3,6)" in tip for tip in pos3.tips)
+
+    # 4. Structural danger alert: ranged carry accidentally in row 0
+    bad_board = P2BoardObservation(
+        frame_index=4,
+        timestamp_sec=110.0,
+        phase="prep",
+        board_units=[
+            UnitObservation(zone="board", hex_row=0, hex_col=3, cx_norm=0.50, cy_norm=0.35, star_level=2, champion_name="金克丝"),
+        ],
+    )
+    pos_bad = analyze_positioning(bad_board, stage="3-2")
+    assert pos_bad is not None
+    assert any("金克丝" in al and "前排" in al for al in pos_bad.alerts)
+
+
+def test_real_pc_combat_to_prep_scout_and_positioning() -> None:
+    fp_combat = ROOT / "data/annotations/frames_holdout_v33/fanta_1_s22_t1018.png"
+    fp_prep = ROOT / "data/annotations/frames_holdout_v33/fanta_1_s24_t1100.png"
+    if not (fp_combat.exists() and fp_prep.exists()):
+        pytest.skip("Real fanta combat/prep frames not present")
+
+    from tft_livecoach.coach.positioning_advisor import analyze_positioning
+    from tft_livecoach.state.board_tracker import CausalBoardTracker
+
+    roi = ROIProfile.from_json(ROOT / "configs/roi_profiles/cn_pc_16x9_s19.json")
+    cat = TFTCatalog(ROOT / "data/static/ddragon")
+    p2 = P2BoardRecognizer(roi, cat, p1_recognizer=None)
+    tracker = CausalBoardTracker(catalog=cat)
+
+    o_combat = p2.recognize(cv2.imread(str(fp_combat)), frame_index=1, timestamp_sec=100.0)
+    assert o_combat.phase == "combat"
+    assert len(o_combat.enemy_units) >= 3
+    assert o_combat.scout_summary is not None
+    tracker.update(o_combat)
+
+    o_prep = p2.recognize(cv2.imread(str(fp_prep)), frame_index=2, timestamp_sec=120.0)
+    tracked_prep = tracker.update(o_prep)
+    assert tracked_prep.scout_summary is not None
+    pos = analyze_positioning(tracked_prep, stage="4-1")
+    assert pos is not None
+    assert pos.scout_basis == "combat_snapshot"
+    assert len(pos.tips) >= 1
+

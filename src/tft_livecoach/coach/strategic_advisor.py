@@ -92,6 +92,17 @@ def _build_compact_state_payload(advice: TacticalAdvice, p1: Optional[object] = 
         for c in getattr(advice, "comp_routes", [])[:3]
     ]
 
+    pos_info = None
+    pos_adv = getattr(advice, "positioning_advice", None)
+    if pos_adv is not None:
+        pos_info = {
+            "scout_basis": pos_adv.scout_basis,
+            "own_carry": pos_adv.own_carry_label,
+            "opponent": pos_adv.opponent_summary,
+            "recommended_corner": pos_adv.recommended_carry_corner,
+            "alerts": pos_adv.alerts,
+        }
+
     return {
         "season": "CN PC TFT Set 19 (棱彩音乐盛典 / 16.24)",
         "stage": advice.stage,
@@ -105,6 +116,7 @@ def _build_compact_state_payload(advice: TacticalAdvice, p1: Optional[object] = 
         "board_units": board_units,
         "bench_units": bench_units,
         "top_comp_routes": top_comps,
+        "positioning": pos_info,
         "local_economy_call": advice.economy_summary,
         "warnings": advice.warnings[:2],
     }
@@ -118,14 +130,13 @@ def _build_local_strategic_fallback(
 ) -> StrategicTextAdvice:
     """Zero-network deterministic 3-bullet Chinese strategic text card (<1ms)."""
     top_comp = advice.comp_routes[0] if getattr(advice, "comp_routes", None) else None
+    pos_adv = getattr(advice, "positioning_advice", None)
     stage_tag = f"[{advice.stage}] " if advice.stage else ""
 
     bullets: list[str] = []
-    # Bullet 1: Economy / Tempo
     if advice.economy_summary:
         bullets.append(f"运营节奏：{advice.economy_summary}")
 
-    # Bullet 2: Comp Route & Missing Core
     if top_comp is not None:
         gap_txt = "、".join(top_comp.missing_units[:3]) if top_comp.missing_units else "核心已齐"
         shop_txt = f"（商店正刷到：{'、'.join(top_comp.shop_hits[:2])}，立刻拿下！）" if top_comp.shop_hits else ""
@@ -133,12 +144,15 @@ def _build_local_strategic_fallback(
             f"首选路线：{top_comp.comp_name}（契合度 {top_comp.fit_score:.0f}）— 缺口：{gap_txt}{shop_txt}"
         )
 
-    # Bullet 3: Augment or Item Slam
     if advice.augment_advice and advice.augment_advice.recommended_name:
         bullets.append(f"海克斯推荐：优先拿【{advice.augment_advice.recommended_name}】。")
+    elif pos_adv is not None and pos_adv.scout_basis != "own_board_geometry_only" and pos_adv.tips:
+        bullets.append(f"侦察站位：{pos_adv.tips[0]}")
     elif advice.item_slams:
         s0 = advice.item_slams[0]
         bullets.append(f"合装建议：立刻合【{s0.item_name}】（{'+'.join(s0.component_names)}），别空等神装掉血。")
+    elif pos_adv is not None and pos_adv.tips:
+        bullets.append(f"站位建议：{pos_adv.tips[0]}")
     elif top_comp is not None:
         bullets.append(f"过渡与出装：{top_comp.tempo_plan}；主C优先 {' / '.join(top_comp.recommended_items[:2])}。")
 

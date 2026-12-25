@@ -29,6 +29,10 @@ from tft_livecoach.coach.item_recipes import (
     ItemSlamRecommendation,
     recommend_item_slams,
 )
+from tft_livecoach.coach.positioning_advisor import (
+    PositioningAdvice,
+    analyze_positioning,
+)
 from tft_livecoach.core.schemas import (
     CausalStateSnapshot,
     ObservationStatus,
@@ -94,6 +98,7 @@ class TacticalAdvice(BaseModel):
     shop_highlights: list[ShopHighlight] = Field(default_factory=list)
     item_slams: list[ItemSlamRecommendation] = Field(default_factory=list)
     comp_routes: list[CompRouteRecommendation] = Field(default_factory=list)
+    positioning_advice: Optional[PositioningAdvice] = None
     has_remover: bool = False
     augment_advice: Optional[AugmentModalAdvice] = None
     warnings: list[str] = Field(default_factory=list)
@@ -241,6 +246,14 @@ class TacticalCoach:
                         )
                     )
 
+        # 3d. Opponent Scouting & Positioning Text Advice (<0.5ms CPU)
+        top_comp_name = comp_routes[0].comp_name if comp_routes else None
+        positioning_advice = analyze_positioning(p2, stage=stage, top_comp_name=top_comp_name)
+        if positioning_advice is not None:
+            for al in positioning_advice.alerts:
+                if al not in warnings:
+                    warnings.append(al)
+
         # 4. Augment 3-Choice Modal Advice (from P1, only when open)
         augment_advice: Optional[AugmentModalAdvice] = None
         if p1 is not None and p1.augment_modal_open and p1.augments:
@@ -274,6 +287,7 @@ class TacticalCoach:
             shop_highlights=shop_highlights,
             item_slams=item_slams,
             comp_routes=comp_routes,
+            positioning_advice=positioning_advice,
             has_remover=has_remover,
             augment_advice=augment_advice,
             warnings=warnings,

@@ -112,6 +112,10 @@
         <div id="compBox" class="metric-box" style="font-size:11px;">-</div>
       </div>
       <div>
+        <div class="section-title">对手侦察与站位文字提示（纯视觉）</div>
+        <div id="posBox" class="metric-box" style="font-size:11px;">-</div>
+      </div>
+      <div>
         <div class="section-title">P0 实时识别结果</div>
         <div class="p0-grid" id="p0Grid"></div>
       </div>
@@ -332,6 +336,24 @@
             </div>
           </div>
         `).join('') : '<span style="color:var(--muted)">暂无路线建议</span>';
+
+        const pos = advice.positioning_advice;
+        if (pos) {
+          const basisTag = pos.scout_basis === 'scout_board' ? '实时侦察' : (pos.scout_basis === 'combat_snapshot' ? '上波交战布局' : '己方阵型分析');
+          const posAlerts = (pos.alerts || []).map(a => `<div style="color:var(--red);font-weight:600;margin-top:2px;">⚠ ${a}</div>`).join('');
+          const posTips = (pos.tips || []).map(t => `<li style="margin:2px 0;">${t}</li>`).join('');
+          document.getElementById('posBox').innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span>前排 ${pos.own_frontline_count} · 后排 ${pos.own_backline_count}${pos.own_carry_label ? ' · 主C: ' + pos.own_carry_label : ''}</span>
+              <span class="chip">${basisTag}</span>
+            </div>
+            <div style="color:var(--muted);margin-top:3px;">${pos.opponent_summary || ''}</div>
+            ${posAlerts}
+            <ul style="margin:4px 0 0 16px;padding:0;color:#e2e8f0;">${posTips}</ul>
+          `;
+        } else {
+          document.getElementById('posBox').innerHTML = '<span style="color:var(--muted)">等待棋盘数据...</span>';
+        }
       }
       renderStrategic(strategic);
 

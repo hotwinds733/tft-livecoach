@@ -75,6 +75,29 @@ class UnitInspectObservation(BaseModel):
     raw_text: str = ""
 
 
+class EnemyUnitObservation(BaseModel):
+    """Single visible opponent unit detected via red HP bar (scouting or combat)."""
+
+    cx_norm: float
+    cy_norm: float
+    side: Literal["left", "center", "right"] = "center"
+    depth: Literal["front", "back"] = "front"
+
+
+class OpponentScoutSummary(BaseModel):
+    """Pure-vision summary of visible opponent board distribution (strictly causal)."""
+
+    observed_at_ts: float
+    source: Literal["scout_board", "combat_snapshot"] = "combat_snapshot"
+    total_enemies: int = 0
+    left_count: int = 0
+    center_count: int = 0
+    right_count: int = 0
+    back_left_count: int = 0
+    back_right_count: int = 0
+    heavy_side: Literal["left", "right", "balanced"] = "balanced"
+
+
 class P2BoardObservation(BaseModel):
     """Single-frame P2 board & bench perception output."""
 
@@ -86,6 +109,8 @@ class P2BoardObservation(BaseModel):
 
     phase: Literal["prep", "combat", "unknown"] = "unknown"
     enemy_unit_count: int = 0
+    enemy_units: list[EnemyUnitObservation] = Field(default_factory=list)
+    scout_summary: Optional[OpponentScoutSummary] = None
     board_units: list[UnitObservation] = Field(default_factory=list)
     bench_units: list[UnitObservation] = Field(default_factory=list)
     unit_inspect: UnitInspectObservation = Field(default_factory=UnitInspectObservation)
@@ -291,6 +316,43 @@ class P2BoardRecognizer:
         unit_inspect = self._read_unit_inspect(frame_bgr, vx, vy, vw, vh)
         sub_ms["unit_inspect"] = round((time.perf_counter() - t0) * 1000.0, 2)
 
+        enemy_units: list[EnemyUnitObservation] = []
+        for gx, gy, bw, bh in enemy_bars:
+            ecx = (gx + bw * 0.5 - vx) / max(vw, 1)
+            ecy = (gy + bh * 0.5 - vy) / max(vh, 1)
+            side: Literal["left", "center", "right"] = "left" if ecx < 0.44 else ("right" if ecx > 0.56 else "center")
+            # Enemy upper half: backline sits above y~0.255, frontline below
+            depth: Literal["front", "back"] = "back" if ecy < 0.255 else "front"
+            enemy_units.append(
+                EnemyUnitObservation(cx_norm=round(ecx, 4), cy_norm=round(ecy, 4), side=side, depth=depth)
+            )
+
+        scout_summary: Optional[OpponentScoutSummary] = None
+        if len(enemy_units) >= 2:
+            l_cnt = sum(1 for e in enemy_units if e.side == "left")
+            c_cnt = sum(1 for e in enemy_units if e.side == "center")
+            r_cnt = sum(1 for e in enemy_units if e.side == "right")
+            bl_cnt = sum(1 for e in enemy_units if e.side == "left" and e.depth == "back")
+            br_cnt = sum(1 for e in enemy_units if e.side == "right" and e.depth == "back")
+            heavy: Literal["left", "right", "balanced"] = (
+                "left" if (l_cnt >= r_cnt + 2 or (l_cnt > r_cnt and bl_cnt > br_cnt))
+                else ("right" if (r_cnt >= l_cnt + 2 or (r_cnt > l_cnt and br_cnt > bl_cnt)) else "balanced")
+            )
+            scout_src: Literal["scout_board", "combat_snapshot"] = (
+                "scout_board" if len(board_units) == 0 else "combat_snapshot"
+            )
+            scout_summary = OpponentScoutSummary(
+                observed_at_ts=timestamp_sec,
+                source=scout_src,
+                total_enemies=len(enemy_units),
+                left_count=l_cnt,
+                center_count=c_cnt,
+                right_count=r_cnt,
+                back_left_count=bl_cnt,
+                back_right_count=br_cnt,
+                heavy_side=heavy,
+            )
+
         total_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
         return P2BoardObservation(
             frame_index=frame_index,
@@ -300,6 +362,8 @@ class P2BoardRecognizer:
             frame_height=h,
             phase=phase,
             enemy_unit_count=len(enemy_bars),
+            enemy_units=enemy_units,
+            scout_summary=scout_summary,
             board_units=board_units,
             bench_units=bench_units,
             unit_inspect=unit_inspect,
