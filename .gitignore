@@ -28,4 +28,5 @@ data/exports/p1_real_val_crops_tmp/
 models/
 data/p2_3d_dataset*/
 data/p2_3d_pilot/
+data/meta_s19/
 configs/user_calibration.json

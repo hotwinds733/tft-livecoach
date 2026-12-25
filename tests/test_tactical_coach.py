@@ -124,7 +124,7 @@ def test_end_to_end_p0_p1_coach_on_real_pc_frames() -> None:
     assert adv1.latency_ms < 5.0
     assert adv1.has_remover is True
     assert len(adv1.item_slams) >= 2
-    assert any(s.item_name == "鬼索的狂暴之刃" for s in adv1.item_slams)
+    assert any(s.item_name in {"纳什之牙", "狂徒铠甲", "莫雷洛秘典", "鬼索的狂暴之刃"} for s in adv1.item_slams)
     assert any("散件" in w for w in adv1.warnings)
 
     # 2. Augment 3-choice modal frame -> triggers ranked AugmentModalAdvice!

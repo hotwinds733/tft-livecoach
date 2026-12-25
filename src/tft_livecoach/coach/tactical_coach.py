@@ -29,6 +29,7 @@ from tft_livecoach.coach.item_recipes import (
     ItemSlamRecommendation,
     recommend_item_slams,
 )
+from tft_livecoach.coach.meta_brain import HighEloMetaBrain
 from tft_livecoach.coach.positioning_advisor import (
     PositioningAdvice,
     analyze_positioning,
@@ -68,7 +69,7 @@ class AugmentModalAdvice(BaseModel):
     recommended_name: Optional[str] = None
     cards: list[AugmentCardAdvice] = Field(default_factory=list)
     summary: str = ""
-    stats_source: str = "heuristic_context_v1 (pending Phase 3 Riot match stats)"
+    stats_source: str = "heuristic_context_v1 (Riot API omits augments by policy)"
 
 
 class TacticalAdvice(BaseModel):
@@ -99,6 +100,9 @@ class TacticalAdvice(BaseModel):
     item_slams: list[ItemSlamRecommendation] = Field(default_factory=list)
     comp_routes: list[CompRouteRecommendation] = Field(default_factory=list)
     positioning_advice: Optional[PositioningAdvice] = None
+    expected_placement: Optional[float] = None
+    top4_prob_pct: Optional[float] = None
+    meta_patch: Optional[str] = None
     has_remover: bool = False
     augment_advice: Optional[AugmentModalAdvice] = None
     warnings: list[str] = Field(default_factory=list)
@@ -120,11 +124,17 @@ def _parse_stage(stage: Optional[str]) -> tuple[int, int]:
 class TacticalCoach:
     """Fast, pure-local Phase 2/3 tactical advisor combining P0 + P1 + P2 observations."""
 
-    def __init__(self, ddragon_dir: str | Path = "data/static/ddragon") -> None:
+    def __init__(
+        self,
+        ddragon_dir: str | Path = "data/static/ddragon",
+        meta_stats_path: Optional[str | Path] = None,
+    ) -> None:
         self.ddragon_dir = Path(ddragon_dir)
         self._aug_descriptions: dict[str, str] = {}
         self._load_augment_descriptions()
-        self.comp_recommender = CompRouteRecommender(ddragon_dir=self.ddragon_dir)
+        stats_fp = Path(meta_stats_path) if meta_stats_path is not None else (self.ddragon_dir.parent / "meta_s19_high_elo.json")
+        self.meta_brain = HighEloMetaBrain(stats_path=stats_fp)
+        self.comp_recommender = CompRouteRecommender(ddragon_dir=self.ddragon_dir, meta_brain=self.meta_brain)
 
     def _load_augment_descriptions(self) -> None:
         fp = self.ddragon_dir / "tft-augments.json"
@@ -175,7 +185,33 @@ class TacticalCoach:
                     if "ItemRemover" in it.item_id:
                         has_remover = True
 
-        item_slams = recommend_item_slams(observed_items, active_traits, stage=stage, hp=hp, top_k=3)
+        # 3a. Board cap check & owned champion set from P2 (extracted before item slams for holder-specific Delta!)
+        owned_champions: set[str] = set()
+        board_units_list: list[object] = []
+        if p2 is not None:
+            board_units_list = list(getattr(p2, "board_units", []))
+            for u in board_units_list + list(getattr(p2, "bench_units", [])):
+                cname = getattr(u, "champion_name", None)
+                if cname:
+                    owned_champions.add(str(cname))
+            if getattr(p2, "phase", None) == "prep":
+                b_cnt = len(board_units_list)
+                bench_cnt = len(getattr(p2, "bench_units", []))
+                if level is not None and b_cnt < level and bench_cnt > 0:
+                    warnings.append(f"棋盘人口未上满（场上 {b_cnt} / 等级 {level}），备战席还有 {bench_cnt} 个棋子可补上场！")
+                for w in getattr(p2, "warnings", []):
+                    if w not in warnings:
+                        warnings.append(w)
+
+        item_slams = recommend_item_slams(
+            observed_items,
+            active_traits,
+            stage=stage,
+            hp=hp,
+            top_k=3,
+            meta_brain=self.meta_brain,
+            candidate_holders=sorted(owned_champions),
+        )
         comp_count = sum(1 for iid in observed_items if iid in BASE_COMPONENTS)
         if comp_count >= 4:
             if has_remover:
@@ -186,22 +222,6 @@ class TacticalCoach:
             item_slams[0] = item_slams[0].model_copy(
                 update={"reason": item_slams[0].reason + "（备战区有拆卸器，可放心先合打工）"}
             )
-
-        # 3b. Board cap check & owned champion set from P2
-        owned_champions: set[str] = set()
-        if p2 is not None:
-            for u in list(getattr(p2, "board_units", [])) + list(getattr(p2, "bench_units", [])):
-                cname = getattr(u, "champion_name", None)
-                if cname:
-                    owned_champions.add(str(cname))
-            if getattr(p2, "phase", None) == "prep":
-                b_cnt = len(getattr(p2, "board_units", []))
-                bench_cnt = len(getattr(p2, "bench_units", []))
-                if level is not None and b_cnt < level and bench_cnt > 0:
-                    warnings.append(f"棋盘人口未上满（场上 {b_cnt} / 等级 {level}），备战席还有 {bench_cnt} 个棋子可补上场！")
-                for w in getattr(p2, "warnings", []):
-                    if w not in warnings:
-                        warnings.append(w)
 
         # 3c. Dynamic Top-3 Set 19 Comp Routes (<0.5ms CPU)
         shop_champs = [
@@ -254,6 +274,24 @@ class TacticalCoach:
                 if al not in warnings:
                     warnings.append(al)
 
+        # 3e. Pure-NumPy Expected Placement Prediction from V19.2 Challenger Ridge Model (<0.2ms)
+        exp_pl: Optional[float] = None
+        top4_prob: Optional[float] = None
+        meta_patch: Optional[str] = None
+        prov = "local_tactical_rules_v1"
+        if self.meta_brain.loaded:
+            prov = self.meta_brain.provenance_tag
+            meta_patch = str(self.meta_brain.meta.get("patch") or "V19.2")
+            pred = self.meta_brain.predict_board_placement(
+                level=level,
+                active_trait_counts=active_trait_counts,
+                board_units=board_units_list,
+                observed_item_ids=observed_items,
+            )
+            if pred is not None:
+                exp_pl = pred.expected_placement
+                top4_prob = pred.top4_prob_pct
+
         # 4. Augment 3-Choice Modal Advice (from P1, only when open)
         augment_advice: Optional[AugmentModalAdvice] = None
         if p1 is not None and p1.augment_modal_open and p1.augments:
@@ -288,9 +326,13 @@ class TacticalCoach:
             item_slams=item_slams,
             comp_routes=comp_routes,
             positioning_advice=positioning_advice,
+            expected_placement=exp_pl,
+            top4_prob_pct=top4_prob,
+            meta_patch=meta_patch,
             has_remover=has_remover,
             augment_advice=augment_advice,
             warnings=warnings,
+            provenance=prov,
             latency_ms=latency_ms,
         )
 

@@ -92,6 +92,8 @@ def _build_compact_state_payload(advice: TacticalAdvice, p1: Optional[object] = 
     top_comps = [
         {
             "name": c.comp_name,
+            "tier": c.meta_tier,
+            "v19_2_avp": c.meta_avp,
             "fit": c.fit_score,
             "owned": c.owned_units[:4],
             "missing": c.missing_units[:4],
@@ -112,14 +114,19 @@ def _build_compact_state_payload(advice: TacticalAdvice, p1: Optional[object] = 
         }
 
     return {
-        "season": "CN PC TFT Set 19 (棱彩音乐盛典 / 16.24)",
+        "season": "CN PC TFT Set 19 V19.2 (棱彩音乐盛典 / 16.24)",
         "stage": advice.stage,
         "gold": advice.gold,
         "level": advice.level,
         "hp": advice.hp,
+        "expected_placement": advice.expected_placement,
+        "top4_prob_pct": advice.top4_prob_pct,
         "active_traits": active_traits,
         "bench_items": items,
-        "craftable_slams": [s.item_name for s in advice.item_slams[:3]],
+        "craftable_slams": [
+            f"{s.item_name}(Δ{s.expected_delta:+.2f})" if s.expected_delta is not None else s.item_name
+            for s in advice.item_slams[:3]
+        ],
         "augment_choices": augs,
         "board_units": board_units,
         "bench_units": bench_units,

@@ -207,6 +207,10 @@ class CompRouteRecommendation(BaseModel):
     transition_units: list[str] = Field(default_factory=list)
     recommended_items: list[str] = Field(default_factory=list)
     reasons: list[str] = Field(default_factory=list)
+    meta_tier: Optional[str] = None
+    meta_avp: Optional[float] = None
+    meta_top4_rate_pct: Optional[float] = None
+    meta_games: Optional[int] = None
     provenance: str = "s19_official_synergy_rules_v1"
 
 
@@ -222,9 +226,14 @@ def _parse_stage_major(stage: Optional[str]) -> int:
 class CompRouteRecommender:
     """Fast pure-local (<1ms) dynamic Top-3 Set 19 comp route recommender."""
 
-    def __init__(self, ddragon_dir: str | Path = "data/static/ddragon") -> None:
+    def __init__(
+        self,
+        ddragon_dir: str | Path = "data/static/ddragon",
+        meta_brain: Optional[object] = None,
+    ) -> None:
         self.ddragon_dir = Path(ddragon_dir)
         self.templates: tuple[CompTemplate, ...] = SET19_COMP_TEMPLATES
+        self.meta_brain = meta_brain
         self._item_names: dict[str, str] = {}
         self._load_item_names()
 
@@ -313,6 +322,25 @@ class CompRouteRecommender:
                 if (gold or 0) >= 40 and (hp or 100) >= 55:
                     raw_score += 4.0
 
+            # 6. Empirical V19.2 Challenger/GM meta strength adjustment (smooth tie-breaker)
+            meta_tier: Optional[str] = None
+            meta_avp: Optional[float] = None
+            meta_top4: Optional[float] = None
+            meta_games: Optional[int] = None
+            prov = "s19_official_synergy_rules_v1"
+            if self.meta_brain is not None and getattr(self.meta_brain, "loaded", False):
+                cstats = self.meta_brain.get_comp_stats(tpl.comp_id)
+                if cstats is not None:
+                    meta_tier = cstats.meta_tier
+                    meta_avp = cstats.avp
+                    meta_top4 = cstats.top4_rate_pct
+                    meta_games = cstats.games
+                    raw_score += max(-5.5, min(7.5, (4.5 - cstats.avp) * 9.0))
+                    prov = getattr(self.meta_brain, "provenance_tag", "riot_v19_2_challenger")
+                    reasons.append(
+                        f"V19.2王者[{meta_tier}]: 均名 {meta_avp:.2f} · 前四 {meta_top4:.0f}% (n={meta_games})"
+                    )
+
             missing = [u for u in tpl.core_units if u not in owned_champions]
             # Prioritize missing carry units first in the gap list
             missing.sort(key=lambda u: (0 if u in tpl.carry_units else 1))
@@ -331,6 +359,11 @@ class CompRouteRecommender:
                         "shop_hits": shop_hits,
                         "recommended_items": rec_items,
                         "reasons": reasons or ["当前局势未锁阵，可作为平滑备选路线"],
+                        "meta_tier": meta_tier,
+                        "meta_avp": meta_avp,
+                        "meta_top4_rate_pct": meta_top4,
+                        "meta_games": meta_games,
+                        "provenance": prov,
                     },
                 )
             )
@@ -353,6 +386,12 @@ class CompRouteRecommender:
                     transition_units=list(tpl.transition_units),
                     recommended_items=meta["recommended_items"],
                     reasons=meta["reasons"],
+                    meta_tier=meta["meta_tier"],
+                    meta_avp=meta["meta_avp"],
+                    meta_top4_rate_pct=meta["meta_top4_rate_pct"],
+                    meta_games=meta["meta_games"],
+                    provenance=meta["provenance"],
                 )
             )
         return out
+

@@ -252,6 +252,9 @@
         document.getElementById('headline').textContent = adv.headline || '分析中...';
         document.getElementById('econSub').textContent = adv.economy_summary || '';
         const alerts = (adv.warnings || []).map(w => `<span class="chip chip-warn">⚠ ${w}</span>`);
+        if (adv.expected_placement !== null && adv.expected_placement !== undefined) {
+          alerts.unshift(`<span class="chip chip-green">V19.2 预期第 ${adv.expected_placement.toFixed(2)} 名 · 前四 ${adv.top4_prob_pct || 50}%</span>`);
+        }
         if (adv.is_key_round) alerts.unshift(`<span class="chip chip-purple">关键回合 ${adv.stage}</span>`);
         document.getElementById('alertRow').innerHTML = alerts.join('');
 
@@ -276,6 +279,7 @@
           <div style="margin:3px 0;">
             <strong style="color:${i === 0 ? 'var(--amber)' : '#e2e8f0'};">#${i + 1} ${s.item_name}</strong>
             <span style="color:var(--muted);">(${s.component_names.join(' + ')})</span>
+            ${s.expected_delta !== null && s.expected_delta !== undefined ? `<span class="chip ${s.expected_delta <= 0 ? 'chip-green' : 'chip-gold'}">${s.best_holder ? `给${s.best_holder} ` : ''}Δ${s.expected_delta > 0 ? '+' : ''}${s.expected_delta.toFixed(2)}</span>` : ''}
             <div style="font-size:10px;color:#cbd5e1;">${s.reason}</div>
           </div>
         `).join('') : '<span style="color:var(--muted);">当前暂无建议立刻合成的成装</span>';
@@ -284,12 +288,13 @@
         const routes = adv.comp_routes || [];
         document.getElementById('compList').innerHTML = routes.map(r => `
           <div class="comp-item">
-            <div style="display:flex;justify-content:space-between;">
-              <strong style="color:${r.rank === 1 ? 'var(--accent)' : '#e2e8f0'};">#${r.rank} ${r.comp_name}</strong>
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <strong style="color:${r.rank === 1 ? 'var(--accent)' : '#e2e8f0'};">#${r.rank} ${r.meta_tier ? `[${r.meta_tier}] ` : ''}${r.comp_name}</strong>
               <span style="color:var(--green);font-weight:700;">${r.fit_score}</span>
             </div>
             <div style="font-size:10px;color:var(--muted);margin-top:2px;">${r.tempo_plan}</div>
             <div class="chip-row">
+              ${r.meta_avp ? `<span class="chip chip-purple">V19.2 AVP ${r.meta_avp.toFixed(2)} · 前四${Math.round(r.meta_top4_rate_pct || 50)}%</span>` : ''}
               ${(r.shop_hits || []).length ? `<span class="chip chip-green">商店必拿: ${r.shop_hits.join('、')}</span>` : ''}
               <span class="chip">缺口: ${(r.missing_units || []).slice(0, 3).join('、') || '已齐'}</span>
               <span class="chip chip-gold">${(r.recommended_items || []).slice(0, 2).join('/')}</span>

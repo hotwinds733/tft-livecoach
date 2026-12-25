@@ -96,6 +96,10 @@ class ItemSlamRecommendation(BaseModel):
     role: str
     score: float
     reason: str
+    expected_delta: Optional[float] = None
+    meta_avp: Optional[float] = None
+    best_holder: Optional[str] = None
+    sample_games: Optional[int] = None
     provenance: str = "verified_recipe_heuristic_v1"
 
 
@@ -115,6 +119,9 @@ def recommend_item_slams(
     stage: Optional[str] = None,
     hp: Optional[int] = None,
     top_k: int = 3,
+    *,
+    meta_brain: Optional[object] = None,
+    candidate_holders: Optional[list[str]] = None,
 ) -> list[ItemSlamRecommendation]:
     """Rank top craftable completed items from currently observed bench components."""
     comps = [iid for iid in observed_item_ids if iid in BASE_COMPONENTS]
@@ -163,6 +170,32 @@ def recommend_item_slams(
         if a == b and stg_major in (1, 2) and recipe.item_id not in ("DA_WarmogsArmor", "DA_RedBuff", "DA_ThiefsGloves"):
             score -= 0.45
 
+        # Empirical V19.2 Challenger/GM conditional Delta weighting (negative delta = better placement)
+        exp_delta: Optional[float] = None
+        meta_avp: Optional[float] = None
+        best_holder: Optional[str] = None
+        sample_games: Optional[int] = None
+        prov = "verified_recipe_heuristic_v1"
+
+        if meta_brain is not None and getattr(meta_brain, "loaded", False):
+            md = meta_brain.get_item_slam_delta(recipe.item_id, candidate_holders=candidate_holders)
+            if md is not None:
+                exp_delta = md.effective_delta
+                meta_avp = md.holder_avp if md.holder_avp is not None else md.global_avp
+                best_holder = md.best_holder
+                sample_games = md.holder_games if md.best_holder else md.global_games
+                # Adjust score smoothly using real empirical Delta (clamped to [-1.2, +1.2])
+                score += max(-1.2, min(1.2, -exp_delta * 2.8))
+                prov = getattr(meta_brain, "provenance_tag", "riot_v19_2_challenger")
+                if best_holder:
+                    reasons.append(
+                        f"V19.2王者: 给{best_holder} Δ{exp_delta:+.2f} (AVP {meta_avp:.2f}, n={sample_games})"
+                    )
+                else:
+                    reasons.append(
+                        f"V19.2王者: 均值 AVP {meta_avp:.2f} (Δ{exp_delta:+.2f}, n={sample_games})"
+                    )
+
         scored.append(
             ItemSlamRecommendation(
                 item_id=recipe.item_id,
@@ -172,8 +205,14 @@ def recommend_item_slams(
                 role=recipe.role,
                 score=round(score, 2),
                 reason="；".join(reasons),
+                expected_delta=exp_delta,
+                meta_avp=meta_avp,
+                best_holder=best_holder,
+                sample_games=sample_games,
+                provenance=prov,
             )
         )
 
     scored.sort(key=lambda r: (-r.score, r.item_name))
     return scored[:top_k]
+
